@@ -1,0 +1,650 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F26Q84 ]
+[d frameptr 1249 ]
+"119 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[e E83 . `uc
+CAN_OP_MODE_REQUEST_SUCCESS 0
+CAN_OP_MODE_REQUEST_FAIL 1
+CAN_OP_MODE_SYS_ERROR_OCCURED 2
+]
+[e E73 . `uc
+CAN_NORMAL_FD_MODE 0
+CAN_DISABLE_MODE 1
+CAN_INTERNAL_LOOPBACK_MODE 2
+CAN_LISTEN_ONLY_MODE 3
+CAN_CONFIGURATION_MODE 4
+CAN_EXTERNAL_LOOPBACK_MODE 5
+CAN_NORMAL_2_0_MODE 6
+CAN_RESTRICTED_OPERATION_MODE 7
+]
+"170
+[e E88 . `uc
+CAN_TX_FIFO_FULL 0
+CAN_TX_FIFO_AVAILABLE 1
+]
+"182
+[e E55 . `uc
+CAN_FRAME_STD 0
+CAN_FRAME_EXT 1
+]
+"204
+[e E59 . `uc
+CAN_FRAME_DATA 0
+CAN_FRAME_RTR 1
+]
+"210
+[e E67 . `uc
+CAN_TX_MSG_REQUEST_SUCCESS 0
+CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
+CAN_TX_MSG_REQUEST_BRS_ERROR 2
+CAN_TX_MSG_REQUEST_FIFO_FULL 3
+]
+"216
+[e E51 . `uc
+CAN_NON_BRS_MODE 0
+CAN_BRS_MODE 1
+]
+"221
+[e E92 . `uc
+DLC_0 0
+DLC_1 1
+DLC_2 2
+DLC_3 3
+DLC_4 4
+DLC_5 5
+DLC_6 6
+DLC_7 7
+DLC_8 8
+DLC_12 9
+DLC_16 10
+DLC_20 11
+DLC_24 12
+DLC_32 13
+DLC_48 14
+DLC_64 15
+]
+[e E63 . `uc
+CAN_2_0_FORMAT 0
+CAN_FD_FORMAT 1
+]
+"237
+[e E110 . `uc
+FIFO1 1
+]
+"107 D:\yiming\00work\CAN_TX_V01.X\main.c
+[e E23198 . `uc
+CAN_NORMAL_FD_MODE 0
+CAN_DISABLE_MODE 1
+CAN_INTERNAL_LOOPBACK_MODE 2
+CAN_LISTEN_ONLY_MODE 3
+CAN_CONFIGURATION_MODE 4
+CAN_EXTERNAL_LOOPBACK_MODE 5
+CAN_NORMAL_2_0_MODE 6
+CAN_RESTRICTED_OPERATION_MODE 7
+]
+"108
+[e E23208 . `uc
+CAN_OP_MODE_REQUEST_SUCCESS 0
+CAN_OP_MODE_REQUEST_FAIL 1
+CAN_OP_MODE_SYS_ERROR_OCCURED 2
+]
+"114
+[e E23188 . `uc
+CAN_2_0_FORMAT 0
+CAN_FD_FORMAT 1
+]
+"115
+[e E23176 . `uc
+CAN_NON_BRS_MODE 0
+CAN_BRS_MODE 1
+]
+"116
+[e E23184 . `uc
+CAN_FRAME_DATA 0
+CAN_FRAME_RTR 1
+]
+"117
+[e E23180 . `uc
+CAN_FRAME_STD 0
+CAN_FRAME_EXT 1
+]
+"118
+[e E23217 . `uc
+DLC_0 0
+DLC_1 1
+DLC_2 2
+DLC_3 3
+DLC_4 4
+DLC_5 5
+DLC_6 6
+DLC_7 7
+DLC_8 8
+DLC_12 9
+DLC_16 10
+DLC_20 11
+DLC_24 12
+DLC_32 13
+DLC_48 14
+DLC_64 15
+]
+"122
+[e E23213 . `uc
+CAN_TX_FIFO_FULL 0
+CAN_TX_FIFO_AVAILABLE 1
+]
+[e E23235 . `uc
+FIFO1 1
+]
+"124
+[e E23192 . `uc
+CAN_TX_MSG_REQUEST_SUCCESS 0
+CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
+CAN_TX_MSG_REQUEST_BRS_ERROR 2
+CAN_TX_MSG_REQUEST_FIFO_FULL 3
+]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memcpy.c
+[v _memcpy memcpy `(*.39v  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"42 D:\yiming\00work\CAN_TX_V01.X\main.c
+[v _main main `(i  1 e 2 0 ]
+"86 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
+"101
+[v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
+"115
+[v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
+"142
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E83  1 e 1 0 ]
+"164
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E73  1 e 1 0 ]
+"166
+[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
+"170
+[v _GetTxFifoStatus GetTxFifoStatus `(E88  1 s 1 GetTxFifoStatus ]
+"174
+[v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
+"210
+[v _ValidateTransmission ValidateTransmission `(E67  1 s 1 ValidateTransmission ]
+"237
+[v _CAN1_Transmit CAN1_Transmit `(E67  1 e 1 0 ]
+"258
+[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E88  1 e 1 0 ]
+"270
+[v _CAN1_IsRxErrorPassive CAN1_IsRxErrorPassive `(a  1 e 1 0 ]
+"276
+[v _CAN1_IsTxErrorPassive CAN1_IsTxErrorPassive `(a  1 e 1 0 ]
+"50 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"58
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"72
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+"55 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"1266 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
+[v _PMD0 PMD0 `VEuc  1 e 1 @96 ]
+"1332
+[v _PMD1 PMD1 `VEuc  1 e 1 @97 ]
+"1394
+[v _PMD2 PMD2 `VEuc  1 e 1 @98 ]
+"1441
+[v _PMD3 PMD3 `VEuc  1 e 1 @99 ]
+"1492
+[v _PMD4 PMD4 `VEuc  1 e 1 @100 ]
+"1548
+[v _PMD5 PMD5 `VEuc  1 e 1 @101 ]
+"1605
+[v _PMD6 PMD6 `VEuc  1 e 1 @102 ]
+"1667
+[v _PMD7 PMD7 `VEuc  1 e 1 @103 ]
+"1729
+[v _PMD8 PMD8 `VEuc  1 e 1 @104 ]
+"5263
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @173 ]
+"5403
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @175 ]
+"5443
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @176 ]
+"5501
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @177 ]
+"5703
+[v _OSCEN OSCEN `VEuc  1 e 1 @179 ]
+"8871
+[v _C1CONL C1CONL `VEuc  1 e 1 @256 ]
+"8941
+[v _C1CONH C1CONH `VEuc  1 e 1 @257 ]
+[s S104 . 1 `uc 1 WAKFIL 1 0 :1:0 
+`uc 1 WFT 1 0 :2:1 
+`uc 1 BUSY 1 0 :1:3 
+`uc 1 BRSDIS 1 0 :1:4 
+`uc 1 SIDL 1 0 :1:5 
+`uc 1 FRZ 1 0 :1:6 
+`uc 1 ON 1 0 :1:7 
+]
+"8962
+[s S112 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 WFT0 1 0 :1:1 
+`uc 1 WFT1 1 0 :1:2 
+]
+[u S116 . 1 `S104 1 . 1 0 `S112 1 . 1 0 ]
+[v _C1CONHbits C1CONHbits `VES116  1 e 1 @257 ]
+"9012
+[v _C1CONU C1CONU `VEuc  1 e 1 @258 ]
+[s S207 . 1 `uc 1 RTXAT 1 0 :1:0 
+`uc 1 ESIGM 1 0 :1:1 
+`uc 1 SERR2LOM 1 0 :1:2 
+`uc 1 STEF 1 0 :1:3 
+`uc 1 TXQEN 1 0 :1:4 
+`uc 1 OPMOD 1 0 :3:5 
+]
+"9033
+[s S214 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 OPMOD0 1 0 :1:5 
+`uc 1 OPMOD1 1 0 :1:6 
+`uc 1 OPMOD2 1 0 :1:7 
+]
+[u S219 . 1 `S207 1 . 1 0 `S214 1 . 1 0 ]
+[v _C1CONUbits C1CONUbits `VES219  1 e 1 @258 ]
+[s S158 . 1 `uc 1 REQOP 1 0 :3:0 
+`uc 1 ABAT 1 0 :1:3 
+`uc 1 TXBWS 1 0 :4:4 
+]
+"9105
+[s S162 . 1 `uc 1 REQOP0 1 0 :1:0 
+`uc 1 REQOP1 1 0 :1:1 
+`uc 1 REQOP2 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 TXBWS0 1 0 :1:4 
+`uc 1 TXBWS1 1 0 :1:5 
+`uc 1 TXBWS2 1 0 :1:6 
+`uc 1 TXBWS3 1 0 :1:7 
+]
+[u S171 . 1 `S158 1 . 1 0 `S162 1 . 1 0 ]
+[v _C1CONTbits C1CONTbits `VES171  1 e 1 @259 ]
+"9160
+[v _C1NBTCFGL C1NBTCFGL `VEuc  1 e 1 @260 ]
+"9224
+[v _C1NBTCFGH C1NBTCFGH `VEuc  1 e 1 @261 ]
+"9288
+[v _C1NBTCFGU C1NBTCFGU `VEuc  1 e 1 @262 ]
+"9358
+[v _C1NBTCFGT C1NBTCFGT `VEuc  1 e 1 @263 ]
+[s S188 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 TXATIF 1 0 :1:2 
+`uc 1 RXOVIF 1 0 :1:3 
+`uc 1 SERRIF 1 0 :1:4 
+`uc 1 CERRIF 1 0 :1:5 
+`uc 1 WAKIF 1 0 :1:6 
+`uc 1 IVMIF 1 0 :1:7 
+]
+"10394
+[u S196 . 1 `S188 1 . 1 0 ]
+[v _C1INTHbits C1INTHbits `VES196  1 e 1 @285 ]
+[s S311 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 TXATIE 1 0 :1:2 
+`uc 1 RXOVIE 1 0 :1:3 
+`uc 1 SERRIE 1 0 :1:4 
+`uc 1 CERRIE 1 0 :1:5 
+`uc 1 WAKIE 1 0 :1:6 
+`uc 1 IVMIE 1 0 :1:7 
+]
+"10489
+[u S319 . 1 `S311 1 . 1 0 ]
+[v _C1INTTbits C1INTTbits `VES319  1 e 1 @287 ]
+[s S294 . 1 `uc 1 EWARN 1 0 :1:0 
+`uc 1 RXWARN 1 0 :1:1 
+`uc 1 TXWARN 1 0 :1:2 
+`uc 1 RXBP 1 0 :1:3 
+`uc 1 TXBP 1 0 :1:4 
+`uc 1 TXBO 1 0 :1:5 
+]
+"12106
+[u S301 . 1 `S294 1 . 1 0 ]
+[v _C1TRECUbits C1TRECUbits `VES301  1 e 1 @310 ]
+"13159
+[v _C1FIFOBA C1FIFOBA `VEul  1 e 4 @332 ]
+"13446
+[v _C1TXQCONL C1TXQCONL `VEuc  1 e 1 @336 ]
+"14077
+[v _C1FIFOCON1L C1FIFOCON1L `VEuc  1 e 1 @348 ]
+"14139
+[v _C1FIFOCON1H C1FIFOCON1H `VEuc  1 e 1 @349 ]
+"14171
+[v _C1FIFOCON1U C1FIFOCON1U `VEuc  1 e 1 @350 ]
+"14241
+[v _C1FIFOCON1T C1FIFOCON1T `VEuc  1 e 1 @351 ]
+"24293
+[v _RB4PPS RB4PPS `VEuc  1 e 1 @525 ]
+"24893
+[v _CANRXPPS CANRXPPS `VEuc  1 e 1 @573 ]
+"59137
+[v _ANSELA ANSELA `VEuc  1 e 1 @1024 ]
+"59199
+[v _WPUA WPUA `VEuc  1 e 1 @1025 ]
+"59261
+[v _ODCONA ODCONA `VEuc  1 e 1 @1026 ]
+"59323
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @1027 ]
+"59385
+[v _INLVLA INLVLA `VEuc  1 e 1 @1028 ]
+"59633
+[v _ANSELB ANSELB `VEuc  1 e 1 @1032 ]
+"59695
+[v _WPUB WPUB `VEuc  1 e 1 @1033 ]
+"59757
+[v _ODCONB ODCONB `VEuc  1 e 1 @1034 ]
+"59819
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @1035 ]
+"59881
+[v _INLVLB INLVLB `VEuc  1 e 1 @1036 ]
+"60129
+[v _ANSELC ANSELC `VEuc  1 e 1 @1040 ]
+"60191
+[v _WPUC WPUC `VEuc  1 e 1 @1041 ]
+"60253
+[v _ODCONC ODCONC `VEuc  1 e 1 @1042 ]
+"60315
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @1043 ]
+"60377
+[v _INLVLC INLVLC `VEuc  1 e 1 @1044 ]
+"60625
+[v _WPUE WPUE `VEuc  1 e 1 @1057 ]
+"60646
+[v _INLVLE INLVLE `VEuc  1 e 1 @1060 ]
+"68034
+[v _LATA LATA `VEuc  1 e 1 @1214 ]
+"68096
+[v _LATB LATB `VEuc  1 e 1 @1215 ]
+[s S522 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"68113
+[u S531 . 1 `S522 1 . 1 0 ]
+"68113
+"68113
+[v _LATBbits LATBbits `VES531  1 e 1 @1215 ]
+"68158
+[v _LATC LATC `VEuc  1 e 1 @1216 ]
+[s S480 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 LATC3 1 0 :1:3 
+`uc 1 LATC4 1 0 :1:4 
+`uc 1 LATC5 1 0 :1:5 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"68175
+[u S489 . 1 `S480 1 . 1 0 ]
+"68175
+"68175
+[v _LATCbits LATCbits `VES489  1 e 1 @1216 ]
+"68220
+[v _TRISA TRISA `VEuc  1 e 1 @1222 ]
+"68282
+[v _TRISB TRISB `VEuc  1 e 1 @1223 ]
+"68344
+[v _TRISC TRISC `VEuc  1 e 1 @1224 ]
+"68406
+[v _TRISE TRISE `VEuc  1 e 1 @1226 ]
+[s S501 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+`uc 1 RA7 1 0 :1:7 
+]
+"68444
+[u S510 . 1 `S501 1 . 1 0 ]
+"68444
+"68444
+[v _PORTAbits PORTAbits `VES510  1 e 1 @1230 ]
+"84 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[v _DLC_BYTES DLC_BYTES `C[9]uc  1 s 9 DLC_BYTES ]
+"42 D:\yiming\00work\CAN_TX_V01.X\main.c
+[v _main main `(i  1 e 2 0 ]
+{
+"59
+[v main@data data `[8]uc  1 a 8 30 ]
+[s S238 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+"58
+[u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
+[s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v main@msg msg `S247  1 a 7 38 ]
+"131
+} 0
+"50 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"56
+} 0
+"72
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+{
+"92
+} 0
+"55 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"118
+} 0
+"58 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"70
+} 0
+"115 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
+{
+"140
+} 0
+"86
+[v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
+{
+"99
+} 0
+"142
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E83  1 e 1 0 ]
+{
+[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 wreg ]
+"143
+[v CAN1_OperationModeSet@status status `E83  1 a 1 1 ]
+"144
+[v CAN1_OperationModeSet@opMode opMode `E73  1 a 1 0 ]
+"142
+[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 wreg ]
+[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 2 ]
+"162
+} 1
+"101
+[v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
+{
+"113
+} 0
+"258
+[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E88  1 e 1 0 ]
+{
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
+"259
+[v CAN1_TransmitFIFOStatusGet@status status `E88  1 a 1 2 ]
+"258
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 3 ]
+"266
+} 1
+"237
+[v _CAN1_Transmit CAN1_Transmit `(E67  1 e 1 0 ]
+{
+[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
+"244
+[v CAN1_Transmit@txFifoObj txFifoObj `*.39uc  1 a 2 25 ]
+"239
+[v CAN1_Transmit@status status `E67  1 a 1 24 ]
+"237
+[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
+[s S238 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+"238
+[u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
+[s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v CAN1_Transmit@txCanMsg txCanMsg `*.39S247  1 p 2 22 ]
+"237
+[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 27 ]
+"255
+} 1
+"166
+[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
+{
+[v isTxChannel@channel channel `uc  1 p 1 wreg ]
+[v isTxChannel@channel channel `uc  1 p 1 wreg ]
+[v isTxChannel@channel channel `uc  1 p 1 1 ]
+"168
+} 1
+"174
+[v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
+{
+"175
+[v WriteMessageToFifo@msgId msgId `ul  1 a 4 18 ]
+"176
+[v WriteMessageToFifo@status status `uc  1 a 1 17 ]
+"174
+[v WriteMessageToFifo@txFifoObj txFifoObj `*.39uc  1 p 2 11 ]
+[s S238 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+[u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
+[s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v WriteMessageToFifo@txCanMsg txCanMsg `*.39S247  1 p 2 13 ]
+"208
+} 0
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memcpy.c
+[v _memcpy memcpy `(*.39v  1 e 2 0 ]
+{
+"8
+[v memcpy@s s `*.39Cuc  1 a 2 8 ]
+"7
+[v memcpy@d d `*.39uc  1 a 2 6 ]
+"9
+[v memcpy@tmp tmp `uc  1 a 1 10 ]
+"4
+[v memcpy@d1 d1 `*.39v  1 p 2 0 ]
+[v memcpy@s1 s1 `*.39Cv  1 p 2 2 ]
+[v memcpy@n n `ui  1 p 2 4 ]
+"18
+} 0
+"210 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[v _ValidateTransmission ValidateTransmission `(E67  1 s 1 ValidateTransmission ]
+{
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
+[s S238 . 1 `uc 1 idType 1 0 :1:0 
+`uc 1 frameType 1 0 :1:1 
+`uc 1 dlc 1 0 :4:2 
+`uc 1 formatType 1 0 :1:6 
+`uc 1 brs 1 0 :1:7 
+]
+"213
+[u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
+[v ValidateTransmission@field field `S244  1 a 1 8 ]
+"212
+[v ValidateTransmission@txMsgStatus txMsgStatus `E67  1 a 1 7 ]
+"210
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
+"211
+[s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
+[v ValidateTransmission@txCanMsg txCanMsg `*.39S247  1 p 2 1 ]
+[v ValidateTransmission@validChannel validChannel `uc  1 p 1 6 ]
+"235
+} 1
+"170
+[v _GetTxFifoStatus GetTxFifoStatus `(E88  1 s 1 GetTxFifoStatus ]
+{
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
+[v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 0 ]
+"172
+} 1
+"164
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E73  1 e 1 0 ]
+{
+} 0
