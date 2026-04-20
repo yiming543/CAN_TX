@@ -7,321 +7,7 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "mcc_generated_files/can1.c" 2
-# 49 "mcc_generated_files/can1.c"
-# 1 "mcc_generated_files/can1.h" 1
-# 54 "mcc_generated_files/can1.h"
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
-# 55 "mcc_generated_files/can1.h" 2
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 1 3
-
-
-
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/musl_xc8.h" 1 3
-# 5 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
-# 26 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 3
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 1 3
-# 133 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef unsigned __int24 uintptr_t;
-# 148 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef __int24 intptr_t;
-# 164 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef signed char int8_t;
-
-
-
-
-typedef short int16_t;
-
-
-
-
-typedef __int24 int24_t;
-
-
-
-
-typedef long int32_t;
-
-
-
-
-
-typedef long long int64_t;
-# 194 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef long long intmax_t;
-
-
-
-
-
-typedef unsigned char uint8_t;
-
-
-
-
-typedef unsigned short uint16_t;
-
-
-
-
-typedef __uint24 uint24_t;
-
-
-
-
-typedef unsigned long uint32_t;
-
-
-
-
-
-typedef unsigned long long uint64_t;
-# 235 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef unsigned long long uintmax_t;
-# 27 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
-
-typedef int8_t int_fast8_t;
-
-typedef int64_t int_fast64_t;
-
-
-typedef int8_t int_least8_t;
-typedef int16_t int_least16_t;
-
-typedef int24_t int_least24_t;
-typedef int24_t int_fast24_t;
-
-typedef int32_t int_least32_t;
-
-typedef int64_t int_least64_t;
-
-
-typedef uint8_t uint_fast8_t;
-
-typedef uint64_t uint_fast64_t;
-
-
-typedef uint8_t uint_least8_t;
-typedef uint16_t uint_least16_t;
-
-typedef uint24_t uint_least24_t;
-typedef uint24_t uint_fast24_t;
-
-typedef uint32_t uint_least32_t;
-
-typedef uint64_t uint_least64_t;
-# 148 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 3
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/stdint.h" 1 3
-typedef int16_t int_fast16_t;
-typedef int32_t int_fast32_t;
-typedef uint16_t uint_fast16_t;
-typedef uint32_t uint_fast32_t;
-# 149 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
-# 56 "mcc_generated_files/can1.h" 2
-# 1 "mcc_generated_files/can_types.h" 1
-# 65 "mcc_generated_files/can_types.h"
-typedef union
-{
-    uint8_t msgfields;
-    struct
-    {
-        uint8_t idType:1;
-        uint8_t frameType:1;
-        uint8_t dlc:4;
-        uint8_t formatType:1;
-        uint8_t brs:1;
-    };
-} CAN_MSG_FIELD;
-
-typedef struct
-{
-    uint32_t msgId;
-    CAN_MSG_FIELD field;
-    uint8_t *data;
-} CAN_MSG_OBJ;
-# 94 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_NON_BRS_MODE = 0,
-    CAN_BRS_MODE = 1
-} CAN_MSG_OBJ_BRS_MODE;
-# 109 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_FRAME_STD = 0,
-    CAN_FRAME_EXT = 1,
-} CAN_MSG_OBJ_ID_TYPE;
-# 124 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_FRAME_DATA = 0,
-    CAN_FRAME_RTR = 1,
-} CAN_MSG_OBJ_FRAME_TYPE;
-# 139 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_2_0_FORMAT = 0,
-    CAN_FD_FORMAT = 1
-} CAN_MSG_OBJ_TYPE;
-# 154 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_TX_MSG_REQUEST_SUCCESS = 0,
-    CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR = 1,
-    CAN_TX_MSG_REQUEST_BRS_ERROR = 2,
-    CAN_TX_MSG_REQUEST_FIFO_FULL = 3,
-} CAN_TX_MSG_REQUEST_STATUS;
-# 171 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_NORMAL_FD_MODE = 0,
-    CAN_DISABLE_MODE = 1,
-    CAN_INTERNAL_LOOPBACK_MODE = 2,
-    CAN_LISTEN_ONLY_MODE = 3,
-    CAN_CONFIGURATION_MODE = 4,
-    CAN_EXTERNAL_LOOPBACK_MODE = 5,
-    CAN_NORMAL_2_0_MODE = 6,
-    CAN_RESTRICTED_OPERATION_MODE =7,
-} CAN_OP_MODES;
-# 192 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_OP_MODE_REQUEST_SUCCESS,
-    CAN_OP_MODE_REQUEST_FAIL,
-    CAN_OP_MODE_SYS_ERROR_OCCURED
-} CAN_OP_MODE_STATUS;
-# 208 "mcc_generated_files/can_types.h"
-typedef enum
-{
-    CAN_TX_FIFO_FULL,
-    CAN_TX_FIFO_AVAILABLE,
-} CAN_TX_FIFO_STATUS;
-# 223 "mcc_generated_files/can_types.h"
-typedef enum
-{
-
-    DLC_0,
-    DLC_1,
-    DLC_2,
-    DLC_3,
-    DLC_4,
-    DLC_5,
-    DLC_6,
-    DLC_7,
-    DLC_8,
-
-
-
-    DLC_12,
-    DLC_16,
-    DLC_20,
-    DLC_24,
-    DLC_32,
-    DLC_48,
-    DLC_64,
-} CAN_DLC;
-# 57 "mcc_generated_files/can1.h" 2
-
-
-
-
-typedef enum
-{
-    FIFO1 = 1
-} CAN1_TX_FIFO_CHANNELS;
-# 102 "mcc_generated_files/can1.h"
-void CAN1_Initialize(void);
-# 143 "mcc_generated_files/can1.h"
-CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES reqestMode);
-# 181 "mcc_generated_files/can1.h"
-CAN_OP_MODES CAN1_OperationModeGet(void);
-# 241 "mcc_generated_files/can1.h"
-CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg);
-# 297 "mcc_generated_files/can1.h"
-_Bool CAN1_IsBusOff(void);
-# 355 "mcc_generated_files/can1.h"
-_Bool CAN1_IsTxErrorPassive(void);
-# 414 "mcc_generated_files/can1.h"
-_Bool CAN1_IsTxErrorWarning(void);
-# 473 "mcc_generated_files/can1.h"
-_Bool CAN1_IsTxErrorActive(void);
-# 521 "mcc_generated_files/can1.h"
-_Bool CAN1_IsRxErrorPassive(void);
-# 569 "mcc_generated_files/can1.h"
-_Bool CAN1_IsRxErrorWarning(void);
-# 617 "mcc_generated_files/can1.h"
-_Bool CAN1_IsRxErrorActive(void);
-# 668 "mcc_generated_files/can1.h"
-void CAN1_Sleep(void);
-# 722 "mcc_generated_files/can1.h"
-CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel);
-# 767 "mcc_generated_files/can1.h"
-void CAN1_SetFIFO1nullHandler(void (*handler)(void));
-# 50 "mcc_generated_files/can1.c" 2
-
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 1 3
-# 10 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 3
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/features.h" 1 3
-# 11 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 2 3
-# 25 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 3
-# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 1 3
-# 128 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef unsigned size_t;
-# 421 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
-typedef struct __locale_struct * locale_t;
-# 26 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 2 3
-
-void *memcpy (void *restrict, const void *restrict, size_t);
-void *memmove (void *, const void *, size_t);
-void *memset (void *, int, size_t);
-int memcmp (const void *, const void *, size_t);
-void *memchr (const void *, int, size_t);
-
-char *strcpy (char *restrict, const char *restrict);
-char *strncpy (char *restrict, const char *restrict, size_t);
-
-char *strcat (char *restrict, const char *restrict);
-char *strncat (char *restrict, const char *restrict, size_t);
-
-int strcmp (const char *, const char *);
-int strncmp (const char *, const char *, size_t);
-
-int strcoll (const char *, const char *);
-size_t strxfrm (char *restrict, const char *restrict, size_t);
-
-char *strchr (const char *, int);
-char *strrchr (const char *, int);
-
-size_t strcspn (const char *, const char *);
-size_t strspn (const char *, const char *);
-char *strpbrk (const char *, const char *);
-char *strstr (const char *, const char *);
-char *strtok (char *restrict, const char *restrict);
-
-size_t strlen (const char *);
-
-char *strerror (int);
-
-
-
-
-char *strtok_r (char *restrict, const char *restrict, char **restrict);
-int strerror_r (int, char *, size_t);
-char *stpcpy(char *restrict, const char *restrict);
-char *stpncpy(char *restrict, const char *restrict, size_t);
-size_t strnlen (const char *, size_t);
-char *strdup (const char *);
-char *strndup (const char *, size_t);
-char *strsignal(int);
-char *strerror_l (int, locale_t);
-int strcoll_l (const char *, const char *, locale_t);
-size_t strxfrm_l (char *restrict, const char *restrict, size_t, locale_t);
-
-
-
-
-void *memccpy (void *restrict, const void *restrict, int, size_t);
-# 52 "mcc_generated_files/can1.c" 2
+# 47 "mcc_generated_files/can1.c"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
 # 18 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 3
 extern const char __xc8_OPTIM_SPEED;
@@ -334,10 +20,28 @@ extern double __fpnormalize(double);
 
 
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdlib.h" 1 3
+
+
+
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/musl_xc8.h" 1 3
+# 5 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdlib.h" 2 3
+
+
+
+
+
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/features.h" 1 3
+# 11 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdlib.h" 2 3
 # 21 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdlib.h" 3
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 1 3
 # 24 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
 typedef long int wchar_t;
+# 128 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef unsigned size_t;
+# 174 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef __int24 int24_t;
+# 210 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef __uint24 uint24_t;
 # 22 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdlib.h" 2 3
 
 int atoi (const char *);
@@ -425,7 +129,91 @@ extern void __builtin_software_breakpoint(void);
 
 
 
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 1 3
+# 26 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 3
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 1 3
+# 133 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef unsigned __int24 uintptr_t;
+# 148 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef __int24 intptr_t;
+# 164 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef signed char int8_t;
 
+
+
+
+typedef short int16_t;
+# 179 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef long int32_t;
+
+
+
+
+
+typedef long long int64_t;
+# 194 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef long long intmax_t;
+
+
+
+
+
+typedef unsigned char uint8_t;
+
+
+
+
+typedef unsigned short uint16_t;
+# 215 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef unsigned long uint32_t;
+
+
+
+
+
+typedef unsigned long long uint64_t;
+# 235 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef unsigned long long uintmax_t;
+# 27 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
+
+typedef int8_t int_fast8_t;
+
+typedef int64_t int_fast64_t;
+
+
+typedef int8_t int_least8_t;
+typedef int16_t int_least16_t;
+
+typedef int24_t int_least24_t;
+typedef int24_t int_fast24_t;
+
+typedef int32_t int_least32_t;
+
+typedef int64_t int_least64_t;
+
+
+typedef uint8_t uint_fast8_t;
+
+typedef uint64_t uint_fast64_t;
+
+
+typedef uint8_t uint_least8_t;
+typedef uint16_t uint_least16_t;
+
+typedef uint24_t uint_least24_t;
+typedef uint24_t uint_fast24_t;
+
+typedef uint32_t uint_least32_t;
+
+typedef uint64_t uint_least64_t;
+# 148 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 3
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/stdint.h" 1 3
+typedef int16_t int_fast16_t;
+typedef int32_t int_fast32_t;
+typedef uint16_t uint_fast16_t;
+typedef uint32_t uint_fast32_t;
+# 149 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
+# 5 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/builtins.h" 2 3
 
 
 #pragma intrinsic(__nop)
@@ -38633,223 +38421,476 @@ __attribute__((__unsupported__("The READTIMER" "0" "() macro is not available wi
 unsigned char __t1rd16on(void);
 unsigned char __t3rd16on(void);
 # 34 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
-# 53 "mcc_generated_files/can1.c" 2
-# 70 "mcc_generated_files/can1.c"
-struct CAN_FIFOREG {
-  uint8_t CONL;
-  uint8_t CONH;
-  uint8_t CONU;
-  uint8_t CONT;
-  uint8_t STAL;
-  uint8_t STAH;
-  uint8_t STAU;
-  uint8_t STAT;
-  uint32_t UA;
+# 48 "mcc_generated_files/can1.c" 2
+
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 1 3
+# 25 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 3
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 1 3
+# 421 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/bits/alltypes.h" 3
+typedef struct __locale_struct * locale_t;
+# 26 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/string.h" 2 3
+
+void *memcpy (void *restrict, const void *restrict, size_t);
+void *memmove (void *, const void *, size_t);
+void *memset (void *, int, size_t);
+int memcmp (const void *, const void *, size_t);
+void *memchr (const void *, int, size_t);
+
+char *strcpy (char *restrict, const char *restrict);
+char *strncpy (char *restrict, const char *restrict, size_t);
+
+char *strcat (char *restrict, const char *restrict);
+char *strncat (char *restrict, const char *restrict, size_t);
+
+int strcmp (const char *, const char *);
+int strncmp (const char *, const char *, size_t);
+
+int strcoll (const char *, const char *);
+size_t strxfrm (char *restrict, const char *restrict, size_t);
+
+char *strchr (const char *, int);
+char *strrchr (const char *, int);
+
+size_t strcspn (const char *, const char *);
+size_t strspn (const char *, const char *);
+char *strpbrk (const char *, const char *);
+char *strstr (const char *, const char *);
+char *strtok (char *restrict, const char *restrict);
+
+size_t strlen (const char *);
+
+char *strerror (int);
+
+
+
+
+char *strtok_r (char *restrict, const char *restrict, char **restrict);
+int strerror_r (int, char *, size_t);
+char *stpcpy(char *restrict, const char *restrict);
+char *stpncpy(char *restrict, const char *restrict, size_t);
+size_t strnlen (const char *, size_t);
+char *strdup (const char *);
+char *strndup (const char *, size_t);
+char *strsignal(int);
+char *strerror_l (int, locale_t);
+int strcoll_l (const char *, const char *, locale_t);
+size_t strxfrm_l (char *restrict, const char *restrict, size_t, locale_t);
+
+
+
+
+void *memccpy (void *restrict, const void *restrict, int, size_t);
+# 50 "mcc_generated_files/can1.c" 2
+# 1 "mcc_generated_files/can1.h" 1
+# 54 "mcc_generated_files/can1.h"
+# 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
+# 55 "mcc_generated_files/can1.h" 2
+
+# 1 "mcc_generated_files/can_types.h" 1
+# 65 "mcc_generated_files/can_types.h"
+typedef union
+{
+    uint8_t msgfields;
+    struct
+    {
+        uint8_t idType:1;
+        uint8_t frameType:1;
+        uint8_t dlc:4;
+        uint8_t formatType:1;
+        uint8_t brs:1;
+    };
+} CAN_MSG_FIELD;
+
+typedef struct
+{
+    uint32_t msgId;
+    CAN_MSG_FIELD field;
+    uint8_t *data;
+} CAN_MSG_OBJ;
+# 94 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_NON_BRS_MODE = 0,
+    CAN_BRS_MODE = 1
+} CAN_MSG_OBJ_BRS_MODE;
+# 109 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_FRAME_STD = 0,
+    CAN_FRAME_EXT = 1,
+} CAN_MSG_OBJ_ID_TYPE;
+# 124 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_FRAME_DATA = 0,
+    CAN_FRAME_RTR = 1,
+} CAN_MSG_OBJ_FRAME_TYPE;
+# 139 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_2_0_FORMAT = 0,
+    CAN_FD_FORMAT = 1
+} CAN_MSG_OBJ_TYPE;
+# 154 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_TX_MSG_REQUEST_SUCCESS = 0,
+    CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR = 1,
+    CAN_TX_MSG_REQUEST_BRS_ERROR = 2,
+    CAN_TX_MSG_REQUEST_FIFO_FULL = 3,
+} CAN_TX_MSG_REQUEST_STATUS;
+# 171 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_NORMAL_FD_MODE = 0,
+    CAN_DISABLE_MODE = 1,
+    CAN_INTERNAL_LOOPBACK_MODE = 2,
+    CAN_LISTEN_ONLY_MODE = 3,
+    CAN_CONFIGURATION_MODE = 4,
+    CAN_EXTERNAL_LOOPBACK_MODE = 5,
+    CAN_NORMAL_2_0_MODE = 6,
+    CAN_RESTRICTED_OPERATION_MODE =7,
+} CAN_OP_MODES;
+# 192 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_OP_MODE_REQUEST_SUCCESS,
+    CAN_OP_MODE_REQUEST_FAIL,
+    CAN_OP_MODE_SYS_ERROR_OCCURED
+} CAN_OP_MODE_STATUS;
+# 208 "mcc_generated_files/can_types.h"
+typedef enum
+{
+    CAN_TX_FIFO_FULL,
+    CAN_TX_FIFO_AVAILABLE,
+} CAN_TX_FIFO_STATUS;
+# 223 "mcc_generated_files/can_types.h"
+typedef enum
+{
+
+    DLC_0,
+    DLC_1,
+    DLC_2,
+    DLC_3,
+    DLC_4,
+    DLC_5,
+    DLC_6,
+    DLC_7,
+    DLC_8,
+
+
+
+    DLC_12,
+    DLC_16,
+    DLC_20,
+    DLC_24,
+    DLC_32,
+    DLC_48,
+    DLC_64,
+} CAN_DLC;
+# 57 "mcc_generated_files/can1.h" 2
+
+
+
+
+typedef enum
+{
+    FIFO1 = 1
+} CAN1_TX_FIFO_CHANNELS;
+# 102 "mcc_generated_files/can1.h"
+void CAN1_Initialize(void);
+# 143 "mcc_generated_files/can1.h"
+CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES reqestMode);
+# 181 "mcc_generated_files/can1.h"
+CAN_OP_MODES CAN1_OperationModeGet(void);
+# 241 "mcc_generated_files/can1.h"
+CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg);
+# 297 "mcc_generated_files/can1.h"
+_Bool CAN1_IsBusOff(void);
+# 355 "mcc_generated_files/can1.h"
+_Bool CAN1_IsTxErrorPassive(void);
+# 414 "mcc_generated_files/can1.h"
+_Bool CAN1_IsTxErrorWarning(void);
+# 473 "mcc_generated_files/can1.h"
+_Bool CAN1_IsTxErrorActive(void);
+# 521 "mcc_generated_files/can1.h"
+_Bool CAN1_IsRxErrorPassive(void);
+# 569 "mcc_generated_files/can1.h"
+_Bool CAN1_IsRxErrorWarning(void);
+# 617 "mcc_generated_files/can1.h"
+_Bool CAN1_IsRxErrorActive(void);
+# 668 "mcc_generated_files/can1.h"
+void CAN1_Sleep(void);
+# 722 "mcc_generated_files/can1.h"
+CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel);
+# 767 "mcc_generated_files/can1.h"
+void CAN1_SetFIFO1nullHandler(void (*handler)(void));
+# 51 "mcc_generated_files/can1.c" 2
+# 69 "mcc_generated_files/can1.c"
+struct CAN_FIFOREG
+{
+    uint8_t CONL;
+    uint8_t CONH;
+    uint8_t CONU;
+    uint8_t CONT;
+    uint8_t STAL;
+    uint8_t STAH;
+    uint8_t STAU;
+    uint8_t STAT;
+    uint32_t UA;
 };
 
-static volatile struct CAN_FIFOREG *const FIFO =
-    (struct CAN_FIFOREG *)&C1TXQCONL;
+static volatile struct CAN_FIFOREG * const FIFO = (struct CAN_FIFOREG *)&C1TXQCONL;
 static const uint8_t DLC_BYTES[] = {0U, 1U, 2U, 3U, 4U, 5U, 6U, 7U, 8U};
 
-static void CAN1_TX_FIFO_Configuration(void) {
 
 
-  C1FIFOCON1L = 0x80;
+static void CAN1_TX_FIFO_Configuration(void)
+{
+
+    C1FIFOCON1L = 0x80;
 
 
-  C1FIFOCON1H = 0x04;
+    C1FIFOCON1H = 0x04;
 
 
-  C1FIFOCON1U = 0x60;
+    C1FIFOCON1U = 0x60;
 
 
-  C1FIFOCON1T = 0x05;
+    C1FIFOCON1T = 0x05;
+
 }
 
-static void CAN1_BitRateConfiguration(void) {
+static void CAN1_BitRateConfiguration(void)
+{
 
-  C1NBTCFGL = 0x2F;
-
-
-  C1NBTCFGH = 0x2F;
+    C1NBTCFGL = 0x03;
 
 
-  C1NBTCFGU = 0x8E;
+    C1NBTCFGH = 0x03;
 
 
-  C1NBTCFGT = 0x01;
+    C1NBTCFGU = 0x0A;
+
+
+    C1NBTCFGT = 0x17;
+
 }
 
-void CAN1_Initialize(void) {
 
-  C1CONHbits.ON = 1;
+void CAN1_Initialize(void)
+{
 
-  if (CAN_OP_MODE_REQUEST_SUCCESS ==
-      CAN1_OperationModeSet(CAN_CONFIGURATION_MODE)) {
+    C1CONHbits.ON = 1;
 
+    if (CAN_OP_MODE_REQUEST_SUCCESS == CAN1_OperationModeSet(CAN_CONFIGURATION_MODE))
+    {
 
-    C1FIFOBA = 0x2600;
-
-
-    C1CONL = 0x60;
+        C1FIFOBA = 0x2600;
 
 
-
-    C1CONH = 0x97;
-
+        C1CONL = 0x60;
 
 
-    C1CONU = 0x00;
+        C1CONH = 0x97;
 
-    CAN1_BitRateConfiguration();
-    CAN1_TX_FIFO_Configuration();
-    CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
-  }
-}
 
-CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES requestMode) {
-  CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCCESS;
-  CAN_OP_MODES opMode = CAN1_OperationModeGet();
+        C1CONU = 0x00;
 
-  if (CAN_CONFIGURATION_MODE == opMode || CAN_DISABLE_MODE == requestMode ||
-      CAN_CONFIGURATION_MODE == requestMode) {
-    C1CONTbits.REQOP = requestMode;
-
-    while (C1CONUbits.OPMOD != requestMode) {
-
-      if (1 == C1INTHbits.SERRIF) {
-        status = CAN_OP_MODE_SYS_ERROR_OCCURED;
-        break;
-      }
+        CAN1_BitRateConfiguration();
+        CAN1_TX_FIFO_Configuration();
+        CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
     }
-  } else {
-    status = CAN_OP_MODE_REQUEST_FAIL;
-  }
-
-  return status;
 }
 
-CAN_OP_MODES CAN1_OperationModeGet(void) { return C1CONUbits.OPMOD; }
+CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES requestMode)
+{
+    CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCCESS;
+    CAN_OP_MODES opMode = CAN1_OperationModeGet();
 
-static _Bool isTxChannel(uint8_t channel) {
-  return channel < 4u && (FIFO[channel].CONL & 0x80);
+    if (CAN_CONFIGURATION_MODE == opMode
+            || CAN_DISABLE_MODE == requestMode
+            || CAN_CONFIGURATION_MODE == requestMode)
+    {
+        C1CONTbits.REQOP = requestMode;
+
+        while (C1CONUbits.OPMOD != requestMode)
+        {
+
+            if (1 == C1INTHbits.SERRIF)
+            {
+                status = CAN_OP_MODE_SYS_ERROR_OCCURED;
+                break;
+            }
+        }
+    }
+    else
+    {
+        status = CAN_OP_MODE_REQUEST_FAIL;
+    }
+
+    return status;
 }
 
-static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel) {
-  return (FIFO[validChannel].STAL & 0x1);
+CAN_OP_MODES CAN1_OperationModeGet(void)
+{
+    return C1CONUbits.OPMOD;
 }
 
-static void WriteMessageToFifo(uint8_t *txFifoObj, CAN_MSG_OBJ *txCanMsg) {
-  uint32_t msgId = txCanMsg->msgId;
-  uint8_t status;
-  const uint8_t payloadOffsetBytes = 4U
-                                     + 1U
-                                     + 1U
-                                     + 2U;
 
-  if (CAN_FRAME_EXT == txCanMsg->field.idType) {
-    txFifoObj[1] = (msgId << (3U)) & (0xF8U);
-    msgId >>= (5U);
-    txFifoObj[2] = msgId;
+static _Bool isTxChannel(uint8_t channel)
+{
+    return channel < 4u && (FIFO[channel].CONL & 0x80);
+}
+
+static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel)
+{
+    return (FIFO[validChannel].STAL & 0x1);
+}
+
+static void WriteMessageToFifo(uint8_t *txFifoObj, CAN_MSG_OBJ *txCanMsg)
+{
+    uint32_t msgId = txCanMsg->msgId;
+    uint8_t status;
+    const uint8_t payloadOffsetBytes =
+              4U
+            + 1U
+            + 1U
+            + 2U;
+
+    if (CAN_FRAME_EXT == txCanMsg->field.idType)
+    {
+        txFifoObj[1] = (msgId << (3U)) & (0xF8U);
+        msgId >>= (5U);
+        txFifoObj[2] = msgId;
+        msgId >>= (8U);
+        txFifoObj[3] = (msgId & (0x1FU));
+        msgId >>= (5U);
+    }
+    else
+    {
+        txFifoObj[1] = txFifoObj[2] = txFifoObj[3] = 0;
+    }
+
+    txFifoObj[0] = msgId;
     msgId >>= (8U);
-    txFifoObj[3] = (msgId & (0x1FU));
-    msgId >>= (5U);
-  } else {
-    txFifoObj[1] = txFifoObj[2] = txFifoObj[3] = 0;
-  }
+    txFifoObj[1] |= (msgId & (0x07U));
 
-  txFifoObj[0] = msgId;
-  msgId >>= (8U);
-  txFifoObj[1] |= (msgId & (0x07U));
+    status = txCanMsg->field.dlc;
+    status |= (txCanMsg->field.idType << (4U));
+    status |= (txCanMsg->field.frameType << (5U));
+    status |= (txCanMsg->field.brs << (6U));
+    status |= (txCanMsg->field.formatType << (7U));
+    txFifoObj[4] = status;
 
-  status = txCanMsg->field.dlc;
-  status |= (txCanMsg->field.idType << (4U));
-  status |= (txCanMsg->field.frameType << (5U));
-  status |= (txCanMsg->field.brs << (6U));
-  status |= (txCanMsg->field.formatType << (7U));
-  txFifoObj[4] = status;
-
-  if (CAN_FRAME_DATA == txCanMsg->field.frameType) {
-    memcpy(txFifoObj + payloadOffsetBytes, txCanMsg->data,
-           (DLC_BYTES[(txCanMsg->field.dlc)]));
-  }
-}
-
-static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel,
-                                                      CAN_MSG_OBJ *txCanMsg) {
-  CAN_TX_MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_SUCCESS;
-  CAN_MSG_FIELD field = txCanMsg->field;
-  uint8_t plsize = 0;
-
-  if (CAN_BRS_MODE == field.brs &&
-      (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet())) {
-    txMsgStatus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
-  }
-
-  if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType ||
-                            CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet())) {
-    txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
-  }
-
-  if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (plsize))]))) {
-    txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
-  }
-
-  if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChannel)) {
-    txMsgStatus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
-  }
-
-  return txMsgStatus;
-}
-
-CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel,
-                                        CAN_MSG_OBJ *txCanMsg) {
-  CAN_TX_MSG_REQUEST_STATUS status = CAN_TX_MSG_REQUEST_FIFO_FULL;
-
-  if (isTxChannel(fifoChannel)) {
-    status = ValidateTransmission(fifoChannel, txCanMsg);
-    if (CAN_TX_MSG_REQUEST_SUCCESS == status) {
-      uint8_t *txFifoObj = (uint8_t *)FIFO[fifoChannel].UA;
-
-      if (txFifoObj != ((void*)0)) {
-        WriteMessageToFifo(txFifoObj, txCanMsg);
-        FIFO[fifoChannel].CONH |=
-            (0x2 | 0x1);
-      }
+    if (CAN_FRAME_DATA == txCanMsg->field.frameType)
+    {
+        memcpy(txFifoObj + payloadOffsetBytes, txCanMsg->data, (DLC_BYTES[(txCanMsg->field.dlc)]));
     }
-  }
-
-  return status;
 }
 
-CAN_TX_FIFO_STATUS
-CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel) {
-  CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
+static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel, CAN_MSG_OBJ *txCanMsg)
+{
+    CAN_TX_MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_SUCCESS;
+    CAN_MSG_FIELD field = txCanMsg->field;
+    uint8_t plsize = 0;
 
-  if (isTxChannel(fifoChannel)) {
-    status = GetTxFifoStatus(fifoChannel);
-  }
+    if (CAN_BRS_MODE == field.brs && (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+    {
+        txMsgStatus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
+    }
 
-  return status;
+    if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType || CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+    {
+        txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
+    }
+
+    if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (plsize))])))
+    {
+        txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
+    }
+
+    if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChannel))
+    {
+        txMsgStatus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
+    }
+
+    return txMsgStatus;
 }
 
-_Bool CAN1_IsBusOff(void) { return C1TRECUbits.TXBO; }
+CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg)
+{
+    CAN_TX_MSG_REQUEST_STATUS status = CAN_TX_MSG_REQUEST_FIFO_FULL;
 
-_Bool CAN1_IsRxErrorPassive(void) { return C1TRECUbits.RXBP; }
+    if (isTxChannel(fifoChannel))
+    {
+        status = ValidateTransmission(fifoChannel, txCanMsg);
+        if (CAN_TX_MSG_REQUEST_SUCCESS == status)
+        {
+            uint8_t *txFifoObj = (uint8_t *) FIFO[fifoChannel].UA;
 
-_Bool CAN1_IsRxErrorWarning(void) { return C1TRECUbits.RXWARN; }
+            if (txFifoObj != ((void*)0))
+            {
+                WriteMessageToFifo(txFifoObj, txCanMsg);
+                FIFO[fifoChannel].CONH |= (0x2 | 0x1);
+            }
+        }
+    }
 
-_Bool CAN1_IsRxErrorActive(void) { return !CAN1_IsRxErrorPassive(); }
+    return status;
+}
 
-_Bool CAN1_IsTxErrorPassive(void) { return C1TRECUbits.TXBP; }
+CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel)
+{
+    CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
 
-_Bool CAN1_IsTxErrorWarning(void) { return C1TRECUbits.TXWARN; }
+    if (isTxChannel(fifoChannel))
+    {
+        status = GetTxFifoStatus(fifoChannel);
+    }
 
-_Bool CAN1_IsTxErrorActive(void) { return !CAN1_IsTxErrorPassive(); }
+    return status;
+}
 
-void CAN1_Sleep(void) {
-  C1INTHbits.WAKIF = 0;
-  C1INTTbits.WAKIE = 1;
+_Bool CAN1_IsBusOff(void)
+{
+    return C1TRECUbits.TXBO;
+}
 
-  CAN1_OperationModeSet(CAN_DISABLE_MODE);
+_Bool CAN1_IsRxErrorPassive(void)
+{
+    return C1TRECUbits.RXBP;
+}
+
+_Bool CAN1_IsRxErrorWarning(void)
+{
+    return C1TRECUbits.RXWARN;
+}
+
+_Bool CAN1_IsRxErrorActive(void)
+{
+    return !CAN1_IsRxErrorPassive();
+}
+
+_Bool CAN1_IsTxErrorPassive(void)
+{
+    return C1TRECUbits.TXBP;
+}
+
+_Bool CAN1_IsTxErrorWarning(void)
+{
+    return C1TRECUbits.TXWARN;
+}
+
+_Bool CAN1_IsTxErrorActive(void)
+{
+    return !CAN1_IsTxErrorPassive();
+}
+
+void CAN1_Sleep(void)
+{
+    C1INTHbits.WAKIF = 0;
+    C1INTTbits.WAKIE = 1;
+
+    CAN1_OperationModeSet(CAN_DISABLE_MODE);
 }

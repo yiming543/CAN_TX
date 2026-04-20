@@ -48,42 +48,42 @@ Version 4.0 HI-TECH Software Intermediate Code
 "68113
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 68113: extern volatile LATBbits_t LATBbits __attribute__((address(0x4BF)));
 [v _LATBbits `VS3115 ~T0 @X0 0 e@1215 ]
-"107 main.c
-[; ;main.c: 107:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
+"108 main.c
+[; ;main.c: 108:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
 [c E23198 0 1 2 3 4 5 6 7 .. ]
 [n E23198 . CAN_NORMAL_FD_MODE CAN_DISABLE_MODE CAN_INTERNAL_LOOPBACK_MODE CAN_LISTEN_ONLY_MODE CAN_CONFIGURATION_MODE CAN_EXTERNAL_LOOPBACK_MODE CAN_NORMAL_2_0_MODE CAN_RESTRICTED_OPERATION_MODE  ]
 "181 ./mcc_generated_files/can1.h
 [; ;./mcc_generated_files/can1.h: 181: CAN_OP_MODES CAN1_OperationModeGet(void);
 [v _CAN1_OperationModeGet `(E23198 ~T0 @X0 0 ef ]
-"108 main.c
-[; ;main.c: 108:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
+"109 main.c
+[; ;main.c: 109:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
 [c E23208 0 1 2 .. ]
 [n E23208 . CAN_OP_MODE_REQUEST_SUCCESS CAN_OP_MODE_REQUEST_FAIL CAN_OP_MODE_SYS_ERROR_OCCURED  ]
 "143 ./mcc_generated_files/can1.h
 [; ;./mcc_generated_files/can1.h: 143: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES reqestMode);
 [v _CAN1_OperationModeSet `(E23208 ~T0 @X0 0 ef1`CE23198 ]
-"114 main.c
-[; ;main.c: 114:     msg.field.formatType = CAN_2_0_FORMAT;
+"115 main.c
+[; ;main.c: 115:     msg.field.formatType = CAN_2_0_FORMAT;
 [c E23188 0 1 .. ]
 [n E23188 . CAN_2_0_FORMAT CAN_FD_FORMAT  ]
-"115
-[; ;main.c: 115:     msg.field.brs = CAN_NON_BRS_MODE;
+"116
+[; ;main.c: 116:     msg.field.brs = CAN_NON_BRS_MODE;
 [c E23176 0 1 .. ]
 [n E23176 . CAN_NON_BRS_MODE CAN_BRS_MODE  ]
-"116
-[; ;main.c: 116:     msg.field.frameType = CAN_FRAME_DATA;
+"117
+[; ;main.c: 117:     msg.field.frameType = CAN_FRAME_DATA;
 [c E23184 0 1 .. ]
 [n E23184 . CAN_FRAME_DATA CAN_FRAME_RTR  ]
-"117
-[; ;main.c: 117:     msg.field.idType = CAN_FRAME_EXT;
+"118
+[; ;main.c: 118:     msg.field.idType = CAN_FRAME_EXT;
 [c E23180 0 1 .. ]
 [n E23180 . CAN_FRAME_STD CAN_FRAME_EXT  ]
-"118
-[; ;main.c: 118:     msg.field.dlc = DLC_8;
+"119
+[; ;main.c: 119:     msg.field.dlc = DLC_8;
 [c E23217 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 .. ]
 [n E23217 . DLC_0 DLC_1 DLC_2 DLC_3 DLC_4 DLC_5 DLC_6 DLC_7 DLC_8 DLC_12 DLC_16 DLC_20 DLC_24 DLC_32 DLC_48 DLC_64  ]
-"122
-[; ;main.c: 122:     if (CAN_TX_FIFO_AVAILABLE ==
+"123
+[; ;main.c: 123:     if (CAN_TX_FIFO_AVAILABLE ==
 [c E23213 0 1 .. ]
 [n E23213 . CAN_TX_FIFO_FULL CAN_TX_FIFO_AVAILABLE  ]
 [c E23235 1 .. ]
@@ -91,8 +91,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 "722 ./mcc_generated_files/can1.h
 [; ;./mcc_generated_files/can1.h: 722: CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel);
 [v _CAN1_TransmitFIFOStatusGet `(E23213 ~T0 @X0 0 ef1`CE23235 ]
-"124 main.c
-[; ;main.c: 124:       CAN1_Transmit(FIFO1, &msg);
+"125 main.c
+[; ;main.c: 125:       CAN1_Transmit(FIFO1, &msg);
 [c E23192 0 1 2 3 .. ]
 [n E23192 . CAN_TX_MSG_REQUEST_SUCCESS CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR CAN_TX_MSG_REQUEST_BRS_ERROR CAN_TX_MSG_REQUEST_FIFO_FULL  ]
 "241 ./mcc_generated_files/can1.h
@@ -3788,68 +3788,68 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;main.c: 104:     }
 }
 [e :U 3317 ]
-"107
-[; ;main.c: 107:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
+"108
+[; ;main.c: 108:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
 [e $ ! != -> . `E23198 6 `ui -> ( _CAN1_OperationModeGet ..  `ui 3318  ]
 {
-"108
-[; ;main.c: 108:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
-[e ( _CAN1_OperationModeSet (1 . `E23198 4 ]
 "109
-[; ;main.c: 109:       CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
-[e ( _CAN1_OperationModeSet (1 . `E23198 6 ]
+[; ;main.c: 109:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
+[e ( _CAN1_OperationModeSet (1 . `E23198 4 ]
 "110
-[; ;main.c: 110:     }
+[; ;main.c: 110:       CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
+[e ( _CAN1_OperationModeSet (1 . `E23198 6 ]
+"111
+[; ;main.c: 111:     }
 }
 [e :U 3318 ]
-"113
-[; ;main.c: 113:     msg.msgId = 0x0AF81111;
-[e = . _msg 0 -> -> 184029457 `l `ul ]
 "114
-[; ;main.c: 114:     msg.field.formatType = CAN_2_0_FORMAT;
-[e = . . . _msg 1 1 3 -> . `E23188 0 `uc ]
+[; ;main.c: 114:     msg.msgId = 0x0AF81111;
+[e = . _msg 0 -> -> 184029457 `l `ul ]
 "115
-[; ;main.c: 115:     msg.field.brs = CAN_NON_BRS_MODE;
-[e = . . . _msg 1 1 4 -> . `E23176 0 `uc ]
+[; ;main.c: 115:     msg.field.formatType = CAN_2_0_FORMAT;
+[e = . . . _msg 1 1 3 -> . `E23188 0 `uc ]
 "116
-[; ;main.c: 116:     msg.field.frameType = CAN_FRAME_DATA;
-[e = . . . _msg 1 1 1 -> . `E23184 0 `uc ]
+[; ;main.c: 116:     msg.field.brs = CAN_NON_BRS_MODE;
+[e = . . . _msg 1 1 4 -> . `E23176 0 `uc ]
 "117
-[; ;main.c: 117:     msg.field.idType = CAN_FRAME_EXT;
-[e = . . . _msg 1 1 0 -> . `E23180 1 `uc ]
+[; ;main.c: 117:     msg.field.frameType = CAN_FRAME_DATA;
+[e = . . . _msg 1 1 1 -> . `E23184 0 `uc ]
 "118
-[; ;main.c: 118:     msg.field.dlc = DLC_8;
-[e = . . . _msg 1 1 2 -> . `E23217 8 `uc ]
+[; ;main.c: 118:     msg.field.idType = CAN_FRAME_EXT;
+[e = . . . _msg 1 1 0 -> . `E23180 1 `uc ]
 "119
-[; ;main.c: 119:     msg.data = data;
+[; ;main.c: 119:     msg.field.dlc = DLC_8;
+[e = . . . _msg 1 1 2 -> . `E23217 8 `uc ]
+"120
+[; ;main.c: 120:     msg.data = data;
 [e = . _msg 2 &U _data ]
-"122
-[; ;main.c: 122:     if (CAN_TX_FIFO_AVAILABLE ==
-[e $ ! == -> . `E23213 1 `ui & -> ( _CAN1_TransmitFIFOStatusGet (1 . `E23235 0 `ui -> . `E23213 1 `ui 3319  ]
 "123
-[; ;main.c: 123:         (CAN1_TransmitFIFOStatusGet(FIFO1) & CAN_TX_FIFO_AVAILABLE)) {
-{
+[; ;main.c: 123:     if (CAN_TX_FIFO_AVAILABLE ==
+[e $ ! == -> . `E23213 1 `ui & -> ( _CAN1_TransmitFIFOStatusGet (1 . `E23235 0 `ui -> . `E23213 1 `ui 3319  ]
 "124
-[; ;main.c: 124:       CAN1_Transmit(FIFO1, &msg);
-[e ( _CAN1_Transmit (2 , . `E23235 0 &U _msg ]
+[; ;main.c: 124:         (CAN1_TransmitFIFOStatusGet(FIFO1) & CAN_TX_FIFO_AVAILABLE)) {
+{
 "125
-[; ;main.c: 125:     }
+[; ;main.c: 125:       CAN1_Transmit(FIFO1, &msg);
+[e ( _CAN1_Transmit (2 , . `E23235 0 &U _msg ]
+"126
+[; ;main.c: 126:     }
 }
 [e :U 3319 ]
-"128
-[; ;main.c: 128:     _delay((unsigned long)((100)*(48000000/4000.0)));
-[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 48000000 `l `d .4000.0 `ul ]
 "129
-[; ;main.c: 129:   }
+[; ;main.c: 129:     _delay((unsigned long)((100)*(48000000/4000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 48000000 `l `d .4000.0 `ul ]
+"130
+[; ;main.c: 130:   }
 }
 [e :U 3305 ]
 [e $U 3306  ]
 [e :U 3307 ]
-"130
-[; ;main.c: 130:   return 0;
+"131
+[; ;main.c: 131:   return 0;
 [e ) -> 0 `i ]
 [e $UE 3304  ]
-"131
-[; ;main.c: 131: }
+"132
+[; ;main.c: 132: }
 [e :UE 3304 ]
 }

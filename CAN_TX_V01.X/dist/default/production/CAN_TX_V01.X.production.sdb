@@ -3,13 +3,13 @@
 [d edition pro ]
 [d chip 18F26Q84 ]
 [d frameptr 1249 ]
-"119 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
-[e E83 . `uc
+"125 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[e E23052 . `uc
 CAN_OP_MODE_REQUEST_SUCCESS 0
 CAN_OP_MODE_REQUEST_FAIL 1
 CAN_OP_MODE_SYS_ERROR_OCCURED 2
 ]
-[e E73 . `uc
+[e E23042 . `uc
 CAN_NORMAL_FD_MODE 0
 CAN_DISABLE_MODE 1
 CAN_INTERNAL_LOOPBACK_MODE 2
@@ -19,35 +19,35 @@ CAN_EXTERNAL_LOOPBACK_MODE 5
 CAN_NORMAL_2_0_MODE 6
 CAN_RESTRICTED_OPERATION_MODE 7
 ]
-"170
-[e E88 . `uc
+"185
+[e E23057 . `uc
 CAN_TX_FIFO_FULL 0
 CAN_TX_FIFO_AVAILABLE 1
 ]
-"182
-[e E55 . `uc
+"200
+[e E23024 . `uc
 CAN_FRAME_STD 0
 CAN_FRAME_EXT 1
 ]
-"204
-[e E59 . `uc
+"225
+[e E23028 . `uc
 CAN_FRAME_DATA 0
 CAN_FRAME_RTR 1
 ]
-"210
-[e E67 . `uc
+"231
+[e E23036 . `uc
 CAN_TX_MSG_REQUEST_SUCCESS 0
 CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
 CAN_TX_MSG_REQUEST_BRS_ERROR 2
 CAN_TX_MSG_REQUEST_FIFO_FULL 3
 ]
-"216
-[e E51 . `uc
+"237
+[e E23020 . `uc
 CAN_NON_BRS_MODE 0
 CAN_BRS_MODE 1
 ]
-"221
-[e E92 . `uc
+"242
+[e E23061 . `uc
 DLC_0 0
 DLC_1 1
 DLC_2 2
@@ -65,15 +65,15 @@ DLC_32 13
 DLC_48 14
 DLC_64 15
 ]
-[e E63 . `uc
+[e E23032 . `uc
 CAN_2_0_FORMAT 0
 CAN_FD_FORMAT 1
 ]
-"237
-[e E110 . `uc
+"260
+[e E23079 . `uc
 FIFO1 1
 ]
-"107 D:\yiming\00work\CAN_TX_V01.X\main.c
+"108 D:\yiming\00work\CAN_TX_V01.X\main.c
 [e E23198 . `uc
 CAN_NORMAL_FD_MODE 0
 CAN_DISABLE_MODE 1
@@ -84,33 +84,33 @@ CAN_EXTERNAL_LOOPBACK_MODE 5
 CAN_NORMAL_2_0_MODE 6
 CAN_RESTRICTED_OPERATION_MODE 7
 ]
-"108
+"109
 [e E23208 . `uc
 CAN_OP_MODE_REQUEST_SUCCESS 0
 CAN_OP_MODE_REQUEST_FAIL 1
 CAN_OP_MODE_SYS_ERROR_OCCURED 2
 ]
-"114
+"115
 [e E23188 . `uc
 CAN_2_0_FORMAT 0
 CAN_FD_FORMAT 1
 ]
-"115
+"116
 [e E23176 . `uc
 CAN_NON_BRS_MODE 0
 CAN_BRS_MODE 1
 ]
-"116
+"117
 [e E23184 . `uc
 CAN_FRAME_DATA 0
 CAN_FRAME_RTR 1
 ]
-"117
+"118
 [e E23180 . `uc
 CAN_FRAME_STD 0
 CAN_FRAME_EXT 1
 ]
-"118
+"119
 [e E23217 . `uc
 DLC_0 0
 DLC_1 1
@@ -129,7 +129,7 @@ DLC_32 13
 DLC_48 14
 DLC_64 15
 ]
-"122
+"123
 [e E23213 . `uc
 CAN_TX_FIFO_FULL 0
 CAN_TX_FIFO_AVAILABLE 1
@@ -137,7 +137,7 @@ CAN_TX_FIFO_AVAILABLE 1
 [e E23235 . `uc
 FIFO1 1
 ]
-"124
+"125
 [e E23192 . `uc
 CAN_TX_MSG_REQUEST_SUCCESS 0
 CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR 1
@@ -208,31 +208,31 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 [v ___omul __omul `(uo  1 e 8 0 ]
 "42 D:\yiming\00work\CAN_TX_V01.X\main.c
 [v _main main `(i  1 e 2 0 ]
-"86 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+"87 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
 [v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
-"101
+"103
 [v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
-"115
+"120
 [v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
-"142
-[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E83  1 e 1 0 ]
-"164
-[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E73  1 e 1 0 ]
-"166
-[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
-"170
-[v _GetTxFifoStatus GetTxFifoStatus `(E88  1 s 1 GetTxFifoStatus ]
+"145
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E23052  1 e 1 0 ]
 "174
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E23042  1 e 1 0 ]
+"180
+[v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
+"185
+[v _GetTxFifoStatus GetTxFifoStatus `(E23057  1 s 1 GetTxFifoStatus ]
+"190
 [v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
-"210
-[v _ValidateTransmission ValidateTransmission `(E67  1 s 1 ValidateTransmission ]
-"237
-[v _CAN1_Transmit CAN1_Transmit `(E67  1 e 1 0 ]
-"258
-[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E88  1 e 1 0 ]
-"270
+"231
+[v _ValidateTransmission ValidateTransmission `(E23036  1 s 1 ValidateTransmission ]
+"260
+[v _CAN1_Transmit CAN1_Transmit `(E23036  1 e 1 0 ]
+"282
+[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E23057  1 e 1 0 ]
+"299
 [v _CAN1_IsRxErrorPassive CAN1_IsRxErrorPassive `(a  1 e 1 0 ]
-"276
+"314
 [v _CAN1_IsTxErrorPassive CAN1_IsTxErrorPassive `(a  1 e 1 0 ]
 "50 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
@@ -468,7 +468,7 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 "68444
 "68444
 [v _PORTAbits PORTAbits `VES510  1 e 1 @1230 ]
-"84 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+"83 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
 [v _DLC_BYTES DLC_BYTES `C[9]uc  1 s 9 DLC_BYTES ]
 "42 D:\yiming\00work\CAN_TX_V01.X\main.c
 [v _main main `(i  1 e 2 0 ]
@@ -485,7 +485,7 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 [u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
 [s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
 [v main@msg msg `S247  1 a 7 38 ]
-"131
+"132
 } 0
 "50 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
@@ -507,85 +507,86 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 {
 "70
 } 0
-"115 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+"120 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
 [v _CAN1_Initialize CAN1_Initialize `(v  1 e 1 0 ]
 {
-"140
+"143
 } 0
-"86
+"87
 [v _CAN1_TX_FIFO_Configuration CAN1_TX_FIFO_Configuration `(v  1 s 1 CAN1_TX_FIFO_Configuration ]
 {
-"99
-} 0
-"142
-[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E83  1 e 1 0 ]
-{
-[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 wreg ]
-"143
-[v CAN1_OperationModeSet@status status `E83  1 a 1 1 ]
-"144
-[v CAN1_OperationModeSet@opMode opMode `E73  1 a 1 0 ]
-"142
-[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 wreg ]
-[v CAN1_OperationModeSet@requestMode requestMode `CE73  1 p 1 2 ]
-"162
-} 1
 "101
+} 0
+"145
+[v _CAN1_OperationModeSet CAN1_OperationModeSet `(E23052  1 e 1 0 ]
+{
+[v CAN1_OperationModeSet@requestMode requestMode `CE23042  1 p 1 wreg ]
+"147
+[v CAN1_OperationModeSet@status status `E23052  1 a 1 1 ]
+"148
+[v CAN1_OperationModeSet@opMode opMode `E23042  1 a 1 0 ]
+"145
+[v CAN1_OperationModeSet@requestMode requestMode `CE23042  1 p 1 wreg ]
+"147
+[v CAN1_OperationModeSet@requestMode requestMode `CE23042  1 p 1 2 ]
+"172
+} 1
+"103
 [v _CAN1_BitRateConfiguration CAN1_BitRateConfiguration `(v  1 s 1 CAN1_BitRateConfiguration ]
 {
-"113
+"117
 } 0
-"258
-[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E88  1 e 1 0 ]
+"282
+[v _CAN1_TransmitFIFOStatusGet CAN1_TransmitFIFOStatusGet `(E23057  1 e 1 0 ]
 {
-[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
-"259
-[v CAN1_TransmitFIFOStatusGet@status status `E88  1 a 1 2 ]
-"258
-[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
-[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE110  1 p 1 3 ]
-"266
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE23079  1 p 1 wreg ]
+"284
+[v CAN1_TransmitFIFOStatusGet@status status `E23057  1 a 1 2 ]
+"282
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE23079  1 p 1 wreg ]
+"284
+[v CAN1_TransmitFIFOStatusGet@fifoChannel fifoChannel `CE23079  1 p 1 3 ]
+"292
 } 1
-"237
-[v _CAN1_Transmit CAN1_Transmit `(E67  1 e 1 0 ]
+"260
+[v _CAN1_Transmit CAN1_Transmit `(E23036  1 e 1 0 ]
 {
-[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
-"244
+[v CAN1_Transmit@fifoChannel fifoChannel `CE23079  1 p 1 wreg ]
+"269
 [v CAN1_Transmit@txFifoObj txFifoObj `*.39uc  1 a 2 25 ]
-"239
-[v CAN1_Transmit@status status `E67  1 a 1 24 ]
-"237
-[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 wreg ]
+"262
+[v CAN1_Transmit@status status `E23036  1 a 1 24 ]
+"260
+[v CAN1_Transmit@fifoChannel fifoChannel `CE23079  1 p 1 wreg ]
 [s S238 . 1 `uc 1 idType 1 0 :1:0 
 `uc 1 frameType 1 0 :1:1 
 `uc 1 dlc 1 0 :4:2 
 `uc 1 formatType 1 0 :1:6 
 `uc 1 brs 1 0 :1:7 
 ]
-"238
 [u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
 [s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
 [v CAN1_Transmit@txCanMsg txCanMsg `*.39S247  1 p 2 22 ]
-"237
-[v CAN1_Transmit@fifoChannel fifoChannel `CE110  1 p 1 27 ]
-"255
+[v CAN1_Transmit@fifoChannel fifoChannel `CE23079  1 p 1 27 ]
+"280
 } 1
-"166
+"180
 [v _isTxChannel isTxChannel `(a  1 s 1 isTxChannel ]
 {
 [v isTxChannel@channel channel `uc  1 p 1 wreg ]
 [v isTxChannel@channel channel `uc  1 p 1 wreg ]
+"182
 [v isTxChannel@channel channel `uc  1 p 1 1 ]
-"168
+"183
 } 1
-"174
+"190
 [v _WriteMessageToFifo WriteMessageToFifo `(v  1 s 1 WriteMessageToFifo ]
 {
-"175
+"192
 [v WriteMessageToFifo@msgId msgId `ul  1 a 4 18 ]
-"176
+"193
 [v WriteMessageToFifo@status status `uc  1 a 1 17 ]
-"174
+"190
 [v WriteMessageToFifo@txFifoObj txFifoObj `*.39uc  1 p 2 11 ]
 [s S238 . 1 `uc 1 idType 1 0 :1:0 
 `uc 1 frameType 1 0 :1:1 
@@ -596,7 +597,7 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 [u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
 [s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
 [v WriteMessageToFifo@txCanMsg txCanMsg `*.39S247  1 p 2 13 ]
-"208
+"229
 } 0
 "4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\memcpy.c
 [v _memcpy memcpy `(*.39v  1 e 2 0 ]
@@ -613,8 +614,8 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 [v memcpy@n n `ui  1 p 2 4 ]
 "18
 } 0
-"210 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
-[v _ValidateTransmission ValidateTransmission `(E67  1 s 1 ValidateTransmission ]
+"231 D:\yiming\00work\CAN_TX_V01.X\mcc_generated_files/can1.c
+[v _ValidateTransmission ValidateTransmission `(E23036  1 s 1 ValidateTransmission ]
 {
 [v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
 [s S238 . 1 `uc 1 idType 1 0 :1:0 
@@ -623,28 +624,30 @@ CAN_TX_MSG_REQUEST_FIFO_FULL 3
 `uc 1 formatType 1 0 :1:6 
 `uc 1 brs 1 0 :1:7 
 ]
-"213
+"234
 [u S244 . 1 `uc 1 msgfields 1 0 `S238 1 . 1 0 ]
 [v ValidateTransmission@field field `S244  1 a 1 8 ]
-"212
-[v ValidateTransmission@txMsgStatus txMsgStatus `E67  1 a 1 7 ]
-"210
+"233
+[v ValidateTransmission@txMsgStatus txMsgStatus `E23036  1 a 1 7 ]
+"231
 [v ValidateTransmission@validChannel validChannel `uc  1 p 1 wreg ]
-"211
 [s S247 . 7 `ul 1 msgId 4 0 `S244 1 field 1 4 `*.39uc 1 data 2 5 ]
 [v ValidateTransmission@txCanMsg txCanMsg `*.39S247  1 p 2 1 ]
+"233
 [v ValidateTransmission@validChannel validChannel `uc  1 p 1 6 ]
-"235
+"258
 } 1
-"170
-[v _GetTxFifoStatus GetTxFifoStatus `(E88  1 s 1 GetTxFifoStatus ]
+"185
+[v _GetTxFifoStatus GetTxFifoStatus `(E23057  1 s 1 GetTxFifoStatus ]
 {
 [v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
 [v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 wreg ]
+"187
 [v GetTxFifoStatus@validChannel validChannel `uc  1 p 1 0 ]
-"172
+"188
 } 1
-"164
-[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E73  1 e 1 0 ]
+"174
+[v _CAN1_OperationModeGet CAN1_OperationModeGet `(E23042  1 e 1 0 ]
 {
+"177
 } 0

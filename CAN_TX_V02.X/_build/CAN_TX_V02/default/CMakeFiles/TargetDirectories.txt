@@ -1,0 +1,4 @@
+D:/yiming/00work/CAN_TX_V02.X/_build/CAN_TX_V02/default/CMakeFiles/CAN_TX_V02_default_default_XC8_compile.dir
+D:/yiming/00work/CAN_TX_V02.X/_build/CAN_TX_V02/default/CMakeFiles/CAN_TX_V02_default_image_uBPInpy3.dir
+D:/yiming/00work/CAN_TX_V02.X/_build/CAN_TX_V02/default/CMakeFiles/edit_cache.dir
+D:/yiming/00work/CAN_TX_V02.X/_build/CAN_TX_V02/default/CMakeFiles/rebuild_cache.dir

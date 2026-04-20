@@ -1,6 +1,6 @@
 Version 4.0 HI-TECH Software Intermediate Code
 "70 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 70: struct CAN_FIFOREG {
+[; ;mcc_generated_files/can1.c: 70: {
 [s S3303 `uc 1 `uc 1 `uc 1 `uc 1 `uc 1 `uc 1 `uc 1 `uc 1 `ul 1 ]
 [n S3303 CAN_FIFOREG CONL CONH CONU CONT STAL STAH STAU STAT UA ]
 "13446 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
@@ -32,28 +32,28 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _C1NBTCFGT `Vuc ~T0 @X0 0 e@263 ]
 "8947
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 8947:     struct {
-[s S427 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S427 . WAKFIL WFT BUSY BRSDIS SIDL FRZ ON ]
+[s S423 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S423 . WAKFIL WFT BUSY BRSDIS SIDL FRZ ON ]
 "8956
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 8956:     struct {
-[s S428 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S428 . . WFT0 WFT1 ]
+[s S424 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S424 . . WFT0 WFT1 ]
 "8946
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 8946: typedef union {
-[u S426 `S427 1 `S428 1 ]
-[n S426 . . . ]
+[u S422 `S423 1 `S424 1 ]
+[n S422 . . . ]
 "8962
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 8962: extern volatile C1CONHbits_t C1CONHbits __attribute__((address(0x101)));
-[v _C1CONHbits `VS426 ~T0 @X0 0 e@257 ]
-"119 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 119:   if (CAN_OP_MODE_REQUEST_SUCCESS ==
-[c E83 0 1 2 .. ]
-[n E83 . CAN_OP_MODE_REQUEST_SUCCESS CAN_OP_MODE_REQUEST_FAIL CAN_OP_MODE_SYS_ERROR_OCCURED  ]
-[c E73 0 1 2 3 4 5 6 7 .. ]
-[n E73 . CAN_NORMAL_FD_MODE CAN_DISABLE_MODE CAN_INTERNAL_LOOPBACK_MODE CAN_LISTEN_ONLY_MODE CAN_CONFIGURATION_MODE CAN_EXTERNAL_LOOPBACK_MODE CAN_NORMAL_2_0_MODE CAN_RESTRICTED_OPERATION_MODE  ]
+[v _C1CONHbits `VS422 ~T0 @X0 0 e@257 ]
+"125 mcc_generated_files/can1.c
+[; ;mcc_generated_files/can1.c: 125:     if (CAN_OP_MODE_REQUEST_SUCCESS == CAN1_OperationModeSet(CAN_CONFIGURATION_MODE))
+[c E23052 0 1 2 .. ]
+[n E23052 . CAN_OP_MODE_REQUEST_SUCCESS CAN_OP_MODE_REQUEST_FAIL CAN_OP_MODE_SYS_ERROR_OCCURED  ]
+[c E23042 0 1 2 3 4 5 6 7 .. ]
+[n E23042 . CAN_NORMAL_FD_MODE CAN_DISABLE_MODE CAN_INTERNAL_LOOPBACK_MODE CAN_LISTEN_ONLY_MODE CAN_CONFIGURATION_MODE CAN_EXTERNAL_LOOPBACK_MODE CAN_NORMAL_2_0_MODE CAN_RESTRICTED_OPERATION_MODE  ]
 "143 mcc_generated_files/can1.h
 [; ;mcc_generated_files/can1.h: 143: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES reqestMode);
-[v _CAN1_OperationModeSet `(E83 ~T0 @X0 0 ef1`CE73 ]
+[v _CAN1_OperationModeSet `(E23052 ~T0 @X0 0 ef1`CE23042 ]
 "13159 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 13159: extern volatile unsigned long C1FIFOBA __attribute__((address(0x14C)));
 [v _C1FIFOBA `Vul ~T0 @X0 0 e@332 ]
@@ -68,115 +68,115 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _C1CONU `Vuc ~T0 @X0 0 e@258 ]
 "181 mcc_generated_files/can1.h
 [; ;mcc_generated_files/can1.h: 181: CAN_OP_MODES CAN1_OperationModeGet(void);
-[v _CAN1_OperationModeGet `(E73 ~T0 @X0 0 ef ]
+[v _CAN1_OperationModeGet `(E23042 ~T0 @X0 0 ef ]
 "9089 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9089:     struct {
-[s S433 :3 `uc 1 :1 `uc 1 :4 `uc 1 ]
-[n S433 . REQOP ABAT TXBWS ]
+[s S429 :3 `uc 1 :1 `uc 1 :4 `uc 1 ]
+[n S429 . REQOP ABAT TXBWS ]
 "9094
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9094:     struct {
-[s S434 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S434 . REQOP0 REQOP1 REQOP2 . TXBWS0 TXBWS1 TXBWS2 TXBWS3 ]
+[s S430 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S430 . REQOP0 REQOP1 REQOP2 . TXBWS0 TXBWS1 TXBWS2 TXBWS3 ]
 "9088
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9088: typedef union {
-[u S432 `S433 1 `S434 1 ]
-[n S432 . . . ]
+[u S428 `S429 1 `S430 1 ]
+[n S428 . . . ]
 "9105
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9105: extern volatile C1CONTbits_t C1CONTbits __attribute__((address(0x103)));
-[v _C1CONTbits `VS432 ~T0 @X0 0 e@259 ]
+[v _C1CONTbits `VS428 ~T0 @X0 0 e@259 ]
 "10384
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10384:     struct {
-[s S501 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S501 . . TXATIF RXOVIF SERRIF CERRIF WAKIF IVMIF ]
+[s S497 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S497 . . TXATIF RXOVIF SERRIF CERRIF WAKIF IVMIF ]
 "10383
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10383: typedef union {
-[u S500 `S501 1 ]
-[n S500 . . ]
+[u S496 `S497 1 ]
+[n S496 . . ]
 "10394
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10394: extern volatile C1INTHbits_t C1INTHbits __attribute__((address(0x11D)));
-[v _C1INTHbits `VS500 ~T0 @X0 0 e@285 ]
+[v _C1INTHbits `VS496 ~T0 @X0 0 e@285 ]
 "9018
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9018:     struct {
-[s S430 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 ]
-[n S430 . RTXAT ESIGM SERR2LOM STEF TXQEN OPMOD ]
+[s S426 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 ]
+[n S426 . RTXAT ESIGM SERR2LOM STEF TXQEN OPMOD ]
 "9026
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9026:     struct {
-[s S431 :5 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S431 . . OPMOD0 OPMOD1 OPMOD2 ]
+[s S427 :5 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S427 . . OPMOD0 OPMOD1 OPMOD2 ]
 "9017
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9017: typedef union {
-[u S429 `S430 1 `S431 1 ]
-[n S429 . . . ]
+[u S425 `S426 1 `S427 1 ]
+[n S425 . . . ]
 "9033
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 9033: extern volatile C1CONUbits_t C1CONUbits __attribute__((address(0x102)));
-[v _C1CONUbits `VS429 ~T0 @X0 0 e@258 ]
-"170 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 170: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel) {
-[c E88 0 1 .. ]
-[n E88 . CAN_TX_FIFO_FULL CAN_TX_FIFO_AVAILABLE  ]
+[v _C1CONUbits `VS425 ~T0 @X0 0 e@258 ]
+"185 mcc_generated_files/can1.c
+[; ;mcc_generated_files/can1.c: 185: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel)
+[c E23057 0 1 .. ]
+[n E23057 . CAN_TX_FIFO_FULL CAN_TX_FIFO_AVAILABLE  ]
 "69 mcc_generated_files/can_types.h
 [; ;mcc_generated_files/can_types.h: 69:     {
-[s S2 :1 `uc 1 :1 `uc 1 :4 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S2 . idType frameType dlc formatType brs ]
+[s S3301 :1 `uc 1 :1 `uc 1 :4 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S3301 . idType frameType dlc formatType brs ]
 "66
 [; ;mcc_generated_files/can_types.h: 66: {
-[u S1 `uc 1 `S2 1 ]
-[n S1 . msgfields . ]
+[u S3300 `uc 1 `S3301 1 ]
+[n S3300 . msgfields . ]
 "79
 [; ;mcc_generated_files/can_types.h: 79: {
-[s S3 `ul 1 `S1 1 `*uc 1 ]
-[n S3 . msgId field data ]
-"182 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 182:   if (CAN_FRAME_EXT == txCanMsg->field.idType) {
-[c E55 0 1 .. ]
-[n E55 . CAN_FRAME_STD CAN_FRAME_EXT  ]
-"204
-[; ;mcc_generated_files/can1.c: 204:   if (CAN_FRAME_DATA == txCanMsg->field.frameType) {
-[c E59 0 1 .. ]
-[n E59 . CAN_FRAME_DATA CAN_FRAME_RTR  ]
+[s S3302 `ul 1 `S3300 1 `*uc 1 ]
+[n S3302 . msgId field data ]
+"200 mcc_generated_files/can1.c
+[; ;mcc_generated_files/can1.c: 200:     if (CAN_FRAME_EXT == txCanMsg->field.idType)
+[c E23024 0 1 .. ]
+[n E23024 . CAN_FRAME_STD CAN_FRAME_EXT  ]
+"225
+[; ;mcc_generated_files/can1.c: 225:     if (CAN_FRAME_DATA == txCanMsg->field.frameType)
+[c E23028 0 1 .. ]
+[n E23028 . CAN_FRAME_DATA CAN_FRAME_RTR  ]
 "27 C:\Program Files\Microchip\xc8\v3.10\pic\include\c99/string.h
 [; ;C:\Program Files\Microchip\xc8\v3.10\pic\include\c99/string.h: 27: void *memcpy (void *restrict, const void *restrict, size_t);
 [v _memcpy `(*v ~T0 @X0 0 ef3`*v`*Cv`ui ]
-"210 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 210: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel,
-[c E67 0 1 2 3 .. ]
-[n E67 . CAN_TX_MSG_REQUEST_SUCCESS CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR CAN_TX_MSG_REQUEST_BRS_ERROR CAN_TX_MSG_REQUEST_FIFO_FULL  ]
-"216
-[; ;mcc_generated_files/can1.c: 216:   if (CAN_BRS_MODE == field.brs &&
-[c E51 0 1 .. ]
-[n E51 . CAN_NON_BRS_MODE CAN_BRS_MODE  ]
-"221
-[; ;mcc_generated_files/can1.c: 221:   if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType ||
-[c E92 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 .. ]
-[n E92 . DLC_0 DLC_1 DLC_2 DLC_3 DLC_4 DLC_5 DLC_6 DLC_7 DLC_8 DLC_12 DLC_16 DLC_20 DLC_24 DLC_32 DLC_48 DLC_64  ]
-[c E63 0 1 .. ]
-[n E63 . CAN_2_0_FORMAT CAN_FD_FORMAT  ]
+"231 mcc_generated_files/can1.c
+[; ;mcc_generated_files/can1.c: 231: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel, CAN_MSG_OBJ *txCanMsg)
+[c E23036 0 1 2 3 .. ]
+[n E23036 . CAN_TX_MSG_REQUEST_SUCCESS CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR CAN_TX_MSG_REQUEST_BRS_ERROR CAN_TX_MSG_REQUEST_FIFO_FULL  ]
 "237
-[; ;mcc_generated_files/can1.c: 237: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel,
-[c E110 1 .. ]
-[n E110 . FIFO1  ]
+[; ;mcc_generated_files/can1.c: 237:     if (CAN_BRS_MODE == field.brs && (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+[c E23020 0 1 .. ]
+[n E23020 . CAN_NON_BRS_MODE CAN_BRS_MODE  ]
+"242
+[; ;mcc_generated_files/can1.c: 242:     if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType || CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+[c E23061 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 .. ]
+[n E23061 . DLC_0 DLC_1 DLC_2 DLC_3 DLC_4 DLC_5 DLC_6 DLC_7 DLC_8 DLC_12 DLC_16 DLC_20 DLC_24 DLC_32 DLC_48 DLC_64  ]
+[c E23032 0 1 .. ]
+[n E23032 . CAN_2_0_FORMAT CAN_FD_FORMAT  ]
+"260
+[; ;mcc_generated_files/can1.c: 260: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg)
+[c E23079 1 .. ]
+[n E23079 . FIFO1  ]
 "12097 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 12097:     struct {
-[s S573 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S573 . EWARN RXWARN TXWARN RXBP TXBP TXBO ]
+[s S569 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S569 . EWARN RXWARN TXWARN RXBP TXBP TXBO ]
 "12096
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 12096: typedef union {
-[u S572 `S573 1 ]
-[n S572 . . ]
+[u S568 `S569 1 ]
+[n S568 . . ]
 "12106
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 12106: extern volatile C1TRECUbits_t C1TRECUbits __attribute__((address(0x136)));
-[v _C1TRECUbits `VS572 ~T0 @X0 0 e@310 ]
+[v _C1TRECUbits `VS568 ~T0 @X0 0 e@310 ]
 "10479
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10479:     struct {
-[s S505 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S505 . . TXATIE RXOVIE SERRIE CERRIE WAKIE IVMIE ]
+[s S501 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S501 . . TXATIE RXOVIE SERRIE CERRIE WAKIE IVMIE ]
 "10478
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10478: typedef union {
-[u S504 `S505 1 ]
-[n S504 . . ]
+[u S500 `S501 1 ]
+[n S500 . . ]
 "10489
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 10489: extern volatile C1INTTbits_t C1INTTbits __attribute__((address(0x11F)));
-[v _C1INTTbits `VS504 ~T0 @X0 0 e@287 ]
+[v _C1INTTbits `VS500 ~T0 @X0 0 e@287 ]
 "290 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 290: __asm("BOOTREG equ 038h");
 [; <" BOOTREG equ 038h ;# ">
@@ -3707,13 +3707,13 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; <" TOSU equ 04FFh ;# ">
 [v F23114 `*VS3303 ~T0 @X0 1 t ]
 "82 mcc_generated_files/can1.c
-[; ;mcc_generated_files/can1.c: 82: static volatile struct CAN_FIFOREG *const FIFO =
+[; ;mcc_generated_files/can1.c: 82: static volatile struct CAN_FIFOREG * const FIFO = (struct CAN_FIFOREG *)&C1TXQCONL;
 [v _FIFO `C*VS3303 ~T0 @X0 1 s ]
 [i _FIFO
 -> -> &U _C1TXQCONL `*S3303 `*VS3303
 ]
-"84
-[; ;mcc_generated_files/can1.c: 84: static const uint8_t DLC_BYTES[] = {0U, 1U, 2U, 3U, 4U, 5U, 6U, 7U, 8U};
+"83
+[; ;mcc_generated_files/can1.c: 83: static const uint8_t DLC_BYTES[] = {0U, 1U, 2U, 3U, 4U, 5U, 6U, 7U, 8U};
 [v _DLC_BYTES `Cuc ~T0 @X0 -> 9 `i s ]
 [i _DLC_BYTES
 :U ..
@@ -3728,563 +3728,677 @@ Version 4.0 HI-TECH Software Intermediate Code
 -> -> 8 `ui `uc
 ..
 ]
-"86
-[; ;mcc_generated_files/can1.c: 86: static void CAN1_TX_FIFO_Configuration(void) {
+"87
+[; ;mcc_generated_files/can1.c: 87: static void CAN1_TX_FIFO_Configuration(void)
 [v _CAN1_TX_FIFO_Configuration `(v ~T0 @X0 1 sf ]
+"88
+[; ;mcc_generated_files/can1.c: 88: {
 {
 [e :U _CAN1_TX_FIFO_Configuration ]
 [f ]
-"89
-[; ;mcc_generated_files/can1.c: 89:   C1FIFOCON1L = 0x80;
+"90
+[; ;mcc_generated_files/can1.c: 90:     C1FIFOCON1L = 0x80;
 [e = _C1FIFOCON1L -> -> 128 `i `uc ]
-"92
-[; ;mcc_generated_files/can1.c: 92:   C1FIFOCON1H = 0x04;
+"93
+[; ;mcc_generated_files/can1.c: 93:     C1FIFOCON1H = 0x04;
 [e = _C1FIFOCON1H -> -> 4 `i `uc ]
-"95
-[; ;mcc_generated_files/can1.c: 95:   C1FIFOCON1U = 0x60;
+"96
+[; ;mcc_generated_files/can1.c: 96:     C1FIFOCON1U = 0x60;
 [e = _C1FIFOCON1U -> -> 96 `i `uc ]
-"98
-[; ;mcc_generated_files/can1.c: 98:   C1FIFOCON1T = 0x05;
-[e = _C1FIFOCON1T -> -> 5 `i `uc ]
 "99
-[; ;mcc_generated_files/can1.c: 99: }
+[; ;mcc_generated_files/can1.c: 99:     C1FIFOCON1T = 0x05;
+[e = _C1FIFOCON1T -> -> 5 `i `uc ]
+"101
+[; ;mcc_generated_files/can1.c: 101: }
 [e :UE 3304 ]
 }
-"101
-[; ;mcc_generated_files/can1.c: 101: static void CAN1_BitRateConfiguration(void) {
+"103
+[; ;mcc_generated_files/can1.c: 103: static void CAN1_BitRateConfiguration(void)
 [v _CAN1_BitRateConfiguration `(v ~T0 @X0 1 sf ]
+"104
+[; ;mcc_generated_files/can1.c: 104: {
 {
 [e :U _CAN1_BitRateConfiguration ]
 [f ]
-"103
-[; ;mcc_generated_files/can1.c: 103:   C1NBTCFGL = 0x2F;
-[e = _C1NBTCFGL -> -> 47 `i `uc ]
 "106
-[; ;mcc_generated_files/can1.c: 106:   C1NBTCFGH = 0x2F;
-[e = _C1NBTCFGH -> -> 47 `i `uc ]
+[; ;mcc_generated_files/can1.c: 106:     C1NBTCFGL = 0x03;
+[e = _C1NBTCFGL -> -> 3 `i `uc ]
 "109
-[; ;mcc_generated_files/can1.c: 109:   C1NBTCFGU = 0x8E;
-[e = _C1NBTCFGU -> -> 142 `i `uc ]
+[; ;mcc_generated_files/can1.c: 109:     C1NBTCFGH = 0x03;
+[e = _C1NBTCFGH -> -> 3 `i `uc ]
 "112
-[; ;mcc_generated_files/can1.c: 112:   C1NBTCFGT = 0x01;
-[e = _C1NBTCFGT -> -> 1 `i `uc ]
-"113
-[; ;mcc_generated_files/can1.c: 113: }
+[; ;mcc_generated_files/can1.c: 112:     C1NBTCFGU = 0x0A;
+[e = _C1NBTCFGU -> -> 10 `i `uc ]
+"115
+[; ;mcc_generated_files/can1.c: 115:     C1NBTCFGT = 0x17;
+[e = _C1NBTCFGT -> -> 23 `i `uc ]
+"117
+[; ;mcc_generated_files/can1.c: 117: }
 [e :UE 3305 ]
 }
-"115
-[; ;mcc_generated_files/can1.c: 115: void CAN1_Initialize(void) {
+"120
+[; ;mcc_generated_files/can1.c: 120: void CAN1_Initialize(void)
 [v _CAN1_Initialize `(v ~T0 @X0 1 ef ]
+"121
+[; ;mcc_generated_files/can1.c: 121: {
 {
 [e :U _CAN1_Initialize ]
 [f ]
-"117
-[; ;mcc_generated_files/can1.c: 117:   C1CONHbits.ON = 1;
-[e = . . _C1CONHbits 0 6 -> -> 1 `i `uc ]
-"119
-[; ;mcc_generated_files/can1.c: 119:   if (CAN_OP_MODE_REQUEST_SUCCESS ==
-[e $ ! == -> . `E83 0 `ui -> ( _CAN1_OperationModeSet (1 . `E73 4 `ui 3307  ]
-"120
-[; ;mcc_generated_files/can1.c: 120:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE)) {
-{
 "123
-[; ;mcc_generated_files/can1.c: 123:     C1FIFOBA = 0x2600;
-[e = _C1FIFOBA -> -> -> 9728 `i `l `ul ]
+[; ;mcc_generated_files/can1.c: 123:     C1CONHbits.ON = 1;
+[e = . . _C1CONHbits 0 6 -> -> 1 `i `uc ]
+"125
+[; ;mcc_generated_files/can1.c: 125:     if (CAN_OP_MODE_REQUEST_SUCCESS == CAN1_OperationModeSet(CAN_CONFIGURATION_MODE))
+[e $ ! == -> . `E23052 0 `ui -> ( _CAN1_OperationModeSet (1 . `E23042 4 `ui 3307  ]
 "126
-[; ;mcc_generated_files/can1.c: 126:     C1CONL = 0x60;
+[; ;mcc_generated_files/can1.c: 126:     {
+{
+"128
+[; ;mcc_generated_files/can1.c: 128:         C1FIFOBA = 0x2600;
+[e = _C1FIFOBA -> -> -> 9728 `i `l `ul ]
+"131
+[; ;mcc_generated_files/can1.c: 131:         C1CONL = 0x60;
 [e = _C1CONL -> -> 96 `i `uc ]
-"130
-[; ;mcc_generated_files/can1.c: 130:     C1CONH = 0x97;
-[e = _C1CONH -> -> 151 `i `uc ]
 "134
-[; ;mcc_generated_files/can1.c: 134:     C1CONU = 0x00;
-[e = _C1CONU -> -> 0 `i `uc ]
-"136
-[; ;mcc_generated_files/can1.c: 136:     CAN1_BitRateConfiguration();
-[e ( _CAN1_BitRateConfiguration ..  ]
+[; ;mcc_generated_files/can1.c: 134:         C1CONH = 0x97;
+[e = _C1CONH -> -> 151 `i `uc ]
 "137
-[; ;mcc_generated_files/can1.c: 137:     CAN1_TX_FIFO_Configuration();
-[e ( _CAN1_TX_FIFO_Configuration ..  ]
-"138
-[; ;mcc_generated_files/can1.c: 138:     CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
-[e ( _CAN1_OperationModeSet (1 . `E73 6 ]
+[; ;mcc_generated_files/can1.c: 137:         C1CONU = 0x00;
+[e = _C1CONU -> -> 0 `i `uc ]
 "139
-[; ;mcc_generated_files/can1.c: 139:   }
+[; ;mcc_generated_files/can1.c: 139:         CAN1_BitRateConfiguration();
+[e ( _CAN1_BitRateConfiguration ..  ]
+"140
+[; ;mcc_generated_files/can1.c: 140:         CAN1_TX_FIFO_Configuration();
+[e ( _CAN1_TX_FIFO_Configuration ..  ]
+"141
+[; ;mcc_generated_files/can1.c: 141:         CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
+[e ( _CAN1_OperationModeSet (1 . `E23042 6 ]
+"142
+[; ;mcc_generated_files/can1.c: 142:     }
 }
 [e :U 3307 ]
-"140
-[; ;mcc_generated_files/can1.c: 140: }
+"143
+[; ;mcc_generated_files/can1.c: 143: }
 [e :UE 3306 ]
 }
-"142
-[; ;mcc_generated_files/can1.c: 142: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES requestMode) {
-[v _CAN1_OperationModeSet `(E83 ~T0 @X0 1 ef1`CE73 ]
+"145
+[; ;mcc_generated_files/can1.c: 145: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES requestMode)
+[v _CAN1_OperationModeSet `(E23052 ~T0 @X0 1 ef1`CE23042 ]
+"146
+[; ;mcc_generated_files/can1.c: 146: {
 {
 [e :U _CAN1_OperationModeSet ]
-[v _requestMode `CE73 ~T0 @X0 1 r1 ]
-[f ]
-"143
-[; ;mcc_generated_files/can1.c: 143:   CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCCESS;
-[v _status `E83 ~T0 @X0 1 a ]
-[e = _status . `E83 0 ]
-"144
-[; ;mcc_generated_files/can1.c: 144:   CAN_OP_MODES opMode = CAN1_OperationModeGet();
-[v _opMode `E73 ~T0 @X0 1 a ]
-[e = _opMode ( _CAN1_OperationModeGet ..  ]
+"145
+[; ;mcc_generated_files/can1.c: 145: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_MODES requestMode)
+[v _requestMode `CE23042 ~T0 @X0 1 r1 ]
 "146
-[; ;mcc_generated_files/can1.c: 146:   if (CAN_CONFIGURATION_MODE == opMode || CAN_DISABLE_MODE == requestMode ||
-[e $ ! || || == -> . `E73 4 `ui -> _opMode `ui == -> . `E73 1 `ui -> _requestMode `ui == -> . `E73 4 `ui -> _requestMode `ui 3309  ]
+[; ;mcc_generated_files/can1.c: 146: {
+[f ]
 "147
-[; ;mcc_generated_files/can1.c: 147:       CAN_CONFIGURATION_MODE == requestMode) {
-{
+[; ;mcc_generated_files/can1.c: 147:     CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCCESS;
+[v _status `E23052 ~T0 @X0 1 a ]
+[e = _status . `E23052 0 ]
 "148
-[; ;mcc_generated_files/can1.c: 148:     C1CONTbits.REQOP = requestMode;
-[e = . . _C1CONTbits 0 0 -> _requestMode `uc ]
+[; ;mcc_generated_files/can1.c: 148:     CAN_OP_MODES opMode = CAN1_OperationModeGet();
+[v _opMode `E23042 ~T0 @X0 1 a ]
+[e = _opMode ( _CAN1_OperationModeGet ..  ]
 "150
-[; ;mcc_generated_files/can1.c: 150:     while (C1CONUbits.OPMOD != requestMode) {
+[; ;mcc_generated_files/can1.c: 150:     if (CAN_CONFIGURATION_MODE == opMode
+[e $ ! || || == -> . `E23042 4 `ui -> _opMode `ui == -> . `E23042 1 `ui -> _requestMode `ui == -> . `E23042 4 `ui -> _requestMode `ui 3309  ]
+"153
+[; ;mcc_generated_files/can1.c: 153:     {
+{
+"154
+[; ;mcc_generated_files/can1.c: 154:         C1CONTbits.REQOP = requestMode;
+[e = . . _C1CONTbits 0 0 -> _requestMode `uc ]
+"156
+[; ;mcc_generated_files/can1.c: 156:         while (C1CONUbits.OPMOD != requestMode)
 [e $U 3310  ]
 [e :U 3311 ]
+"157
+[; ;mcc_generated_files/can1.c: 157:         {
 {
-"152
-[; ;mcc_generated_files/can1.c: 152:       if (1 == C1INTHbits.SERRIF) {
+"159
+[; ;mcc_generated_files/can1.c: 159:             if (1 == C1INTHbits.SERRIF)
 [e $ ! == -> 1 `i -> . . _C1INTHbits 0 3 `i 3313  ]
+"160
+[; ;mcc_generated_files/can1.c: 160:             {
 {
-"153
-[; ;mcc_generated_files/can1.c: 153:         status = CAN_OP_MODE_SYS_ERROR_OCCURED;
-[e = _status . `E83 2 ]
-"154
-[; ;mcc_generated_files/can1.c: 154:         break;
+"161
+[; ;mcc_generated_files/can1.c: 161:                 status = CAN_OP_MODE_SYS_ERROR_OCCURED;
+[e = _status . `E23052 2 ]
+"162
+[; ;mcc_generated_files/can1.c: 162:                 break;
 [e $U 3312  ]
-"155
-[; ;mcc_generated_files/can1.c: 155:       }
+"163
+[; ;mcc_generated_files/can1.c: 163:             }
 }
 [e :U 3313 ]
-"156
-[; ;mcc_generated_files/can1.c: 156:     }
+"164
+[; ;mcc_generated_files/can1.c: 164:         }
 }
 [e :U 3310 ]
-"150
-[; ;mcc_generated_files/can1.c: 150:     while (C1CONUbits.OPMOD != requestMode) {
+"156
+[; ;mcc_generated_files/can1.c: 156:         while (C1CONUbits.OPMOD != requestMode)
 [e $ != -> . . _C1CONUbits 0 5 `ui -> _requestMode `ui 3311  ]
 [e :U 3312 ]
-"157
-[; ;mcc_generated_files/can1.c: 157:   } else {
+"165
+[; ;mcc_generated_files/can1.c: 165:     }
 }
 [e $U 3314  ]
+"166
+[; ;mcc_generated_files/can1.c: 166:     else
 [e :U 3309 ]
+"167
+[; ;mcc_generated_files/can1.c: 167:     {
 {
-"158
-[; ;mcc_generated_files/can1.c: 158:     status = CAN_OP_MODE_REQUEST_FAIL;
-[e = _status . `E83 1 ]
-"159
-[; ;mcc_generated_files/can1.c: 159:   }
+"168
+[; ;mcc_generated_files/can1.c: 168:         status = CAN_OP_MODE_REQUEST_FAIL;
+[e = _status . `E23052 1 ]
+"169
+[; ;mcc_generated_files/can1.c: 169:     }
 }
 [e :U 3314 ]
-"161
-[; ;mcc_generated_files/can1.c: 161:   return status;
+"171
+[; ;mcc_generated_files/can1.c: 171:     return status;
 [e ) _status ]
 [e $UE 3308  ]
-"162
-[; ;mcc_generated_files/can1.c: 162: }
+"172
+[; ;mcc_generated_files/can1.c: 172: }
 [e :UE 3308 ]
 }
-"164
-[; ;mcc_generated_files/can1.c: 164: CAN_OP_MODES CAN1_OperationModeGet(void) { return C1CONUbits.OPMOD; }
-[v _CAN1_OperationModeGet `(E73 ~T0 @X0 1 ef ]
+"174
+[; ;mcc_generated_files/can1.c: 174: CAN_OP_MODES CAN1_OperationModeGet(void)
+[v _CAN1_OperationModeGet `(E23042 ~T0 @X0 1 ef ]
+"175
+[; ;mcc_generated_files/can1.c: 175: {
 {
 [e :U _CAN1_OperationModeGet ]
 [f ]
-[e ) -> . . _C1CONUbits 0 5 `E73 ]
+"176
+[; ;mcc_generated_files/can1.c: 176:     return C1CONUbits.OPMOD;
+[e ) -> . . _C1CONUbits 0 5 `E23042 ]
 [e $UE 3315  ]
+"177
+[; ;mcc_generated_files/can1.c: 177: }
 [e :UE 3315 ]
 }
-"166
-[; ;mcc_generated_files/can1.c: 166: static _Bool isTxChannel(uint8_t channel) {
+"180
+[; ;mcc_generated_files/can1.c: 180: static _Bool isTxChannel(uint8_t channel)
 [v _isTxChannel `(a ~T0 @X0 1 sf1`uc ]
+"181
+[; ;mcc_generated_files/can1.c: 181: {
 {
 [e :U _isTxChannel ]
+"180
+[; ;mcc_generated_files/can1.c: 180: static _Bool isTxChannel(uint8_t channel)
 [v _channel `uc ~T0 @X0 1 r1 ]
+"181
+[; ;mcc_generated_files/can1.c: 181: {
 [f ]
-"167
-[; ;mcc_generated_files/can1.c: 167:   return channel < 4u && (FIFO[channel].CONL & 0x80);
+"182
+[; ;mcc_generated_files/can1.c: 182:     return channel < 4u && (FIFO[channel].CONL & 0x80);
 [e ) -> -> && < -> _channel `ui -> 4 `ui != & -> . *U + _FIFO * -> _channel `ux -> -> # *U _FIFO `ui `ux 0 `i -> 128 `i -> 0 `i `i `a ]
 [e $UE 3316  ]
-"168
-[; ;mcc_generated_files/can1.c: 168: }
+"183
+[; ;mcc_generated_files/can1.c: 183: }
 [e :UE 3316 ]
 }
-"170
-[; ;mcc_generated_files/can1.c: 170: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel) {
-[v _GetTxFifoStatus `(E88 ~T0 @X0 1 sf1`uc ]
+"185
+[; ;mcc_generated_files/can1.c: 185: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel)
+[v _GetTxFifoStatus `(E23057 ~T0 @X0 1 sf1`uc ]
+"186
+[; ;mcc_generated_files/can1.c: 186: {
 {
 [e :U _GetTxFifoStatus ]
+"185
+[; ;mcc_generated_files/can1.c: 185: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t validChannel)
 [v _validChannel `uc ~T0 @X0 1 r1 ]
+"186
+[; ;mcc_generated_files/can1.c: 186: {
 [f ]
-"171
-[; ;mcc_generated_files/can1.c: 171:   return (FIFO[validChannel].STAL & 0x1);
-[e ) -> & -> . *U + _FIFO * -> _validChannel `ux -> -> # *U _FIFO `ui `ux 4 `i -> 1 `i `E88 ]
+"187
+[; ;mcc_generated_files/can1.c: 187:     return (FIFO[validChannel].STAL & 0x1);
+[e ) -> & -> . *U + _FIFO * -> _validChannel `ux -> -> # *U _FIFO `ui `ux 4 `i -> 1 `i `E23057 ]
 [e $UE 3317  ]
-"172
-[; ;mcc_generated_files/can1.c: 172: }
+"188
+[; ;mcc_generated_files/can1.c: 188: }
 [e :UE 3317 ]
 }
-"174
-[; ;mcc_generated_files/can1.c: 174: static void WriteMessageToFifo(uint8_t *txFifoObj, CAN_MSG_OBJ *txCanMsg) {
-[v _WriteMessageToFifo `(v ~T0 @X0 1 sf2`*uc`*S3 ]
+"190
+[; ;mcc_generated_files/can1.c: 190: static void WriteMessageToFifo(uint8_t *txFifoObj, CAN_MSG_OBJ *txCanMsg)
+[v _WriteMessageToFifo `(v ~T0 @X0 1 sf2`*uc`*S3302 ]
+"191
+[; ;mcc_generated_files/can1.c: 191: {
 {
 [e :U _WriteMessageToFifo ]
+"190
+[; ;mcc_generated_files/can1.c: 190: static void WriteMessageToFifo(uint8_t *txFifoObj, CAN_MSG_OBJ *txCanMsg)
 [v _txFifoObj `*uc ~T0 @X0 1 r1 ]
-[v _txCanMsg `*S3 ~T0 @X0 1 r2 ]
+[v _txCanMsg `*S3302 ~T0 @X0 1 r2 ]
+"191
+[; ;mcc_generated_files/can1.c: 191: {
 [f ]
-"175
-[; ;mcc_generated_files/can1.c: 175:   uint32_t msgId = txCanMsg->msgId;
+"192
+[; ;mcc_generated_files/can1.c: 192:     uint32_t msgId = txCanMsg->msgId;
 [v _msgId `ul ~T0 @X0 1 a ]
 [e = _msgId . *U _txCanMsg 0 ]
-"176
-[; ;mcc_generated_files/can1.c: 176:   uint8_t status;
+"193
+[; ;mcc_generated_files/can1.c: 193:     uint8_t status;
 [v _status `uc ~T0 @X0 1 a ]
-"177
-[; ;mcc_generated_files/can1.c: 177:   const uint8_t payloadOffsetBytes = 4U
+"194
+[; ;mcc_generated_files/can1.c: 194:     const uint8_t payloadOffsetBytes =
 [v _payloadOffsetBytes `Cuc ~T0 @X0 1 a ]
 [e = _payloadOffsetBytes -> + + + -> 4 `ui -> 1 `ui -> 1 `ui -> 2 `ui `uc ]
-"182
-[; ;mcc_generated_files/can1.c: 182:   if (CAN_FRAME_EXT == txCanMsg->field.idType) {
-[e $ ! == -> . `E55 1 `i -> . . . *U _txCanMsg 1 1 0 `i 3319  ]
+"200
+[; ;mcc_generated_files/can1.c: 200:     if (CAN_FRAME_EXT == txCanMsg->field.idType)
+[e $ ! == -> . `E23024 1 `i -> . . . *U _txCanMsg 1 1 0 `i 3319  ]
+"201
+[; ;mcc_generated_files/can1.c: 201:     {
 {
-"183
-[; ;mcc_generated_files/can1.c: 183:     txFifoObj[1] = (msgId << (3U)) & (0xF8U);
+"202
+[; ;mcc_generated_files/can1.c: 202:         txFifoObj[1] = (msgId << (3U)) & (0xF8U);
 [e = *U + _txFifoObj * -> -> 1 `i `x -> -> # *U _txFifoObj `i `x -> & << _msgId -> 3 `ui -> -> 248 `ui `ul `uc ]
-"184
-[; ;mcc_generated_files/can1.c: 184:     msgId >>= (5U);
+"203
+[; ;mcc_generated_files/can1.c: 203:         msgId >>= (5U);
 [e =>> _msgId -> -> 5 `ui `ul ]
-"185
-[; ;mcc_generated_files/can1.c: 185:     txFifoObj[2] = msgId;
+"204
+[; ;mcc_generated_files/can1.c: 204:         txFifoObj[2] = msgId;
 [e = *U + _txFifoObj * -> -> 2 `i `x -> -> # *U _txFifoObj `i `x -> _msgId `uc ]
-"186
-[; ;mcc_generated_files/can1.c: 186:     msgId >>= (8U);
+"205
+[; ;mcc_generated_files/can1.c: 205:         msgId >>= (8U);
 [e =>> _msgId -> -> 8 `ui `ul ]
-"187
-[; ;mcc_generated_files/can1.c: 187:     txFifoObj[3] = (msgId & (0x1FU));
+"206
+[; ;mcc_generated_files/can1.c: 206:         txFifoObj[3] = (msgId & (0x1FU));
 [e = *U + _txFifoObj * -> -> 3 `i `x -> -> # *U _txFifoObj `i `x -> & _msgId -> -> 31 `ui `ul `uc ]
-"188
-[; ;mcc_generated_files/can1.c: 188:     msgId >>= (5U);
+"207
+[; ;mcc_generated_files/can1.c: 207:         msgId >>= (5U);
 [e =>> _msgId -> -> 5 `ui `ul ]
-"189
-[; ;mcc_generated_files/can1.c: 189:   } else {
+"208
+[; ;mcc_generated_files/can1.c: 208:     }
 }
 [e $U 3320  ]
+"209
+[; ;mcc_generated_files/can1.c: 209:     else
 [e :U 3319 ]
+"210
+[; ;mcc_generated_files/can1.c: 210:     {
 {
-"190
-[; ;mcc_generated_files/can1.c: 190:     txFifoObj[1] = txFifoObj[2] = txFifoObj[3] = 0;
+"211
+[; ;mcc_generated_files/can1.c: 211:         txFifoObj[1] = txFifoObj[2] = txFifoObj[3] = 0;
 [e = *U + _txFifoObj * -> -> 1 `i `x -> -> # *U _txFifoObj `i `x = *U + _txFifoObj * -> -> 2 `i `x -> -> # *U _txFifoObj `i `x = *U + _txFifoObj * -> -> 3 `i `x -> -> # *U _txFifoObj `i `x -> -> 0 `i `uc ]
-"191
-[; ;mcc_generated_files/can1.c: 191:   }
+"212
+[; ;mcc_generated_files/can1.c: 212:     }
 }
 [e :U 3320 ]
-"193
-[; ;mcc_generated_files/can1.c: 193:   txFifoObj[0] = msgId;
-[e = *U + _txFifoObj * -> -> 0 `i `x -> -> # *U _txFifoObj `i `x -> _msgId `uc ]
-"194
-[; ;mcc_generated_files/can1.c: 194:   msgId >>= (8U);
-[e =>> _msgId -> -> 8 `ui `ul ]
-"195
-[; ;mcc_generated_files/can1.c: 195:   txFifoObj[1] |= (msgId & (0x07U));
-[e =| *U + _txFifoObj * -> -> 1 `i `x -> -> # *U _txFifoObj `i `x -> & _msgId -> -> 7 `ui `ul `uc ]
-"197
-[; ;mcc_generated_files/can1.c: 197:   status = txCanMsg->field.dlc;
-[e = _status . . . *U _txCanMsg 1 1 2 ]
-"198
-[; ;mcc_generated_files/can1.c: 198:   status |= (txCanMsg->field.idType << (4U));
-[e =| _status -> << -> . . . *U _txCanMsg 1 1 0 `i -> 4 `ui `uc ]
-"199
-[; ;mcc_generated_files/can1.c: 199:   status |= (txCanMsg->field.frameType << (5U));
-[e =| _status -> << -> . . . *U _txCanMsg 1 1 1 `i -> 5 `ui `uc ]
-"200
-[; ;mcc_generated_files/can1.c: 200:   status |= (txCanMsg->field.brs << (6U));
-[e =| _status -> << -> . . . *U _txCanMsg 1 1 4 `i -> 6 `ui `uc ]
-"201
-[; ;mcc_generated_files/can1.c: 201:   status |= (txCanMsg->field.formatType << (7U));
-[e =| _status -> << -> . . . *U _txCanMsg 1 1 3 `i -> 7 `ui `uc ]
-"202
-[; ;mcc_generated_files/can1.c: 202:   txFifoObj[4] = status;
-[e = *U + _txFifoObj * -> -> 4 `i `x -> -> # *U _txFifoObj `i `x _status ]
-"204
-[; ;mcc_generated_files/can1.c: 204:   if (CAN_FRAME_DATA == txCanMsg->field.frameType) {
-[e $ ! == -> . `E59 0 `i -> . . . *U _txCanMsg 1 1 1 `i 3321  ]
-{
-"205
-[; ;mcc_generated_files/can1.c: 205:     memcpy(txFifoObj + payloadOffsetBytes, txCanMsg->data,
-[e ( _memcpy (3 , , -> + _txFifoObj * -> -> _payloadOffsetBytes `i `x -> -> # *U _txFifoObj `i `x `*v -> . *U _txCanMsg 2 `*Cv -> *U + &U _DLC_BYTES * -> . . . *U _txCanMsg 1 1 2 `ux -> -> # *U &U _DLC_BYTES `ui `ux `ui ]
-"207
-[; ;mcc_generated_files/can1.c: 207:   }
-}
-[e :U 3321 ]
-"208
-[; ;mcc_generated_files/can1.c: 208: }
-[e :UE 3318 ]
-}
-"210
-[; ;mcc_generated_files/can1.c: 210: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel,
-[v _ValidateTransmission `(E67 ~T0 @X0 1 sf2`uc`*S3 ]
-"211
-[; ;mcc_generated_files/can1.c: 211:                                                       CAN_MSG_OBJ *txCanMsg) {
-{
-[e :U _ValidateTransmission ]
-"210
-[; ;mcc_generated_files/can1.c: 210: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel,
-[v _validChannel `uc ~T0 @X0 1 r1 ]
-"211
-[; ;mcc_generated_files/can1.c: 211:                                                       CAN_MSG_OBJ *txCanMsg) {
-[v _txCanMsg `*S3 ~T0 @X0 1 r2 ]
-[f ]
-"212
-[; ;mcc_generated_files/can1.c: 212:   CAN_TX_MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_SUCCESS;
-[v _txMsgStatus `E67 ~T0 @X0 1 a ]
-[e = _txMsgStatus . `E67 0 ]
-"213
-[; ;mcc_generated_files/can1.c: 213:   CAN_MSG_FIELD field = txCanMsg->field;
-[v _field `S1 ~T0 @X0 1 a ]
-[e = _field . *U _txCanMsg 1 ]
 "214
-[; ;mcc_generated_files/can1.c: 214:   uint8_t plsize = 0;
-[v _plsize `uc ~T0 @X0 1 a ]
-[e = _plsize -> -> 0 `i `uc ]
+[; ;mcc_generated_files/can1.c: 214:     txFifoObj[0] = msgId;
+[e = *U + _txFifoObj * -> -> 0 `i `x -> -> # *U _txFifoObj `i `x -> _msgId `uc ]
+"215
+[; ;mcc_generated_files/can1.c: 215:     msgId >>= (8U);
+[e =>> _msgId -> -> 8 `ui `ul ]
 "216
-[; ;mcc_generated_files/can1.c: 216:   if (CAN_BRS_MODE == field.brs &&
-[e $ ! && == -> . `E51 1 `i -> . . _field 1 4 `i == -> . `E73 6 `ui -> ( _CAN1_OperationModeGet ..  `ui 3323  ]
-"217
-[; ;mcc_generated_files/can1.c: 217:       (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet())) {
-{
+[; ;mcc_generated_files/can1.c: 216:     txFifoObj[1] |= (msgId & (0x07U));
+[e =| *U + _txFifoObj * -> -> 1 `i `x -> -> # *U _txFifoObj `i `x -> & _msgId -> -> 7 `ui `ul `uc ]
 "218
-[; ;mcc_generated_files/can1.c: 218:     txMsgStatus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
-[e =| _txMsgStatus -> . `E67 2 `E67 ]
+[; ;mcc_generated_files/can1.c: 218:     status = txCanMsg->field.dlc;
+[e = _status . . . *U _txCanMsg 1 1 2 ]
 "219
-[; ;mcc_generated_files/can1.c: 219:   }
-}
-[e :U 3323 ]
+[; ;mcc_generated_files/can1.c: 219:     status |= (txCanMsg->field.idType << (4U));
+[e =| _status -> << -> . . . *U _txCanMsg 1 1 0 `i -> 4 `ui `uc ]
+"220
+[; ;mcc_generated_files/can1.c: 220:     status |= (txCanMsg->field.frameType << (5U));
+[e =| _status -> << -> . . . *U _txCanMsg 1 1 1 `i -> 5 `ui `uc ]
 "221
-[; ;mcc_generated_files/can1.c: 221:   if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType ||
-[e $ ! && > -> . . _field 1 2 `i -> . `E92 8 `i || == -> . `E63 0 `i -> . . _field 1 3 `i == -> . `E73 6 `ui -> ( _CAN1_OperationModeGet ..  `ui 3324  ]
+[; ;mcc_generated_files/can1.c: 221:     status |= (txCanMsg->field.brs << (6U));
+[e =| _status -> << -> . . . *U _txCanMsg 1 1 4 `i -> 6 `ui `uc ]
 "222
-[; ;mcc_generated_files/can1.c: 222:                             CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet())) {
-{
+[; ;mcc_generated_files/can1.c: 222:     status |= (txCanMsg->field.formatType << (7U));
+[e =| _status -> << -> . . . *U _txCanMsg 1 1 3 `i -> 7 `ui `uc ]
 "223
-[; ;mcc_generated_files/can1.c: 223:     txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
-[e =| _txMsgStatus -> . `E67 1 `E67 ]
-"224
-[; ;mcc_generated_files/can1.c: 224:   }
-}
-[e :U 3324 ]
+[; ;mcc_generated_files/can1.c: 223:     txFifoObj[4] = status;
+[e = *U + _txFifoObj * -> -> 4 `i `x -> -> # *U _txFifoObj `i `x _status ]
+"225
+[; ;mcc_generated_files/can1.c: 225:     if (CAN_FRAME_DATA == txCanMsg->field.frameType)
+[e $ ! == -> . `E23028 0 `i -> . . . *U _txCanMsg 1 1 1 `i 3321  ]
 "226
-[; ;mcc_generated_files/can1.c: 226:   if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (plsize))]))) {
-[e $ ! > -> *U + &U _DLC_BYTES * -> . . _field 1 2 `ux -> -> # *U &U _DLC_BYTES `ui `ux `i -> *U + &U _DLC_BYTES * -> + -> 8 `ui -> _plsize `ui `ux -> -> # *U &U _DLC_BYTES `ui `ux `i 3325  ]
+[; ;mcc_generated_files/can1.c: 226:     {
 {
 "227
-[; ;mcc_generated_files/can1.c: 227:     txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
-[e =| _txMsgStatus -> . `E67 1 `E67 ]
+[; ;mcc_generated_files/can1.c: 227:         memcpy(txFifoObj + payloadOffsetBytes, txCanMsg->data, (DLC_BYTES[(txCanMsg->field.dlc)]));
+[e ( _memcpy (3 , , -> + _txFifoObj * -> -> _payloadOffsetBytes `i `x -> -> # *U _txFifoObj `i `x `*v -> . *U _txCanMsg 2 `*Cv -> *U + &U _DLC_BYTES * -> . . . *U _txCanMsg 1 1 2 `ux -> -> # *U &U _DLC_BYTES `ui `ux `ui ]
 "228
-[; ;mcc_generated_files/can1.c: 228:   }
+[; ;mcc_generated_files/can1.c: 228:     }
 }
-[e :U 3325 ]
-"230
-[; ;mcc_generated_files/can1.c: 230:   if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChannel)) {
-[e $ ! == -> . `E88 0 `ui -> ( _GetTxFifoStatus (1 _validChannel `ui 3326  ]
-{
+[e :U 3321 ]
+"229
+[; ;mcc_generated_files/can1.c: 229: }
+[e :UE 3318 ]
+}
 "231
-[; ;mcc_generated_files/can1.c: 231:     txMsgStatus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
-[e =| _txMsgStatus -> . `E67 3 `E67 ]
+[; ;mcc_generated_files/can1.c: 231: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel, CAN_MSG_OBJ *txCanMsg)
+[v _ValidateTransmission `(E23036 ~T0 @X0 1 sf2`uc`*S3302 ]
 "232
-[; ;mcc_generated_files/can1.c: 232:   }
-}
-[e :U 3326 ]
-"234
-[; ;mcc_generated_files/can1.c: 234:   return txMsgStatus;
-[e ) _txMsgStatus ]
-[e $UE 3322  ]
-"235
-[; ;mcc_generated_files/can1.c: 235: }
-[e :UE 3322 ]
-}
-"237
-[; ;mcc_generated_files/can1.c: 237: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel,
-[v _CAN1_Transmit `(E67 ~T0 @X0 1 ef2`CE110`*S3 ]
-"238
-[; ;mcc_generated_files/can1.c: 238:                                         CAN_MSG_OBJ *txCanMsg) {
+[; ;mcc_generated_files/can1.c: 232: {
 {
-[e :U _CAN1_Transmit ]
-"237
-[; ;mcc_generated_files/can1.c: 237: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel,
-[v _fifoChannel `CE110 ~T0 @X0 1 r1 ]
-"238
-[; ;mcc_generated_files/can1.c: 238:                                         CAN_MSG_OBJ *txCanMsg) {
-[v _txCanMsg `*S3 ~T0 @X0 1 r2 ]
+[e :U _ValidateTransmission ]
+"231
+[; ;mcc_generated_files/can1.c: 231: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(uint8_t validChannel, CAN_MSG_OBJ *txCanMsg)
+[v _validChannel `uc ~T0 @X0 1 r1 ]
+[v _txCanMsg `*S3302 ~T0 @X0 1 r2 ]
+"232
+[; ;mcc_generated_files/can1.c: 232: {
 [f ]
-"239
-[; ;mcc_generated_files/can1.c: 239:   CAN_TX_MSG_REQUEST_STATUS status = CAN_TX_MSG_REQUEST_FIFO_FULL;
-[v _status `E67 ~T0 @X0 1 a ]
-[e = _status . `E67 3 ]
-"241
-[; ;mcc_generated_files/can1.c: 241:   if (isTxChannel(fifoChannel)) {
-[e $ ! != -> ( _isTxChannel (1 -> _fifoChannel `uc `i -> 0 `i 3328  ]
+"233
+[; ;mcc_generated_files/can1.c: 233:     CAN_TX_MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_SUCCESS;
+[v _txMsgStatus `E23036 ~T0 @X0 1 a ]
+[e = _txMsgStatus . `E23036 0 ]
+"234
+[; ;mcc_generated_files/can1.c: 234:     CAN_MSG_FIELD field = txCanMsg->field;
+[v _field `S3300 ~T0 @X0 1 a ]
+[e = _field . *U _txCanMsg 1 ]
+"235
+[; ;mcc_generated_files/can1.c: 235:     uint8_t plsize = 0;
+[v _plsize `uc ~T0 @X0 1 a ]
+[e = _plsize -> -> 0 `i `uc ]
+"237
+[; ;mcc_generated_files/can1.c: 237:     if (CAN_BRS_MODE == field.brs && (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+[e $ ! && == -> . `E23020 1 `i -> . . _field 1 4 `i == -> . `E23042 6 `ui -> ( _CAN1_OperationModeGet ..  `ui 3323  ]
+"238
+[; ;mcc_generated_files/can1.c: 238:     {
 {
+"239
+[; ;mcc_generated_files/can1.c: 239:         txMsgStatus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
+[e =| _txMsgStatus -> . `E23036 2 `E23036 ]
+"240
+[; ;mcc_generated_files/can1.c: 240:     }
+}
+[e :U 3323 ]
 "242
-[; ;mcc_generated_files/can1.c: 242:     status = ValidateTransmission(fifoChannel, txCanMsg);
-[e = _status ( _ValidateTransmission (2 , -> _fifoChannel `uc _txCanMsg ]
+[; ;mcc_generated_files/can1.c: 242:     if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.formatType || CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
+[e $ ! && > -> . . _field 1 2 `i -> . `E23061 8 `i || == -> . `E23032 0 `i -> . . _field 1 3 `i == -> . `E23042 6 `ui -> ( _CAN1_OperationModeGet ..  `ui 3324  ]
 "243
-[; ;mcc_generated_files/can1.c: 243:     if (CAN_TX_MSG_REQUEST_SUCCESS == status) {
-[e $ ! == -> . `E67 0 `ui -> _status `ui 3329  ]
+[; ;mcc_generated_files/can1.c: 243:     {
 {
 "244
-[; ;mcc_generated_files/can1.c: 244:       uint8_t *txFifoObj = (uint8_t *)FIFO[fifoChannel].UA;
+[; ;mcc_generated_files/can1.c: 244:         txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
+[e =| _txMsgStatus -> . `E23036 1 `E23036 ]
+"245
+[; ;mcc_generated_files/can1.c: 245:     }
+}
+[e :U 3324 ]
+"247
+[; ;mcc_generated_files/can1.c: 247:     if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (plsize))])))
+[e $ ! > -> *U + &U _DLC_BYTES * -> . . _field 1 2 `ux -> -> # *U &U _DLC_BYTES `ui `ux `i -> *U + &U _DLC_BYTES * -> + -> 8 `ui -> _plsize `ui `ux -> -> # *U &U _DLC_BYTES `ui `ux `i 3325  ]
+"248
+[; ;mcc_generated_files/can1.c: 248:     {
+{
+"249
+[; ;mcc_generated_files/can1.c: 249:         txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
+[e =| _txMsgStatus -> . `E23036 1 `E23036 ]
+"250
+[; ;mcc_generated_files/can1.c: 250:     }
+}
+[e :U 3325 ]
+"252
+[; ;mcc_generated_files/can1.c: 252:     if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChannel))
+[e $ ! == -> . `E23057 0 `ui -> ( _GetTxFifoStatus (1 _validChannel `ui 3326  ]
+"253
+[; ;mcc_generated_files/can1.c: 253:     {
+{
+"254
+[; ;mcc_generated_files/can1.c: 254:         txMsgStatus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
+[e =| _txMsgStatus -> . `E23036 3 `E23036 ]
+"255
+[; ;mcc_generated_files/can1.c: 255:     }
+}
+[e :U 3326 ]
+"257
+[; ;mcc_generated_files/can1.c: 257:     return txMsgStatus;
+[e ) _txMsgStatus ]
+[e $UE 3322  ]
+"258
+[; ;mcc_generated_files/can1.c: 258: }
+[e :UE 3322 ]
+}
+"260
+[; ;mcc_generated_files/can1.c: 260: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg)
+[v _CAN1_Transmit `(E23036 ~T0 @X0 1 ef2`CE23079`*S3302 ]
+"261
+[; ;mcc_generated_files/can1.c: 261: {
+{
+[e :U _CAN1_Transmit ]
+"260
+[; ;mcc_generated_files/can1.c: 260: CAN_TX_MSG_REQUEST_STATUS CAN1_Transmit(const CAN1_TX_FIFO_CHANNELS fifoChannel, CAN_MSG_OBJ *txCanMsg)
+[v _fifoChannel `CE23079 ~T0 @X0 1 r1 ]
+[v _txCanMsg `*S3302 ~T0 @X0 1 r2 ]
+"261
+[; ;mcc_generated_files/can1.c: 261: {
+[f ]
+"262
+[; ;mcc_generated_files/can1.c: 262:     CAN_TX_MSG_REQUEST_STATUS status = CAN_TX_MSG_REQUEST_FIFO_FULL;
+[v _status `E23036 ~T0 @X0 1 a ]
+[e = _status . `E23036 3 ]
+"264
+[; ;mcc_generated_files/can1.c: 264:     if (isTxChannel(fifoChannel))
+[e $ ! != -> ( _isTxChannel (1 -> _fifoChannel `uc `i -> 0 `i 3328  ]
+"265
+[; ;mcc_generated_files/can1.c: 265:     {
+{
+"266
+[; ;mcc_generated_files/can1.c: 266:         status = ValidateTransmission(fifoChannel, txCanMsg);
+[e = _status ( _ValidateTransmission (2 , -> _fifoChannel `uc _txCanMsg ]
+"267
+[; ;mcc_generated_files/can1.c: 267:         if (CAN_TX_MSG_REQUEST_SUCCESS == status)
+[e $ ! == -> . `E23036 0 `ui -> _status `ui 3329  ]
+"268
+[; ;mcc_generated_files/can1.c: 268:         {
+{
+"269
+[; ;mcc_generated_files/can1.c: 269:             uint8_t *txFifoObj = (uint8_t *) FIFO[fifoChannel].UA;
 [v _txFifoObj `*uc ~T0 @X0 1 a ]
 [e = _txFifoObj -> . *U + _FIFO * -> _fifoChannel `x -> -> # *U _FIFO `i `x 8 `*uc ]
-"246
-[; ;mcc_generated_files/can1.c: 246:       if (txFifoObj != ((void*)0)) {
+"271
+[; ;mcc_generated_files/can1.c: 271:             if (txFifoObj != ((void*)0))
 [e $ ! != _txFifoObj -> -> -> 0 `i `*v `*uc 3330  ]
+"272
+[; ;mcc_generated_files/can1.c: 272:             {
 {
-"247
-[; ;mcc_generated_files/can1.c: 247:         WriteMessageToFifo(txFifoObj, txCanMsg);
+"273
+[; ;mcc_generated_files/can1.c: 273:                 WriteMessageToFifo(txFifoObj, txCanMsg);
 [e ( _WriteMessageToFifo (2 , _txFifoObj _txCanMsg ]
-"248
-[; ;mcc_generated_files/can1.c: 248:         FIFO[fifoChannel].CONH |=
+"274
+[; ;mcc_generated_files/can1.c: 274:                 FIFO[fifoChannel].CONH |= (0x2 | 0x1);
 [e =| . *U + _FIFO * -> _fifoChannel `x -> -> # *U _FIFO `i `x 1 -> | -> 2 `i -> 1 `i `Vuc ]
-"250
-[; ;mcc_generated_files/can1.c: 250:       }
+"275
+[; ;mcc_generated_files/can1.c: 275:             }
 }
 [e :U 3330 ]
-"251
-[; ;mcc_generated_files/can1.c: 251:     }
+"276
+[; ;mcc_generated_files/can1.c: 276:         }
 }
 [e :U 3329 ]
-"252
-[; ;mcc_generated_files/can1.c: 252:   }
+"277
+[; ;mcc_generated_files/can1.c: 277:     }
 }
 [e :U 3328 ]
-"254
-[; ;mcc_generated_files/can1.c: 254:   return status;
+"279
+[; ;mcc_generated_files/can1.c: 279:     return status;
 [e ) _status ]
 [e $UE 3327  ]
-"255
-[; ;mcc_generated_files/can1.c: 255: }
+"280
+[; ;mcc_generated_files/can1.c: 280: }
 [e :UE 3327 ]
 }
-"258
-[; ;mcc_generated_files/can1.c: 258: CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel) {
-[v _CAN1_TransmitFIFOStatusGet `(E88 ~T0 @X0 1 ef1`CE110 ]
+"282
+[; ;mcc_generated_files/can1.c: 282: CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel)
+[v _CAN1_TransmitFIFOStatusGet `(E23057 ~T0 @X0 1 ef1`CE23079 ]
+"283
+[; ;mcc_generated_files/can1.c: 283: {
 {
 [e :U _CAN1_TransmitFIFOStatusGet ]
-[v _fifoChannel `CE110 ~T0 @X0 1 r1 ]
+"282
+[; ;mcc_generated_files/can1.c: 282: CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CAN1_TX_FIFO_CHANNELS fifoChannel)
+[v _fifoChannel `CE23079 ~T0 @X0 1 r1 ]
+"283
+[; ;mcc_generated_files/can1.c: 283: {
 [f ]
-"259
-[; ;mcc_generated_files/can1.c: 259:   CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
-[v _status `E88 ~T0 @X0 1 a ]
-[e = _status . `E88 0 ]
-"261
-[; ;mcc_generated_files/can1.c: 261:   if (isTxChannel(fifoChannel)) {
+"284
+[; ;mcc_generated_files/can1.c: 284:     CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
+[v _status `E23057 ~T0 @X0 1 a ]
+[e = _status . `E23057 0 ]
+"286
+[; ;mcc_generated_files/can1.c: 286:     if (isTxChannel(fifoChannel))
 [e $ ! != -> ( _isTxChannel (1 -> _fifoChannel `uc `i -> 0 `i 3332  ]
+"287
+[; ;mcc_generated_files/can1.c: 287:     {
 {
-"262
-[; ;mcc_generated_files/can1.c: 262:     status = GetTxFifoStatus(fifoChannel);
+"288
+[; ;mcc_generated_files/can1.c: 288:         status = GetTxFifoStatus(fifoChannel);
 [e = _status ( _GetTxFifoStatus (1 -> _fifoChannel `uc ]
-"263
-[; ;mcc_generated_files/can1.c: 263:   }
+"289
+[; ;mcc_generated_files/can1.c: 289:     }
 }
 [e :U 3332 ]
-"265
-[; ;mcc_generated_files/can1.c: 265:   return status;
+"291
+[; ;mcc_generated_files/can1.c: 291:     return status;
 [e ) _status ]
 [e $UE 3331  ]
-"266
-[; ;mcc_generated_files/can1.c: 266: }
+"292
+[; ;mcc_generated_files/can1.c: 292: }
 [e :UE 3331 ]
 }
-"268
-[; ;mcc_generated_files/can1.c: 268: _Bool CAN1_IsBusOff(void) { return C1TRECUbits.TXBO; }
+"294
+[; ;mcc_generated_files/can1.c: 294: _Bool CAN1_IsBusOff(void)
 [v _CAN1_IsBusOff `(a ~T0 @X0 1 ef ]
+"295
+[; ;mcc_generated_files/can1.c: 295: {
 {
 [e :U _CAN1_IsBusOff ]
 [f ]
+"296
+[; ;mcc_generated_files/can1.c: 296:     return C1TRECUbits.TXBO;
 [e ) -> . . _C1TRECUbits 0 5 `a ]
 [e $UE 3333  ]
+"297
+[; ;mcc_generated_files/can1.c: 297: }
 [e :UE 3333 ]
 }
-"270
-[; ;mcc_generated_files/can1.c: 270: _Bool CAN1_IsRxErrorPassive(void) { return C1TRECUbits.RXBP; }
+"299
+[; ;mcc_generated_files/can1.c: 299: _Bool CAN1_IsRxErrorPassive(void)
 [v _CAN1_IsRxErrorPassive `(a ~T0 @X0 1 ef ]
+"300
+[; ;mcc_generated_files/can1.c: 300: {
 {
 [e :U _CAN1_IsRxErrorPassive ]
 [f ]
+"301
+[; ;mcc_generated_files/can1.c: 301:     return C1TRECUbits.RXBP;
 [e ) -> . . _C1TRECUbits 0 3 `a ]
 [e $UE 3334  ]
+"302
+[; ;mcc_generated_files/can1.c: 302: }
 [e :UE 3334 ]
 }
-"272
-[; ;mcc_generated_files/can1.c: 272: _Bool CAN1_IsRxErrorWarning(void) { return C1TRECUbits.RXWARN; }
+"304
+[; ;mcc_generated_files/can1.c: 304: _Bool CAN1_IsRxErrorWarning(void)
 [v _CAN1_IsRxErrorWarning `(a ~T0 @X0 1 ef ]
+"305
+[; ;mcc_generated_files/can1.c: 305: {
 {
 [e :U _CAN1_IsRxErrorWarning ]
 [f ]
+"306
+[; ;mcc_generated_files/can1.c: 306:     return C1TRECUbits.RXWARN;
 [e ) -> . . _C1TRECUbits 0 1 `a ]
 [e $UE 3335  ]
+"307
+[; ;mcc_generated_files/can1.c: 307: }
 [e :UE 3335 ]
 }
-"274
-[; ;mcc_generated_files/can1.c: 274: _Bool CAN1_IsRxErrorActive(void) { return !CAN1_IsRxErrorPassive(); }
+"309
+[; ;mcc_generated_files/can1.c: 309: _Bool CAN1_IsRxErrorActive(void)
 [v _CAN1_IsRxErrorActive `(a ~T0 @X0 1 ef ]
+"310
+[; ;mcc_generated_files/can1.c: 310: {
 {
 [e :U _CAN1_IsRxErrorActive ]
 [f ]
+"311
+[; ;mcc_generated_files/can1.c: 311:     return !CAN1_IsRxErrorPassive();
 [e ) -> -> ! != -> ( _CAN1_IsRxErrorPassive ..  `i -> 0 `i `i `a ]
 [e $UE 3336  ]
+"312
+[; ;mcc_generated_files/can1.c: 312: }
 [e :UE 3336 ]
 }
-"276
-[; ;mcc_generated_files/can1.c: 276: _Bool CAN1_IsTxErrorPassive(void) { return C1TRECUbits.TXBP; }
+"314
+[; ;mcc_generated_files/can1.c: 314: _Bool CAN1_IsTxErrorPassive(void)
 [v _CAN1_IsTxErrorPassive `(a ~T0 @X0 1 ef ]
+"315
+[; ;mcc_generated_files/can1.c: 315: {
 {
 [e :U _CAN1_IsTxErrorPassive ]
 [f ]
+"316
+[; ;mcc_generated_files/can1.c: 316:     return C1TRECUbits.TXBP;
 [e ) -> . . _C1TRECUbits 0 4 `a ]
 [e $UE 3337  ]
+"317
+[; ;mcc_generated_files/can1.c: 317: }
 [e :UE 3337 ]
 }
-"278
-[; ;mcc_generated_files/can1.c: 278: _Bool CAN1_IsTxErrorWarning(void) { return C1TRECUbits.TXWARN; }
+"319
+[; ;mcc_generated_files/can1.c: 319: _Bool CAN1_IsTxErrorWarning(void)
 [v _CAN1_IsTxErrorWarning `(a ~T0 @X0 1 ef ]
+"320
+[; ;mcc_generated_files/can1.c: 320: {
 {
 [e :U _CAN1_IsTxErrorWarning ]
 [f ]
+"321
+[; ;mcc_generated_files/can1.c: 321:     return C1TRECUbits.TXWARN;
 [e ) -> . . _C1TRECUbits 0 2 `a ]
 [e $UE 3338  ]
+"322
+[; ;mcc_generated_files/can1.c: 322: }
 [e :UE 3338 ]
 }
-"280
-[; ;mcc_generated_files/can1.c: 280: _Bool CAN1_IsTxErrorActive(void) { return !CAN1_IsTxErrorPassive(); }
+"324
+[; ;mcc_generated_files/can1.c: 324: _Bool CAN1_IsTxErrorActive(void)
 [v _CAN1_IsTxErrorActive `(a ~T0 @X0 1 ef ]
+"325
+[; ;mcc_generated_files/can1.c: 325: {
 {
 [e :U _CAN1_IsTxErrorActive ]
 [f ]
+"326
+[; ;mcc_generated_files/can1.c: 326:     return !CAN1_IsTxErrorPassive();
 [e ) -> -> ! != -> ( _CAN1_IsTxErrorPassive ..  `i -> 0 `i `i `a ]
 [e $UE 3339  ]
+"327
+[; ;mcc_generated_files/can1.c: 327: }
 [e :UE 3339 ]
 }
-"282
-[; ;mcc_generated_files/can1.c: 282: void CAN1_Sleep(void) {
+"329
+[; ;mcc_generated_files/can1.c: 329: void CAN1_Sleep(void)
 [v _CAN1_Sleep `(v ~T0 @X0 1 ef ]
+"330
+[; ;mcc_generated_files/can1.c: 330: {
 {
 [e :U _CAN1_Sleep ]
 [f ]
-"283
-[; ;mcc_generated_files/can1.c: 283:   C1INTHbits.WAKIF = 0;
+"331
+[; ;mcc_generated_files/can1.c: 331:     C1INTHbits.WAKIF = 0;
 [e = . . _C1INTHbits 0 5 -> -> 0 `i `uc ]
-"284
-[; ;mcc_generated_files/can1.c: 284:   C1INTTbits.WAKIE = 1;
+"332
+[; ;mcc_generated_files/can1.c: 332:     C1INTTbits.WAKIE = 1;
 [e = . . _C1INTTbits 0 5 -> -> 1 `i `uc ]
-"286
-[; ;mcc_generated_files/can1.c: 286:   CAN1_OperationModeSet(CAN_DISABLE_MODE);
-[e ( _CAN1_OperationModeSet (1 . `E73 1 ]
-"287
-[; ;mcc_generated_files/can1.c: 287: }
+"334
+[; ;mcc_generated_files/can1.c: 334:     CAN1_OperationModeSet(CAN_DISABLE_MODE);
+[e ( _CAN1_OperationModeSet (1 . `E23042 1 ]
+"335
+[; ;mcc_generated_files/can1.c: 335: }
 [e :UE 3340 ]
 }

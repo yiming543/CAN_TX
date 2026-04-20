@@ -17,7 +17,7 @@
   Version    :  2.00
 */
 
-// 20260408 CAN_TX_V01 CRC32:CFA571C4
+// 20260408 CAN_TX_V01 CRC32:282F9E91
 // CAN點燈器初版，依HD763送出 DRL/POS/LOBEAM/HIBEAM信號.
 
 #include "mcc_generated_files/mcc.h"

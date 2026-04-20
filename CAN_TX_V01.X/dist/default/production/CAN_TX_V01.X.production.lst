@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Fri Apr 10 15:21:02 2026
+                                                                                               Mon Apr 13 09:12:35 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	18F26Q84
@@ -5329,7 +5329,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5312   00317C  9ABF               	bcf	191,5,c	;volatile
   5313   00317E                     l1554:
   5314                           
-  5315                           ;main.c: 107:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
+  5315                           ;main.c: 108:     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
   5316   00317E  ECDA  F01A         	call	_CAN1_OperationModeGet	;wreg free
   5317   003182  0A06               	xorlw	6
   5318   003184  B4D8               	btfsc	status,2,c
@@ -5339,16 +5339,16 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5322   00318E  EFCF  F018         	goto	l1558
   5323   003192                     u970:
   5324   003192                     
-  5325                           ;main.c: 108:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
+  5325                           ;main.c: 109:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
   5326   003192  0E04               	movlw	4
   5327   003194  ECAD  F019         	call	_CAN1_OperationModeSet
   5328                           
-  5329                           ;main.c: 109:       CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
+  5329                           ;main.c: 110:       CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
   5330   003198  0E06               	movlw	6
   5331   00319A  ECAD  F019         	call	_CAN1_OperationModeSet
   5332   00319E                     l1558:
   5333                           
-  5334                           ;main.c: 113:     msg.msgId = 0x0AF81111;
+  5334                           ;main.c: 114:     msg.msgId = 0x0AF81111;
   5335   00319E  0E11               	movlw	17
   5336   0031A0  6E27               	movwf	main@msg^(0+1280),c
   5337   0031A2  0E11               	movlw	17
@@ -5358,31 +5358,31 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5341   0031AA  0E0A               	movlw	10
   5342   0031AC  6E2A               	movwf	(main@msg+3)^(0+1280),c
   5343   0031AE                     
-  5344                           ;main.c: 114:     msg.field.formatType = CAN_2_0_FORMAT;
+  5344                           ;main.c: 115:     msg.field.formatType = CAN_2_0_FORMAT;
   5345   0031AE  9C2B               	bcf	(main@msg+4)^(0+1280),6,c
   5346   0031B0                     
-  5347                           ;main.c: 115:     msg.field.brs = CAN_NON_BRS_MODE;
+  5347                           ;main.c: 116:     msg.field.brs = CAN_NON_BRS_MODE;
   5348   0031B0  9E2B               	bcf	(main@msg+4)^(0+1280),7,c
   5349   0031B2                     
-  5350                           ;main.c: 116:     msg.field.frameType = CAN_FRAME_DATA;
+  5350                           ;main.c: 117:     msg.field.frameType = CAN_FRAME_DATA;
   5351   0031B2  922B               	bcf	(main@msg+4)^(0+1280),1,c
   5352   0031B4                     
-  5353                           ;main.c: 117:     msg.field.idType = CAN_FRAME_EXT;
+  5353                           ;main.c: 118:     msg.field.idType = CAN_FRAME_EXT;
   5354   0031B4  802B               	bsf	(main@msg+4)^(0+1280),0,c
   5355   0031B6                     
-  5356                           ;main.c: 118:     msg.field.dlc = DLC_8;
+  5356                           ;main.c: 119:     msg.field.dlc = DLC_8;
   5357   0031B6  502B               	movf	(main@msg+4)^(0+1280),w,c
   5358   0031B8  0BC3               	andlw	-61
   5359   0031BA  0920               	iorlw	32
   5360   0031BC  6E2B               	movwf	(main@msg+4)^(0+1280),c
   5361   0031BE                     
-  5362                           ;main.c: 119:     msg.data = data;
+  5362                           ;main.c: 120:     msg.data = data;
   5363   0031BE  0E1F               	movlw	low main@data
   5364   0031C0  6E2C               	movwf	(main@msg+5)^(0+1280),c
   5365   0031C2  0E05               	movlw	high main@data
   5366   0031C4  6E2D               	movwf	(main@msg+6)^(0+1280),c
   5367   0031C6                     
-  5368                           ;main.c: 122:     if (CAN_TX_FIFO_AVAILABLE ==
+  5368                           ;main.c: 123:     if (CAN_TX_FIFO_AVAILABLE ==
   5369   0031C6  0E01               	movlw	1
   5370   0031C8  EC7D  F01A         	call	_CAN1_TransmitFIFOStatusGet
   5371   0031CC  6E1D               	movwf	??_main^(0+1280),c
@@ -5393,8 +5393,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5376   0031D8  EFF5  F018         	goto	l1576
   5377   0031DC                     u980:
   5378   0031DC                     
-  5379                           ;main.c: 123:         (CAN1_TransmitFIFOStatusGet(FIFO1) & CAN_TX_FIFO_AVAILABLE)) {;mai
-      +                          n.c: 124:       CAN1_Transmit(FIFO1, &msg);
+  5379                           ;main.c: 124:         (CAN1_TransmitFIFOStatusGet(FIFO1) & CAN_TX_FIFO_AVAILABLE)) {;mai
+      +                          n.c: 125:       CAN1_Transmit(FIFO1, &msg);
   5380   0031DC  0E27               	movlw	low main@msg
   5381   0031DE  6E17               	movwf	CAN1_Transmit@txCanMsg^(0+1280),c
   5382   0031E0  0E05               	movlw	high main@msg
@@ -5403,7 +5403,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5385   0031E6  EC67  F019         	call	_CAN1_Transmit
   5386   0031EA                     l1576:
   5387                           
-  5388                           ;main.c: 128:     _delay((unsigned long)((100)*(48000000/4000.0)));
+  5388                           ;main.c: 129:     _delay((unsigned long)((100)*(48000000/4000.0)));
   5389   0031EA  0E07               	movlw	7
   5390   0031EC  6E1E               	movwf	(??_main+1)^(0+1280),c
   5391   0031EE  0E17               	movlw	23
@@ -5788,7 +5788,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5730                           
   5731 ;; *************** function _CAN1_Initialize *****************
   5732 ;; Defined at:
-  5733 ;;		line 115 in file "mcc_generated_files/can1.c"
+  5733 ;;		line 120 in file "mcc_generated_files/can1.c"
   5734 ;; Parameters:    Size  Location     Type
   5735 ;;		None
   5736 ;; Auto vars:     Size  Location     Type
@@ -5834,12 +5834,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5766   00347A                     _CAN1_Initialize:
   5767                           	callstack 124
   5768   00347A                     
-  5769                           ;mcc_generated_files/can1.c: 117:   C1CONHbits.ON = 1;
+  5769                           ;mcc_generated_files/can1.c: 123:     C1CONHbits.ON = 1;
   5770   00347A  0101               	movlb	1	; () banked
   5771   00347C  8F01               	bsf	1,7,b	;volatile
   5772   00347E                     
   5773                           ; BSR set to: 1
-  5774                           ;mcc_generated_files/can1.c: 119:   if (CAN_OP_MODE_REQUEST_SUCCESS ==
+  5774                           ;mcc_generated_files/can1.c: 125:     if (CAN_OP_MODE_REQUEST_SUCCESS == CAN1_OperationM
+      +                          odeSet(CAN_CONFIGURATION_MODE))
   5775   00347E  0E04               	movlw	4
   5776   003480  ECAD  F019         	call	_CAN1_OperationModeSet
   5777   003484  0900               	iorlw	0
@@ -5850,8 +5851,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5782   003490  EF5F  F01A         	goto	l161
   5783   003494                     u70:
   5784   003494                     
-  5785                           ;mcc_generated_files/can1.c: 120:       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE)) {
-      +                          ;mcc_generated_files/can1.c: 123:     C1FIFOBA = 0x2600;
+  5785                           ;mcc_generated_files/can1.c: 126:     {;mcc_generated_files/can1.c: 128:         C1FIFOB
+      +                          A = 0x2600;
   5786   003494  0E00               	movlw	0
   5787   003496  0101               	movlb	1	; () banked
   5788   003498  6F4C               	movwf	76,b	;volatile
@@ -5862,26 +5863,26 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5793   0034A2  0E00               	movlw	0
   5794   0034A4  6F4F               	movwf	79,b	;volatile
   5795                           
-  5796                           ;mcc_generated_files/can1.c: 126:     C1CONL = 0x60;
+  5796                           ;mcc_generated_files/can1.c: 131:         C1CONL = 0x60;
   5797   0034A6  0E60               	movlw	96
   5798   0034A8  6F00               	movwf	0,b	;volatile
   5799                           
-  5800                           ;mcc_generated_files/can1.c: 130:     C1CONH = 0x97;
+  5800                           ;mcc_generated_files/can1.c: 134:         C1CONH = 0x97;
   5801   0034AA  0E97               	movlw	151
   5802   0034AC  6F01               	movwf	1,b	;volatile
   5803   0034AE                     
   5804                           ; BSR set to: 1
-  5805                           ;mcc_generated_files/can1.c: 134:     C1CONU = 0x00;
+  5805                           ;mcc_generated_files/can1.c: 137:         C1CONU = 0x00;
   5806   0034AE  6B02               	clrf	2,b	;volatile
   5807   0034B0                     
   5808                           ; BSR set to: 1
-  5809                           ;mcc_generated_files/can1.c: 136:     CAN1_BitRateConfiguration();
+  5809                           ;mcc_generated_files/can1.c: 139:         CAN1_BitRateConfiguration();
   5810   0034B0  ECBE  F01A         	call	_CAN1_BitRateConfiguration	;wreg free
   5811   0034B4                     
-  5812                           ;mcc_generated_files/can1.c: 137:     CAN1_TX_FIFO_Configuration();
+  5812                           ;mcc_generated_files/can1.c: 140:         CAN1_TX_FIFO_Configuration();
   5813   0034B4  ECB4  F01A         	call	_CAN1_TX_FIFO_Configuration	;wreg free
   5814   0034B8                     
-  5815                           ;mcc_generated_files/can1.c: 138:     CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
+  5815                           ;mcc_generated_files/can1.c: 141:         CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
   5816   0034B8  0E06               	movlw	6
   5817   0034BA  ECAD  F019         	call	_CAN1_OperationModeSet
   5818   0034BE                     l161:
@@ -5891,7 +5892,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5822                           
   5823 ;; *************** function _CAN1_TX_FIFO_Configuration *****************
   5824 ;; Defined at:
-  5825 ;;		line 86 in file "mcc_generated_files/can1.c"
+  5825 ;;		line 87 in file "mcc_generated_files/can1.c"
   5826 ;; Parameters:    Size  Location     Type
   5827 ;;		None
   5828 ;; Auto vars:     Size  Location     Type
@@ -5934,20 +5935,20 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5855   003568                     _CAN1_TX_FIFO_Configuration:
   5856                           	callstack 124
   5857   003568                     
-  5858                           ;mcc_generated_files/can1.c: 89:   C1FIFOCON1L = 0x80;
+  5858                           ;mcc_generated_files/can1.c: 90:     C1FIFOCON1L = 0x80;
   5859   003568  0E80               	movlw	128
   5860   00356A  0101               	movlb	1	; () banked
   5861   00356C  6F5C               	movwf	92,b	;volatile
   5862                           
-  5863                           ;mcc_generated_files/can1.c: 92:   C1FIFOCON1H = 0x04;
+  5863                           ;mcc_generated_files/can1.c: 93:     C1FIFOCON1H = 0x04;
   5864   00356E  0E04               	movlw	4
   5865   003570  6F5D               	movwf	93,b	;volatile
   5866                           
-  5867                           ;mcc_generated_files/can1.c: 95:   C1FIFOCON1U = 0x60;
+  5867                           ;mcc_generated_files/can1.c: 96:     C1FIFOCON1U = 0x60;
   5868   003572  0E60               	movlw	96
   5869   003574  6F5E               	movwf	94,b	;volatile
   5870                           
-  5871                           ;mcc_generated_files/can1.c: 98:   C1FIFOCON1T = 0x05;
+  5871                           ;mcc_generated_files/can1.c: 99:     C1FIFOCON1T = 0x05;
   5872   003576  0E05               	movlw	5
   5873   003578  6F5F               	movwf	95,b	;volatile
   5874   00357A                     
@@ -5958,15 +5959,15 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5879                           
   5880 ;; *************** function _CAN1_OperationModeSet *****************
   5881 ;; Defined at:
-  5882 ;;		line 142 in file "mcc_generated_files/can1.c"
+  5882 ;;		line 145 in file "mcc_generated_files/can1.c"
   5883 ;; Parameters:    Size  Location     Type
-  5884 ;;  requestMode     1    wreg     const enum E73
+  5884 ;;  requestMode     1    wreg     const enum E23042
   5885 ;; Auto vars:     Size  Location     Type
-  5886 ;;  requestMode     1    2[COMRAM] const enum E73
-  5887 ;;  status          1    1[COMRAM] enum E83
-  5888 ;;  opMode          1    0[COMRAM] enum E73
+  5886 ;;  requestMode     1    2[COMRAM] const enum E23042
+  5887 ;;  status          1    1[COMRAM] enum E23052
+  5888 ;;  opMode          1    0[COMRAM] enum E23042
   5889 ;; Return value:  Size  Location     Type
-  5890 ;;                  1    wreg      enum E83
+  5890 ;;                  1    wreg      enum E23052
   5891 ;; Registers used:
   5892 ;;		wreg, status,2, status,0, cstack
   5893 ;; Tracked objects:
@@ -6010,16 +6011,16 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5921                           ;CAN1_OperationModeSet@requestMode stored from wreg
   5922   00335A  6E03               	movwf	CAN1_OperationModeSet@requestMode^(0+1280),c
   5923   00335C                     
-  5924                           ;mcc_generated_files/can1.c: 143:   CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCC
-      +                          ESS;
+  5924                           ;mcc_generated_files/can1.c: 145: CAN_OP_MODE_STATUS CAN1_OperationModeSet(const CAN_OP_
+      +                          MODES requestMode);mcc_generated_files/can1.c: 146: {;mcc_generated_files/can1.c: 147:  
+      +                             CAN_OP_MODE_STATUS status = CAN_OP_MODE_REQUEST_SUCCESS;
   5925   00335C  6A02               	clrf	CAN1_OperationModeSet@status^(0+1280),c
   5926   00335E                     
-  5927                           ;mcc_generated_files/can1.c: 144:   CAN_OP_MODES opMode = CAN1_OperationModeGet();
+  5927                           ;mcc_generated_files/can1.c: 148:     CAN_OP_MODES opMode = CAN1_OperationModeGet();
   5928   00335E  ECDA  F01A         	call	_CAN1_OperationModeGet	;wreg free
   5929   003362  6E01               	movwf	CAN1_OperationModeSet@opMode^(0+1280),c
   5930   003364                     
-  5931                           ;mcc_generated_files/can1.c: 146:   if (CAN_CONFIGURATION_MODE == opMode || CAN_DISABLE_
-      +                          MODE == requestMode ||
+  5931                           ;mcc_generated_files/can1.c: 150:     if (CAN_CONFIGURATION_MODE == opMode
   5932   003364  0E04               	movlw	4
   5933   003366  1801               	xorwf	CAN1_OperationModeSet@opMode^(0+1280),w,c
   5934   003368  B4D8               	btfsc	status,2,c
@@ -6045,8 +6046,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5954   003398                     u30:
   5955   003398                     l1082:
   5956                           
-  5957                           ;mcc_generated_files/can1.c: 147:       CAN_CONFIGURATION_MODE == requestMode) {;mcc_gen
-      +                          erated_files/can1.c: 148:     C1CONTbits.REQOP = requestMode;
+  5957                           ;mcc_generated_files/can1.c: 153:     {;mcc_generated_files/can1.c: 154:         C1CONTb
+      +                          its.REQOP = requestMode;
   5958   003398  0101               	movlb	1	; () banked
   5959   00339A  5103               	movf	3,w,b	;volatile
   5960   00339C  1803               	xorwf	CAN1_OperationModeSet@requestMode^(0+1280),w,c
@@ -6054,12 +6055,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5962   0033A0  1803               	xorwf	CAN1_OperationModeSet@requestMode^(0+1280),w,c
   5963   0033A2  6F03               	movwf	3,b	;volatile
   5964                           
-  5965                           ;mcc_generated_files/can1.c: 150:     while (C1CONUbits.OPMOD != requestMode) {
+  5965                           ;mcc_generated_files/can1.c: 156:         while (C1CONUbits.OPMOD != requestMode)
   5966   0033A4  EFDF  F019         	goto	l1086
   5967   0033A8                     l168:
   5968                           
   5969                           ; BSR set to: 1
-  5970                           ;mcc_generated_files/can1.c: 152:       if (1 == C1INTHbits.SERRIF) {
+  5970                           ;mcc_generated_files/can1.c: 157:         {;mcc_generated_files/can1.c: 159:            
+      +                           if (1 == C1INTHbits.SERRIF)
   5971   0033A8  A91D               	btfss	29,4,b	;volatile
   5972   0033AA  EFD9  F019         	goto	u41
   5973   0033AE  EFDB  F019         	goto	u40
@@ -6068,16 +6070,17 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5976   0033B6                     u40:
   5977   0033B6                     
   5978                           ; BSR set to: 1
-  5979                           ;mcc_generated_files/can1.c: 153:         status = CAN_OP_MODE_SYS_ERROR_OCCURED;
+  5979                           ;mcc_generated_files/can1.c: 160:             {;mcc_generated_files/can1.c: 161:        
+      +                                   status = CAN_OP_MODE_SYS_ERROR_OCCURED;
   5980   0033B6  0E02               	movlw	2
   5981   0033B8  6E02               	movwf	CAN1_OperationModeSet@status^(0+1280),c
   5982                           
-  5983                           ;mcc_generated_files/can1.c: 154:         break;
+  5983                           ;mcc_generated_files/can1.c: 162:                 break;
   5984   0033BA  EFEE  F019         	goto	l171
   5985   0033BE                     l1086:
   5986                           
   5987                           ; BSR set to: 1
-  5988                           ;mcc_generated_files/can1.c: 150:     while (C1CONUbits.OPMOD != requestMode) {
+  5988                           ;mcc_generated_files/can1.c: 156:         while (C1CONUbits.OPMOD != requestMode)
   5989   0033BE  3902               	swapf	2,w,b	;volatile
   5990   0033C0  32E8               	rrcf	wreg,f,c
   5991   0033C2  0B07               	andlw	7
@@ -6091,12 +6094,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5999   0033D4  EFEE  F019         	goto	l171
   6000   0033D8                     l1088:
   6001                           
-  6002                           ;mcc_generated_files/can1.c: 158:     status = CAN_OP_MODE_REQUEST_FAIL;
+  6002                           ;mcc_generated_files/can1.c: 167:     {;mcc_generated_files/can1.c: 168:         status 
+      +                          = CAN_OP_MODE_REQUEST_FAIL;
   6003   0033D8  0E01               	movlw	1
   6004   0033DA  6E02               	movwf	CAN1_OperationModeSet@status^(0+1280),c
   6005   0033DC                     l171:
   6006                           
-  6007                           ;mcc_generated_files/can1.c: 161:   return status;
+  6007                           ;mcc_generated_files/can1.c: 171:     return status;
   6008   0033DC  5002               	movf	CAN1_OperationModeSet@status^(0+1280),w,c
   6009   0033DE  0012               	return		;funcret
   6010   0033E0                     __end_of_CAN1_OperationModeSet:
@@ -6104,7 +6108,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6012                           
   6013 ;; *************** function _CAN1_BitRateConfiguration *****************
   6014 ;; Defined at:
-  6015 ;;		line 101 in file "mcc_generated_files/can1.c"
+  6015 ;;		line 103 in file "mcc_generated_files/can1.c"
   6016 ;; Parameters:    Size  Location     Type
   6017 ;;		None
   6018 ;; Auto vars:     Size  Location     Type
@@ -6147,21 +6151,21 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6045   00357C                     _CAN1_BitRateConfiguration:
   6046                           	callstack 124
   6047   00357C                     
-  6048                           ;mcc_generated_files/can1.c: 103:   C1NBTCFGL = 0x2F;
-  6049   00357C  0E2F               	movlw	47
+  6048                           ;mcc_generated_files/can1.c: 106:     C1NBTCFGL = 0x03;
+  6049   00357C  0E03               	movlw	3
   6050   00357E  0101               	movlb	1	; () banked
   6051   003580  6F04               	movwf	4,b	;volatile
   6052                           
-  6053                           ;mcc_generated_files/can1.c: 106:   C1NBTCFGH = 0x2F;
-  6054   003582  0E2F               	movlw	47
+  6053                           ;mcc_generated_files/can1.c: 109:     C1NBTCFGH = 0x03;
+  6054   003582  0E03               	movlw	3
   6055   003584  6F05               	movwf	5,b	;volatile
   6056                           
-  6057                           ;mcc_generated_files/can1.c: 109:   C1NBTCFGU = 0x8E;
-  6058   003586  0E8E               	movlw	142
+  6057                           ;mcc_generated_files/can1.c: 112:     C1NBTCFGU = 0x0A;
+  6058   003586  0E0A               	movlw	10
   6059   003588  6F06               	movwf	6,b	;volatile
   6060                           
-  6061                           ;mcc_generated_files/can1.c: 112:   C1NBTCFGT = 0x01;
-  6062   00358A  0E01               	movlw	1
+  6061                           ;mcc_generated_files/can1.c: 115:     C1NBTCFGT = 0x17;
+  6062   00358A  0E17               	movlw	23
   6063   00358C  6F07               	movwf	7,b	;volatile
   6064   00358E                     
   6065                           ; BSR set to: 1
@@ -6171,14 +6175,14 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6069                           
   6070 ;; *************** function _CAN1_TransmitFIFOStatusGet *****************
   6071 ;; Defined at:
-  6072 ;;		line 258 in file "mcc_generated_files/can1.c"
+  6072 ;;		line 282 in file "mcc_generated_files/can1.c"
   6073 ;; Parameters:    Size  Location     Type
-  6074 ;;  fifoChannel     1    wreg     const enum E110
+  6074 ;;  fifoChannel     1    wreg     const enum E23079
   6075 ;; Auto vars:     Size  Location     Type
-  6076 ;;  fifoChannel     1    3[COMRAM] const enum E110
-  6077 ;;  status          1    2[COMRAM] enum E88
+  6076 ;;  fifoChannel     1    3[COMRAM] const enum E23079
+  6077 ;;  status          1    2[COMRAM] enum E23057
   6078 ;; Return value:  Size  Location     Type
-  6079 ;;                  1    wreg      enum E88
+  6079 ;;                  1    wreg      enum E23057
   6080 ;; Registers used:
   6081 ;;		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh, cstack
   6082 ;; Tracked objects:
@@ -6222,10 +6226,12 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6110                           ;CAN1_TransmitFIFOStatusGet@fifoChannel stored from wreg
   6111   0034FA  6E04               	movwf	CAN1_TransmitFIFOStatusGet@fifoChannel^(0+1280),c
   6112   0034FC                     
-  6113                           ;mcc_generated_files/can1.c: 259:   CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
+  6113                           ;mcc_generated_files/can1.c: 282: CAN_TX_FIFO_STATUS CAN1_TransmitFIFOStatusGet(const CA
+      +                          N1_TX_FIFO_CHANNELS fifoChannel);mcc_generated_files/can1.c: 283: {;mcc_generated_files/
+      +                          can1.c: 284:     CAN_TX_FIFO_STATUS status = CAN_TX_FIFO_FULL;
   6114   0034FC  6A03               	clrf	CAN1_TransmitFIFOStatusGet@status^(0+1280),c
   6115   0034FE                     
-  6116                           ;mcc_generated_files/can1.c: 261:   if (isTxChannel(fifoChannel)) {
+  6116                           ;mcc_generated_files/can1.c: 286:     if (isTxChannel(fifoChannel))
   6117   0034FE  5004               	movf	CAN1_TransmitFIFOStatusGet@fifoChannel^(0+1280),w,c
   6118   003500  EC60  F01A         	call	_isTxChannel
   6119   003504  0900               	iorlw	0
@@ -6236,13 +6242,14 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6124   003510  EF8E  F01A         	goto	l1506
   6125   003514                     u780:
   6126   003514                     
-  6127                           ;mcc_generated_files/can1.c: 262:     status = GetTxFifoStatus(fifoChannel);
+  6127                           ;mcc_generated_files/can1.c: 287:     {;mcc_generated_files/can1.c: 288:         status 
+      +                          = GetTxFifoStatus(fifoChannel);
   6128   003514  5004               	movf	CAN1_TransmitFIFOStatusGet@fifoChannel^(0+1280),w,c
   6129   003516  EC9D  F01A         	call	_GetTxFifoStatus
   6130   00351A  6E03               	movwf	CAN1_TransmitFIFOStatusGet@status^(0+1280),c
   6131   00351C                     l1506:
   6132                           
-  6133                           ;mcc_generated_files/can1.c: 265:   return status;
+  6133                           ;mcc_generated_files/can1.c: 291:     return status;
   6134   00351C  5003               	movf	CAN1_TransmitFIFOStatusGet@status^(0+1280),w,c
   6135   00351E  0012               	return		;funcret
   6136   003520                     __end_of_CAN1_TransmitFIFOStatusGet:
@@ -6250,18 +6257,18 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6138                           
   6139 ;; *************** function _CAN1_Transmit *****************
   6140 ;; Defined at:
-  6141 ;;		line 237 in file "mcc_generated_files/can1.c"
+  6141 ;;		line 260 in file "mcc_generated_files/can1.c"
   6142 ;; Parameters:    Size  Location     Type
-  6143 ;;  fifoChannel     1    wreg     const enum E110
+  6143 ;;  fifoChannel     1    wreg     const enum E23079
   6144 ;;  txCanMsg        2   22[COMRAM] PTR struct .
   6145 ;;		 -> main@msg(7), 
   6146 ;; Auto vars:     Size  Location     Type
-  6147 ;;  fifoChannel     1   27[COMRAM] const enum E110
+  6147 ;;  fifoChannel     1   27[COMRAM] const enum E23079
   6148 ;;  txFifoObj       2   25[COMRAM] PTR unsigned char 
   6149 ;;		 -> RAM(11775), 
-  6150 ;;  status          1   24[COMRAM] enum E67
+  6150 ;;  status          1   24[COMRAM] enum E23036
   6151 ;; Return value:  Size  Location     Type
-  6152 ;;                  1    wreg      enum E67
+  6152 ;;                  1    wreg      enum E23036
   6153 ;; Registers used:
   6154 ;;		wreg, fsr1l, fsr1h, fsr2l, fsr2h, status,2, status,0, tblptrl, tblptrh, tblptru, prodl, prodh, cstack
   6155 ;; Tracked objects:
@@ -6305,7 +6312,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6183                           ;CAN1_Transmit@fifoChannel stored from wreg
   6184   0032CE  6E1C               	movwf	CAN1_Transmit@fifoChannel^(0+1280),c
   6185   0032D0                     
-  6186                           ;mcc_generated_files/can1.c: 241:   if (isTxChannel(fifoChannel)) {
+  6186                           ;mcc_generated_files/can1.c: 264:     if (isTxChannel(fifoChannel))
   6187   0032D0  501C               	movf	CAN1_Transmit@fifoChannel^(0+1280),w,c
   6188   0032D2  EC60  F01A         	call	_isTxChannel
   6189   0032D6  0900               	iorlw	0
@@ -6316,15 +6323,15 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6194   0032E2  EFAC  F019         	goto	l204
   6195   0032E6                     u750:
   6196   0032E6                     
-  6197                           ;mcc_generated_files/can1.c: 242:     status = ValidateTransmission(fifoChannel, txCanMs
-      +                          g);
+  6197                           ;mcc_generated_files/can1.c: 265:     {;mcc_generated_files/can1.c: 266:         status 
+      +                          = ValidateTransmission(fifoChannel, txCanMsg);
   6198   0032E6  C517  F502         	movff	CAN1_Transmit@txCanMsg,ValidateTransmission@txCanMsg
   6199   0032EA  C518  F503         	movff	CAN1_Transmit@txCanMsg+1,ValidateTransmission@txCanMsg+1
   6200   0032EE  501C               	movf	CAN1_Transmit@fifoChannel^(0+1280),w,c
   6201   0032F0  EC05  F019         	call	_ValidateTransmission
   6202   0032F4  6E19               	movwf	CAN1_Transmit@status^(0+1280),c
   6203   0032F6                     
-  6204                           ;mcc_generated_files/can1.c: 243:     if (CAN_TX_MSG_REQUEST_SUCCESS == status) {
+  6204                           ;mcc_generated_files/can1.c: 267:         if (CAN_TX_MSG_REQUEST_SUCCESS == status)
   6205   0032F6  5019               	movf	CAN1_Transmit@status^(0+1280),w,c
   6206   0032F8  A4D8               	btfss	status,2,c
   6207   0032FA  EF81  F019         	goto	u761
@@ -6333,8 +6340,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6210   003302  EFAC  F019         	goto	l204
   6211   003306                     u760:
   6212   003306                     
-  6213                           ;mcc_generated_files/can1.c: 244:       uint8_t *txFifoObj = (uint8_t *)FIFO[fifoChannel
-      +                          ].UA;
+  6213                           ;mcc_generated_files/can1.c: 268:         {;mcc_generated_files/can1.c: 269:            
+      +                           uint8_t *txFifoObj = (uint8_t *) FIFO[fifoChannel].UA;
   6214   003306  501C               	movf	CAN1_Transmit@fifoChannel^(0+1280),w,c
   6215   003308  0D0C               	mullw	12
   6216   00330A  0E58               	movlw	88
@@ -6346,7 +6353,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6222   003316  C4DE F51A          	movff	postinc2,CAN1_Transmit@txFifoObj
   6223   00331A  C4DD F51B          	movff	postdec2,CAN1_Transmit@txFifoObj+1
   6224   00331E                     
-  6225                           ;mcc_generated_files/can1.c: 246:       if (txFifoObj != ((void*)0)) {
+  6225                           ;mcc_generated_files/can1.c: 271:             if (txFifoObj != ((void*)0))
   6226   00331E  501A               	movf	CAN1_Transmit@txFifoObj^(0+1280),w,c
   6227   003320  101B               	iorwf	(CAN1_Transmit@txFifoObj+1)^(0+1280),w,c
   6228   003322  B4D8               	btfsc	status,2,c
@@ -6356,14 +6363,15 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6232   00332C  EFAC  F019         	goto	l204
   6233   003330                     u770:
   6234   003330                     
-  6235                           ;mcc_generated_files/can1.c: 247:         WriteMessageToFifo(txFifoObj, txCanMsg);
+  6235                           ;mcc_generated_files/can1.c: 272:             {;mcc_generated_files/can1.c: 273:        
+      +                                   WriteMessageToFifo(txFifoObj, txCanMsg);
   6236   003330  C51A  F50C         	movff	CAN1_Transmit@txFifoObj,WriteMessageToFifo@txFifoObj
   6237   003334  C51B  F50D         	movff	CAN1_Transmit@txFifoObj+1,WriteMessageToFifo@txFifoObj+1
   6238   003338  C517  F50E         	movff	CAN1_Transmit@txCanMsg,WriteMessageToFifo@txCanMsg
   6239   00333C  C518  F50F         	movff	CAN1_Transmit@txCanMsg+1,WriteMessageToFifo@txCanMsg+1
   6240   003340  EC07  F017         	call	_WriteMessageToFifo	;wreg free
   6241   003344                     
-  6242                           ;mcc_generated_files/can1.c: 248:         FIFO[fifoChannel].CONH |=
+  6242                           ;mcc_generated_files/can1.c: 274:                 FIFO[fifoChannel].CONH |= (0x2 | 0x1);
   6243   003344  501C               	movf	CAN1_Transmit@fifoChannel^(0+1280),w,c
   6244   003346  0D0C               	mullw	12
   6245   003348  0E51               	movlw	81
@@ -6381,7 +6389,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6257                           
   6258 ;; *************** function _isTxChannel *****************
   6259 ;; Defined at:
-  6260 ;;		line 166 in file "mcc_generated_files/can1.c"
+  6260 ;;		line 180 in file "mcc_generated_files/can1.c"
   6261 ;; Parameters:    Size  Location     Type
   6262 ;;  channel         1    wreg     unsigned char 
   6263 ;; Auto vars:     Size  Location     Type
@@ -6429,7 +6437,9 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6295                           ;isTxChannel@channel stored from wreg
   6296   0034C0  6E02               	movwf	isTxChannel@channel^(0+1280),c
   6297   0034C2                     
-  6298                           ;mcc_generated_files/can1.c: 167:   return channel < 4u && (FIFO[channel].CONL & 0x80);
+  6298                           ;mcc_generated_files/can1.c: 180: static _Bool isTxChannel(uint8_t channel);mcc_generate
+      +                          d_files/can1.c: 181: {;mcc_generated_files/can1.c: 182:     return channel < 4u && (FIFO
+      +                          [channel].CONL & 0x80);
   6299   0034C2  6A01               	clrf	_isTxChannel$377^(0+1280),c
   6300   0034C4  0E04               	movlw	4
   6301   0034C6  6002               	cpfslt	isTxChannel@channel^(0+1280),c
@@ -6462,7 +6472,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6328                           
   6329 ;; *************** function _WriteMessageToFifo *****************
   6330 ;; Defined at:
-  6331 ;;		line 174 in file "mcc_generated_files/can1.c"
+  6331 ;;		line 190 in file "mcc_generated_files/can1.c"
   6332 ;; Parameters:    Size  Location     Type
   6333 ;;  txFifoObj       2   11[COMRAM] PTR unsigned char 
   6334 ;;		 -> RAM(11775), 
@@ -6511,7 +6521,9 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6367   002E0E                     _WriteMessageToFifo:
   6368                           	callstack 124
   6369   002E0E                     
-  6370                           ;mcc_generated_files/can1.c: 175:   uint32_t msgId = txCanMsg->msgId;
+  6370                           ;mcc_generated_files/can1.c: 190: static void WriteMessageToFifo(uint8_t *txFifoObj, CAN
+      +                          _MSG_OBJ *txCanMsg);mcc_generated_files/can1.c: 191: {;mcc_generated_files/can1.c: 192: 
+      +                              uint32_t msgId = txCanMsg->msgId;
   6371   002E0E  C50E  F4D9         	movff	WriteMessageToFifo@txCanMsg,fsr2l
   6372   002E12  C50F  F4DA         	movff	WriteMessageToFifo@txCanMsg+1,fsr2h
   6373   002E16  C4DE F513          	movff	postinc2,WriteMessageToFifo@msgId
@@ -6519,7 +6531,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6375   002E1E  C4DE F515          	movff	postinc2,WriteMessageToFifo@msgId+2
   6376   002E22  C4DE F516          	movff	postinc2,WriteMessageToFifo@msgId+3
   6377   002E26                     
-  6378                           ;mcc_generated_files/can1.c: 182:   if (CAN_FRAME_EXT == txCanMsg->field.idType) {
+  6378                           ;mcc_generated_files/can1.c: 200:     if (CAN_FRAME_EXT == txCanMsg->field.idType)
   6379   002E26  EE20 F004          	lfsr	2,4
   6380   002E2A  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6381   002E2C  26D9               	addwf	fsr2l,f,c
@@ -6532,7 +6544,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6388   002E3C  EF59  F017         	goto	l1426
   6389   002E40                     u570:
   6390   002E40                     
-  6391                           ;mcc_generated_files/can1.c: 183:     txFifoObj[1] = (msgId << (3U)) & (0xF8U);
+  6391                           ;mcc_generated_files/can1.c: 201:     {;mcc_generated_files/can1.c: 202:         txFifoO
+      +                          bj[1] = (msgId << (3U)) & (0xF8U);
   6392   002E40  EE20 F001          	lfsr	2,1
   6393   002E44  500C               	movf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6394   002E46  26D9               	addwf	fsr2l,f,c
@@ -6544,7 +6557,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6400   002E52  0BF8               	andlw	248
   6401   002E54  6EDF               	movwf	indf2,c
   6402   002E56                     
-  6403                           ;mcc_generated_files/can1.c: 184:     msgId >>= (5U);
+  6403                           ;mcc_generated_files/can1.c: 203:         msgId >>= (5U);
   6404   002E56  0E05               	movlw	5
   6405   002E58  6E10               	movwf	??_WriteMessageToFifo^(0+1280),c
   6406   002E5A                     u585:
@@ -6556,7 +6569,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6412   002E64  2E10               	decfsz	??_WriteMessageToFifo^(0+1280),f,c
   6413   002E66  EF2D  F017         	goto	u585
   6414   002E6A                     
-  6415                           ;mcc_generated_files/can1.c: 185:     txFifoObj[2] = msgId;
+  6415                           ;mcc_generated_files/can1.c: 204:         txFifoObj[2] = msgId;
   6416   002E6A  EE20 F002          	lfsr	2,2
   6417   002E6E  500C               	movf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6418   002E70  26D9               	addwf	fsr2l,f,c
@@ -6564,13 +6577,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6420   002E74  22DA               	addwfc	fsr2h,f,c
   6421   002E76  C513  F4DF         	movff	WriteMessageToFifo@msgId,indf2
   6422   002E7A                     
-  6423                           ;mcc_generated_files/can1.c: 186:     msgId >>= (8U);
+  6423                           ;mcc_generated_files/can1.c: 205:         msgId >>= (8U);
   6424   002E7A  C514  F513         	movff	WriteMessageToFifo@msgId+1,WriteMessageToFifo@msgId
   6425   002E7E  C515  F514         	movff	WriteMessageToFifo@msgId+2,WriteMessageToFifo@msgId+1
   6426   002E82  C516  F515         	movff	WriteMessageToFifo@msgId+3,WriteMessageToFifo@msgId+2
   6427   002E86  6A16               	clrf	(WriteMessageToFifo@msgId+3)^(0+1280),c
   6428   002E88                     
-  6429                           ;mcc_generated_files/can1.c: 187:     txFifoObj[3] = (msgId & (0x1FU));
+  6429                           ;mcc_generated_files/can1.c: 206:         txFifoObj[3] = (msgId & (0x1FU));
   6430   002E88  EE20 F003          	lfsr	2,3
   6431   002E8C  500C               	movf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6432   002E8E  26D9               	addwf	fsr2l,f,c
@@ -6580,7 +6593,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6436   002E96  0B1F               	andlw	31
   6437   002E98  6EDF               	movwf	indf2,c
   6438   002E9A                     
-  6439                           ;mcc_generated_files/can1.c: 188:     msgId >>= (5U);
+  6439                           ;mcc_generated_files/can1.c: 207:         msgId >>= (5U);
   6440   002E9A  0E05               	movlw	5
   6441   002E9C  6E10               	movwf	??_WriteMessageToFifo^(0+1280),c
   6442   002E9E                     u595:
@@ -6592,11 +6605,12 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6448   002EA8  2E10               	decfsz	??_WriteMessageToFifo^(0+1280),f,c
   6449   002EAA  EF4F  F017         	goto	u595
   6450                           
-  6451                           ;mcc_generated_files/can1.c: 189:   } else {
+  6451                           ;mcc_generated_files/can1.c: 208:     }
   6452   002EAE  EF70  F017         	goto	l1428
   6453   002EB2                     l1426:
   6454                           
-  6455                           ;mcc_generated_files/can1.c: 190:     txFifoObj[1] = txFifoObj[2] = txFifoObj[3] = 0;
+  6455                           ;mcc_generated_files/can1.c: 210:     {;mcc_generated_files/can1.c: 211:         txFifoO
+      +                          bj[1] = txFifoObj[2] = txFifoObj[3] = 0;
   6456   002EB2  EE20 F003          	lfsr	2,3
   6457   002EB6  500C               	movf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6458   002EB8  26D9               	addwf	fsr2l,f,c
@@ -6617,18 +6631,18 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6473   002EDC  C4E7 F4DF          	movff	indf1,indf2
   6474   002EE0                     l1428:
   6475                           
-  6476                           ;mcc_generated_files/can1.c: 193:   txFifoObj[0] = msgId;
+  6476                           ;mcc_generated_files/can1.c: 214:     txFifoObj[0] = msgId;
   6477   002EE0  C50C  F4D9         	movff	WriteMessageToFifo@txFifoObj,fsr2l
   6478   002EE4  C50D  F4DA         	movff	WriteMessageToFifo@txFifoObj+1,fsr2h
   6479   002EE8  C513  F4DF         	movff	WriteMessageToFifo@msgId,indf2
   6480   002EEC                     
-  6481                           ;mcc_generated_files/can1.c: 194:   msgId >>= (8U);
+  6481                           ;mcc_generated_files/can1.c: 215:     msgId >>= (8U);
   6482   002EEC  C514  F513         	movff	WriteMessageToFifo@msgId+1,WriteMessageToFifo@msgId
   6483   002EF0  C515  F514         	movff	WriteMessageToFifo@msgId+2,WriteMessageToFifo@msgId+1
   6484   002EF4  C516  F515         	movff	WriteMessageToFifo@msgId+3,WriteMessageToFifo@msgId+2
   6485   002EF8  6A16               	clrf	(WriteMessageToFifo@msgId+3)^(0+1280),c
   6486   002EFA                     
-  6487                           ;mcc_generated_files/can1.c: 195:   txFifoObj[1] |= (msgId & (0x07U));
+  6487                           ;mcc_generated_files/can1.c: 216:     txFifoObj[1] |= (msgId & (0x07U));
   6488   002EFA  C513  F510         	movff	WriteMessageToFifo@msgId,??_WriteMessageToFifo
   6489   002EFE  0E07               	movlw	7
   6490   002F00  1610               	andwf	??_WriteMessageToFifo^(0+1280),f,c
@@ -6640,7 +6654,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6496   002F0E  5010               	movf	??_WriteMessageToFifo^(0+1280),w,c
   6497   002F10  12DF               	iorwf	indf2,f,c
   6498   002F12                     
-  6499                           ;mcc_generated_files/can1.c: 197:   status = txCanMsg->field.dlc;
+  6499                           ;mcc_generated_files/can1.c: 218:     status = txCanMsg->field.dlc;
   6500   002F12  EE20 F004          	lfsr	2,4
   6501   002F16  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6502   002F18  26D9               	addwf	fsr2l,f,c
@@ -6651,7 +6665,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6507   002F22  0B0F               	andlw	15
   6508   002F24  6E12               	movwf	WriteMessageToFifo@status^(0+1280),c
   6509   002F26                     
-  6510                           ;mcc_generated_files/can1.c: 198:   status |= (txCanMsg->field.idType << (4U));
+  6510                           ;mcc_generated_files/can1.c: 219:     status |= (txCanMsg->field.idType << (4U));
   6511   002F26  EE20 F004          	lfsr	2,4
   6512   002F2A  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6513   002F2C  26D9               	addwf	fsr2l,f,c
@@ -6671,7 +6685,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6527   002F48  0BF0               	andlw	240
   6528   002F4A  1212               	iorwf	WriteMessageToFifo@status^(0+1280),f,c
   6529   002F4C                     
-  6530                           ;mcc_generated_files/can1.c: 199:   status |= (txCanMsg->field.frameType << (5U));
+  6530                           ;mcc_generated_files/can1.c: 220:     status |= (txCanMsg->field.frameType << (5U));
   6531   002F4C  EE20 F004          	lfsr	2,4
   6532   002F50  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6533   002F52  26D9               	addwf	fsr2l,f,c
@@ -6690,7 +6704,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6546   002F6C  5010               	movf	??_WriteMessageToFifo^(0+1280),w,c
   6547   002F6E  1212               	iorwf	WriteMessageToFifo@status^(0+1280),f,c
   6548   002F70                     
-  6549                           ;mcc_generated_files/can1.c: 200:   status |= (txCanMsg->field.brs << (6U));
+  6549                           ;mcc_generated_files/can1.c: 221:     status |= (txCanMsg->field.brs << (6U));
   6550   002F70  EE20 F004          	lfsr	2,4
   6551   002F74  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6552   002F76  26D9               	addwf	fsr2l,f,c
@@ -6709,7 +6723,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6565   002F90  5010               	movf	??_WriteMessageToFifo^(0+1280),w,c
   6566   002F92  1212               	iorwf	WriteMessageToFifo@status^(0+1280),f,c
   6567   002F94                     
-  6568                           ;mcc_generated_files/can1.c: 201:   status |= (txCanMsg->field.formatType << (7U));
+  6568                           ;mcc_generated_files/can1.c: 222:     status |= (txCanMsg->field.formatType << (7U));
   6569   002F94  EE20 F004          	lfsr	2,4
   6570   002F98  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6571   002F9A  26D9               	addwf	fsr2l,f,c
@@ -6728,7 +6742,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6584   002FB4  5010               	movf	??_WriteMessageToFifo^(0+1280),w,c
   6585   002FB6  1212               	iorwf	WriteMessageToFifo@status^(0+1280),f,c
   6586   002FB8                     
-  6587                           ;mcc_generated_files/can1.c: 202:   txFifoObj[4] = status;
+  6587                           ;mcc_generated_files/can1.c: 223:     txFifoObj[4] = status;
   6588   002FB8  EE20 F004          	lfsr	2,4
   6589   002FBC  500C               	movf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6590   002FBE  26D9               	addwf	fsr2l,f,c
@@ -6736,7 +6750,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6592   002FC2  22DA               	addwfc	fsr2h,f,c
   6593   002FC4  C512  F4DF         	movff	WriteMessageToFifo@status,indf2
   6594   002FC8                     
-  6595                           ;mcc_generated_files/can1.c: 204:   if (CAN_FRAME_DATA == txCanMsg->field.frameType) {
+  6595                           ;mcc_generated_files/can1.c: 225:     if (CAN_FRAME_DATA == txCanMsg->field.frameType)
   6596   002FC8  EE20 F004          	lfsr	2,4
   6597   002FCC  500E               	movf	WriteMessageToFifo@txCanMsg^(0+1280),w,c
   6598   002FCE  26D9               	addwf	fsr2l,f,c
@@ -6749,8 +6763,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6605   002FDE  EF16  F018         	goto	l189
   6606   002FE2                     u670:
   6607   002FE2                     
-  6608                           ;mcc_generated_files/can1.c: 205:     memcpy(txFifoObj + payloadOffsetBytes, txCanMsg->d
-      +                          ata,
+  6608                           ;mcc_generated_files/can1.c: 226:     {;mcc_generated_files/can1.c: 227:         memcpy(
+      +                          txFifoObj + payloadOffsetBytes, txCanMsg->data, (DLC_BYTES[(txCanMsg->field.dlc)]));
   6609   002FE2  0E08               	movlw	8
   6610   002FE4  240C               	addwf	WriteMessageToFifo@txFifoObj^(0+1280),w,c
   6611   002FE6  6E01               	movwf	memcpy@d1^(0+1280),c
@@ -6881,7 +6895,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6726                           
   6727 ;; *************** function _ValidateTransmission *****************
   6728 ;; Defined at:
-  6729 ;;		line 210 in file "mcc_generated_files/can1.c"
+  6729 ;;		line 231 in file "mcc_generated_files/can1.c"
   6730 ;; Parameters:    Size  Location     Type
   6731 ;;  validChannel    1    wreg     unsigned char 
   6732 ;;  txCanMsg        2    1[COMRAM] PTR struct .
@@ -6889,10 +6903,10 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6734 ;; Auto vars:     Size  Location     Type
   6735 ;;  validChannel    1    6[COMRAM] unsigned char 
   6736 ;;  field           1    8[COMRAM] struct .
-  6737 ;;  txMsgStatus     1    7[COMRAM] enum E67
+  6737 ;;  txMsgStatus     1    7[COMRAM] enum E23036
   6738 ;;  plsize          1    0        unsigned char 
   6739 ;; Return value:  Size  Location     Type
-  6740 ;;                  1    wreg      enum E67
+  6740 ;;                  1    wreg      enum E23036
   6741 ;; Registers used:
   6742 ;;		wreg, fsr2l, fsr2h, status,2, status,0, tblptrl, tblptrh, tblptru, prodl, prodh, cstack
   6743 ;; Tracked objects:
@@ -6935,13 +6949,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6770                           ;ValidateTransmission@validChannel stored from wreg
   6771   00320A  6E07               	movwf	ValidateTransmission@validChannel^(0+1280),c
   6772   00320C                     
-  6773                           ;mcc_generated_files/can1.c: 210: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(
-      +                          uint8_t validChannel,;mcc_generated_files/can1.c: 211:                                  
-      +                                               CAN_MSG_OBJ *txCanMsg) {;mcc_generated_files/can1.c: 212:   CAN_TX_
-      +                          MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_SUCCESS;
+  6773                           ;mcc_generated_files/can1.c: 231: static CAN_TX_MSG_REQUEST_STATUS ValidateTransmission(
+      +                          uint8_t validChannel, CAN_MSG_OBJ *txCanMsg);mcc_generated_files/can1.c: 232: {;mcc_gene
+      +                          rated_files/can1.c: 233:     CAN_TX_MSG_REQUEST_STATUS txMsgStatus = CAN_TX_MSG_REQUEST_
+      +                          SUCCESS;
   6774   00320C  6A08               	clrf	ValidateTransmission@txMsgStatus^(0+1280),c
   6775   00320E                     
-  6776                           ;mcc_generated_files/can1.c: 213:   CAN_MSG_FIELD field = txCanMsg->field;
+  6776                           ;mcc_generated_files/can1.c: 234:     CAN_MSG_FIELD field = txCanMsg->field;
   6777   00320E  EE20 F004          	lfsr	2,4
   6778   003212  5002               	movf	ValidateTransmission@txCanMsg^(0+1280),w,c
   6779   003214  26D9               	addwf	fsr2l,f,c
@@ -6950,7 +6964,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6782   00321A  50DF               	movf	indf2,w,c
   6783   00321C  6E09               	movwf	ValidateTransmission@field^(0+1280),c
   6784   00321E                     
-  6785                           ;mcc_generated_files/can1.c: 216:   if (CAN_BRS_MODE == field.brs &&
+  6785                           ;mcc_generated_files/can1.c: 237:     if (CAN_BRS_MODE == field.brs && (CAN_NORMAL_2_0_M
+      +                          ODE == CAN1_OperationModeGet()))
   6786   00321E  AE09               	btfss	ValidateTransmission@field^(0+1280),7,c
   6787   003220  EF14  F019         	goto	u681
   6788   003224  EF16  F019         	goto	u680
@@ -6966,13 +6981,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6798   00323C  EF21  F019         	goto	l1462
   6799   003240                     u690:
   6800   003240                     
-  6801                           ;mcc_generated_files/can1.c: 217:       (CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet())
-      +                          ) {;mcc_generated_files/can1.c: 218:     txMsgStatus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
+  6801                           ;mcc_generated_files/can1.c: 238:     {;mcc_generated_files/can1.c: 239:         txMsgSt
+      +                          atus |= CAN_TX_MSG_REQUEST_BRS_ERROR;
   6802   003240  8208               	bsf	ValidateTransmission@txMsgStatus^(0+1280),1,c
   6803   003242                     l1462:
   6804                           
-  6805                           ;mcc_generated_files/can1.c: 221:   if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.fo
-      +                          rmatType ||
+  6805                           ;mcc_generated_files/can1.c: 242:     if (field.dlc > DLC_8 && (CAN_2_0_FORMAT == field.
+      +                          formatType || CAN_NORMAL_2_0_MODE == CAN1_OperationModeGet()))
   6806   003242  3009               	rrcf	ValidateTransmission@field^(0+1280),w,c
   6807   003244  32E8               	rrcf	wreg,f,c
   6808   003246  0B0F               	andlw	15
@@ -7000,14 +7015,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6830   00327C                     u720:
   6831   00327C                     l1468:
   6832                           
-  6833                           ;mcc_generated_files/can1.c: 222:                             CAN_NORMAL_2_0_MODE == CAN
-      +                          1_OperationModeGet())) {;mcc_generated_files/can1.c: 223:     txMsgStatus |= CAN_TX_MSG_
-      +                          REQUEST_DLC_EXCEED_ERROR;
+  6833                           ;mcc_generated_files/can1.c: 243:     {;mcc_generated_files/can1.c: 244:         txMsgSt
+      +                          atus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
   6834   00327C  8008               	bsf	ValidateTransmission@txMsgStatus^(0+1280),0,c
   6835   00327E                     l1470:
   6836                           
-  6837                           ;mcc_generated_files/can1.c: 226:   if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (pl
-      +                          size))]))) {
+  6837                           ;mcc_generated_files/can1.c: 247:     if ((DLC_BYTES[(field.dlc)]) > ((DLC_BYTES[(8u + (
+      +                          plsize))])))
   6838   00327E  0E09               	movlw	low (_DLC_BYTES+8)
   6839   003280  6EF6               	movwf	tblptrl,c
   6840   003282                     	if	0	;There is only one active tblptr byte
@@ -7042,13 +7056,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6869   0032AA  EF58  F019         	goto	l1474
   6870   0032AE                     u730:
   6871   0032AE                     
-  6872                           ;mcc_generated_files/can1.c: 227:     txMsgStatus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR
-      +                          ;
+  6872                           ;mcc_generated_files/can1.c: 248:     {;mcc_generated_files/can1.c: 249:         txMsgSt
+      +                          atus |= CAN_TX_MSG_REQUEST_DLC_EXCEED_ERROR;
   6873   0032AE  8008               	bsf	ValidateTransmission@txMsgStatus^(0+1280),0,c
   6874   0032B0                     l1474:
   6875                           
-  6876                           ;mcc_generated_files/can1.c: 230:   if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChannel
-      +                          )) {
+  6876                           ;mcc_generated_files/can1.c: 252:     if (CAN_TX_FIFO_FULL == GetTxFifoStatus(validChann
+      +                          el))
   6877   0032B0  5007               	movf	ValidateTransmission@validChannel^(0+1280),w,c
   6878   0032B2  EC9D  F01A         	call	_GetTxFifoStatus
   6879   0032B6  0900               	iorlw	0
@@ -7059,12 +7073,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6884   0032C2  EF65  F019         	goto	l1478
   6885   0032C6                     u740:
   6886   0032C6                     
-  6887                           ;mcc_generated_files/can1.c: 231:     txMsgStatus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
+  6887                           ;mcc_generated_files/can1.c: 253:     {;mcc_generated_files/can1.c: 254:         txMsgSt
+      +                          atus |= CAN_TX_MSG_REQUEST_FIFO_FULL;
   6888   0032C6  0E03               	movlw	3
   6889   0032C8  1208               	iorwf	ValidateTransmission@txMsgStatus^(0+1280),f,c
   6890   0032CA                     l1478:
   6891                           
-  6892                           ;mcc_generated_files/can1.c: 234:   return txMsgStatus;
+  6892                           ;mcc_generated_files/can1.c: 257:     return txMsgStatus;
   6893   0032CA  5008               	movf	ValidateTransmission@txMsgStatus^(0+1280),w,c
   6894   0032CC  0012               	return		;funcret
   6895   0032CE                     __end_of_ValidateTransmission:
@@ -7072,13 +7087,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6897                           
   6898 ;; *************** function _GetTxFifoStatus *****************
   6899 ;; Defined at:
-  6900 ;;		line 170 in file "mcc_generated_files/can1.c"
+  6900 ;;		line 185 in file "mcc_generated_files/can1.c"
   6901 ;; Parameters:    Size  Location     Type
   6902 ;;  validChannel    1    wreg     unsigned char 
   6903 ;; Auto vars:     Size  Location     Type
   6904 ;;  validChannel    1    0[COMRAM] unsigned char 
   6905 ;; Return value:  Size  Location     Type
-  6906 ;;                  1    wreg      enum E88
+  6906 ;;                  1    wreg      enum E23057
   6907 ;; Registers used:
   6908 ;;		wreg, fsr2l, fsr2h, status,2, status,0, prodl, prodh
   6909 ;; Tracked objects:
@@ -7120,7 +7135,9 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6935                           ;GetTxFifoStatus@validChannel stored from wreg
   6936   00353A  6E01               	movwf	GetTxFifoStatus@validChannel^(0+1280),c
   6937   00353C                     
-  6938                           ;mcc_generated_files/can1.c: 171:   return (FIFO[validChannel].STAL & 0x1);
+  6938                           ;mcc_generated_files/can1.c: 185: static CAN_TX_FIFO_STATUS GetTxFifoStatus(uint8_t vali
+      +                          dChannel);mcc_generated_files/can1.c: 186: {;mcc_generated_files/can1.c: 187:     return
+      +                           (FIFO[validChannel].STAL & 0x1);
   6939   00353C  5001               	movf	GetTxFifoStatus@validChannel^(0+1280),w,c
   6940   00353E  0D0C               	mullw	12
   6941   003540  0E54               	movlw	84
@@ -7137,13 +7154,13 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6952                           
   6953 ;; *************** function _CAN1_OperationModeGet *****************
   6954 ;; Defined at:
-  6955 ;;		line 164 in file "mcc_generated_files/can1.c"
+  6955 ;;		line 174 in file "mcc_generated_files/can1.c"
   6956 ;; Parameters:    Size  Location     Type
   6957 ;;		None
   6958 ;; Auto vars:     Size  Location     Type
   6959 ;;		None
   6960 ;; Return value:  Size  Location     Type
-  6961 ;;                  1    wreg      enum E73
+  6961 ;;                  1    wreg      enum E23042
   6962 ;; Registers used:
   6963 ;;		wreg, status,2, status,0
   6964 ;; Tracked objects:
@@ -7181,517 +7198,519 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6986                           	callstack 0
   6987   0035B4                     _CAN1_OperationModeGet:
   6988                           	callstack 123
-  6989   0035B4  0101               	movlb	1	; () banked
-  6990   0035B6  3902               	swapf	2,w,b	;volatile
-  6991   0035B8  32E8               	rrcf	wreg,f,c
-  6992   0035BA  0B07               	andlw	7
-  6993   0035BC                     
-  6994                           ; BSR set to: 1
-  6995   0035BC  0012               	return		;funcret
-  6996   0035BE                     __end_of_CAN1_OperationModeGet:
-  6997                           	callstack 0
-  6998                           
-  6999                           	psect	rparam
-  7000   000001                     ___rparam_used  equ	1
-  7001   000000                     ___param_bank   equ	0
-  7002   000000                     __Lparam        equ	__Lrparam
-  7003   000000                     __Hparam        equ	__Hrparam
-  7004                           
-  7005                           	psect	idloc
+  6989   0035B4                     
+  6990                           ;mcc_generated_files/can1.c: 176:     return C1CONUbits.OPMOD;
+  6991   0035B4  0101               	movlb	1	; () banked
+  6992   0035B6  3902               	swapf	2,w,b	;volatile
+  6993   0035B8  32E8               	rrcf	wreg,f,c
+  6994   0035BA  0B07               	andlw	7
+  6995   0035BC                     
+  6996                           ; BSR set to: 1
+  6997   0035BC  0012               	return		;funcret
+  6998   0035BE                     __end_of_CAN1_OperationModeGet:
+  6999                           	callstack 0
+  7000                           
+  7001                           	psect	rparam
+  7002   000001                     ___rparam_used  equ	1
+  7003   000000                     ___param_bank   equ	0
+  7004   000000                     __Lparam        equ	__Lrparam
+  7005   000000                     __Hparam        equ	__Hrparam
   7006                           
-  7007                           ;Config register IDLOC0 @ 0x200000
-  7008                           ;	unspecified, using default values
-  7009   200000                     	org	2097152
-  7010   200000  FFFF               	dw	65535
-  7011                           
-  7012                           ;Config register IDLOC1 @ 0x200002
-  7013                           ;	unspecified, using default values
-  7014   200002                     	org	2097154
-  7015   200002  FFFF               	dw	65535
-  7016                           
-  7017                           ;Config register IDLOC2 @ 0x200004
-  7018                           ;	unspecified, using default values
-  7019   200004                     	org	2097156
-  7020   200004  FFFF               	dw	65535
-  7021                           
-  7022                           ;Config register IDLOC3 @ 0x200006
-  7023                           ;	unspecified, using default values
-  7024   200006                     	org	2097158
-  7025   200006  FFFF               	dw	65535
-  7026                           
-  7027                           ;Config register IDLOC4 @ 0x200008
-  7028                           ;	unspecified, using default values
-  7029   200008                     	org	2097160
-  7030   200008  FFFF               	dw	65535
-  7031                           
-  7032                           ;Config register IDLOC5 @ 0x20000A
-  7033                           ;	unspecified, using default values
-  7034   20000A                     	org	2097162
-  7035   20000A  FFFF               	dw	65535
-  7036                           
-  7037                           ;Config register IDLOC6 @ 0x20000C
-  7038                           ;	unspecified, using default values
-  7039   20000C                     	org	2097164
-  7040   20000C  FFFF               	dw	65535
-  7041                           
-  7042                           ;Config register IDLOC7 @ 0x20000E
-  7043                           ;	unspecified, using default values
-  7044   20000E                     	org	2097166
-  7045   20000E  FFFF               	dw	65535
-  7046                           
-  7047                           ;Config register IDLOC8 @ 0x200010
-  7048                           ;	unspecified, using default values
-  7049   200010                     	org	2097168
-  7050   200010  FFFF               	dw	65535
-  7051                           
-  7052                           ;Config register IDLOC9 @ 0x200012
-  7053                           ;	unspecified, using default values
-  7054   200012                     	org	2097170
-  7055   200012  FFFF               	dw	65535
-  7056                           
-  7057                           ;Config register IDLOC10 @ 0x200014
-  7058                           ;	unspecified, using default values
-  7059   200014                     	org	2097172
-  7060   200014  FFFF               	dw	65535
-  7061                           
-  7062                           ;Config register IDLOC11 @ 0x200016
-  7063                           ;	unspecified, using default values
-  7064   200016                     	org	2097174
-  7065   200016  FFFF               	dw	65535
-  7066                           
-  7067                           ;Config register IDLOC12 @ 0x200018
-  7068                           ;	unspecified, using default values
-  7069   200018                     	org	2097176
-  7070   200018  FFFF               	dw	65535
-  7071                           
-  7072                           ;Config register IDLOC13 @ 0x20001A
-  7073                           ;	unspecified, using default values
-  7074   20001A                     	org	2097178
-  7075   20001A  FFFF               	dw	65535
-  7076                           
-  7077                           ;Config register IDLOC14 @ 0x20001C
-  7078                           ;	unspecified, using default values
-  7079   20001C                     	org	2097180
-  7080   20001C  FFFF               	dw	65535
-  7081                           
-  7082                           ;Config register IDLOC15 @ 0x20001E
-  7083                           ;	unspecified, using default values
-  7084   20001E                     	org	2097182
-  7085   20001E  FFFF               	dw	65535
-  7086                           
-  7087                           ;Config register IDLOC16 @ 0x200020
-  7088                           ;	unspecified, using default values
-  7089   200020                     	org	2097184
-  7090   200020  FFFF               	dw	65535
-  7091                           
-  7092                           ;Config register IDLOC17 @ 0x200022
-  7093                           ;	unspecified, using default values
-  7094   200022                     	org	2097186
-  7095   200022  FFFF               	dw	65535
-  7096                           
-  7097                           ;Config register IDLOC18 @ 0x200024
-  7098                           ;	unspecified, using default values
-  7099   200024                     	org	2097188
-  7100   200024  FFFF               	dw	65535
-  7101                           
-  7102                           ;Config register IDLOC19 @ 0x200026
-  7103                           ;	unspecified, using default values
-  7104   200026                     	org	2097190
-  7105   200026  FFFF               	dw	65535
-  7106                           
-  7107                           ;Config register IDLOC20 @ 0x200028
-  7108                           ;	unspecified, using default values
-  7109   200028                     	org	2097192
-  7110   200028  FFFF               	dw	65535
-  7111                           
-  7112                           ;Config register IDLOC21 @ 0x20002A
-  7113                           ;	unspecified, using default values
-  7114   20002A                     	org	2097194
-  7115   20002A  FFFF               	dw	65535
-  7116                           
-  7117                           ;Config register IDLOC22 @ 0x20002C
-  7118                           ;	unspecified, using default values
-  7119   20002C                     	org	2097196
-  7120   20002C  FFFF               	dw	65535
-  7121                           
-  7122                           ;Config register IDLOC23 @ 0x20002E
-  7123                           ;	unspecified, using default values
-  7124   20002E                     	org	2097198
-  7125   20002E  FFFF               	dw	65535
-  7126                           
-  7127                           ;Config register IDLOC24 @ 0x200030
-  7128                           ;	unspecified, using default values
-  7129   200030                     	org	2097200
-  7130   200030  FFFF               	dw	65535
-  7131                           
-  7132                           ;Config register IDLOC25 @ 0x200032
-  7133                           ;	unspecified, using default values
-  7134   200032                     	org	2097202
-  7135   200032  FFFF               	dw	65535
-  7136                           
-  7137                           ;Config register IDLOC26 @ 0x200034
-  7138                           ;	unspecified, using default values
-  7139   200034                     	org	2097204
-  7140   200034  FFFF               	dw	65535
-  7141                           
-  7142                           ;Config register IDLOC27 @ 0x200036
-  7143                           ;	unspecified, using default values
-  7144   200036                     	org	2097206
-  7145   200036  FFFF               	dw	65535
-  7146                           
-  7147                           ;Config register IDLOC28 @ 0x200038
-  7148                           ;	unspecified, using default values
-  7149   200038                     	org	2097208
-  7150   200038  FFFF               	dw	65535
-  7151                           
-  7152                           ;Config register IDLOC29 @ 0x20003A
-  7153                           ;	unspecified, using default values
-  7154   20003A                     	org	2097210
-  7155   20003A  FFFF               	dw	65535
-  7156                           
-  7157                           ;Config register IDLOC30 @ 0x20003C
-  7158                           ;	unspecified, using default values
-  7159   20003C                     	org	2097212
-  7160   20003C  FFFF               	dw	65535
-  7161                           
-  7162                           ;Config register IDLOC31 @ 0x20003E
-  7163                           ;	unspecified, using default values
-  7164   20003E                     	org	2097214
-  7165   20003E  FFFF               	dw	65535
-  7166                           
-  7167                           	psect	config
+  7007                           	psect	idloc
+  7008                           
+  7009                           ;Config register IDLOC0 @ 0x200000
+  7010                           ;	unspecified, using default values
+  7011   200000                     	org	2097152
+  7012   200000  FFFF               	dw	65535
+  7013                           
+  7014                           ;Config register IDLOC1 @ 0x200002
+  7015                           ;	unspecified, using default values
+  7016   200002                     	org	2097154
+  7017   200002  FFFF               	dw	65535
+  7018                           
+  7019                           ;Config register IDLOC2 @ 0x200004
+  7020                           ;	unspecified, using default values
+  7021   200004                     	org	2097156
+  7022   200004  FFFF               	dw	65535
+  7023                           
+  7024                           ;Config register IDLOC3 @ 0x200006
+  7025                           ;	unspecified, using default values
+  7026   200006                     	org	2097158
+  7027   200006  FFFF               	dw	65535
+  7028                           
+  7029                           ;Config register IDLOC4 @ 0x200008
+  7030                           ;	unspecified, using default values
+  7031   200008                     	org	2097160
+  7032   200008  FFFF               	dw	65535
+  7033                           
+  7034                           ;Config register IDLOC5 @ 0x20000A
+  7035                           ;	unspecified, using default values
+  7036   20000A                     	org	2097162
+  7037   20000A  FFFF               	dw	65535
+  7038                           
+  7039                           ;Config register IDLOC6 @ 0x20000C
+  7040                           ;	unspecified, using default values
+  7041   20000C                     	org	2097164
+  7042   20000C  FFFF               	dw	65535
+  7043                           
+  7044                           ;Config register IDLOC7 @ 0x20000E
+  7045                           ;	unspecified, using default values
+  7046   20000E                     	org	2097166
+  7047   20000E  FFFF               	dw	65535
+  7048                           
+  7049                           ;Config register IDLOC8 @ 0x200010
+  7050                           ;	unspecified, using default values
+  7051   200010                     	org	2097168
+  7052   200010  FFFF               	dw	65535
+  7053                           
+  7054                           ;Config register IDLOC9 @ 0x200012
+  7055                           ;	unspecified, using default values
+  7056   200012                     	org	2097170
+  7057   200012  FFFF               	dw	65535
+  7058                           
+  7059                           ;Config register IDLOC10 @ 0x200014
+  7060                           ;	unspecified, using default values
+  7061   200014                     	org	2097172
+  7062   200014  FFFF               	dw	65535
+  7063                           
+  7064                           ;Config register IDLOC11 @ 0x200016
+  7065                           ;	unspecified, using default values
+  7066   200016                     	org	2097174
+  7067   200016  FFFF               	dw	65535
+  7068                           
+  7069                           ;Config register IDLOC12 @ 0x200018
+  7070                           ;	unspecified, using default values
+  7071   200018                     	org	2097176
+  7072   200018  FFFF               	dw	65535
+  7073                           
+  7074                           ;Config register IDLOC13 @ 0x20001A
+  7075                           ;	unspecified, using default values
+  7076   20001A                     	org	2097178
+  7077   20001A  FFFF               	dw	65535
+  7078                           
+  7079                           ;Config register IDLOC14 @ 0x20001C
+  7080                           ;	unspecified, using default values
+  7081   20001C                     	org	2097180
+  7082   20001C  FFFF               	dw	65535
+  7083                           
+  7084                           ;Config register IDLOC15 @ 0x20001E
+  7085                           ;	unspecified, using default values
+  7086   20001E                     	org	2097182
+  7087   20001E  FFFF               	dw	65535
+  7088                           
+  7089                           ;Config register IDLOC16 @ 0x200020
+  7090                           ;	unspecified, using default values
+  7091   200020                     	org	2097184
+  7092   200020  FFFF               	dw	65535
+  7093                           
+  7094                           ;Config register IDLOC17 @ 0x200022
+  7095                           ;	unspecified, using default values
+  7096   200022                     	org	2097186
+  7097   200022  FFFF               	dw	65535
+  7098                           
+  7099                           ;Config register IDLOC18 @ 0x200024
+  7100                           ;	unspecified, using default values
+  7101   200024                     	org	2097188
+  7102   200024  FFFF               	dw	65535
+  7103                           
+  7104                           ;Config register IDLOC19 @ 0x200026
+  7105                           ;	unspecified, using default values
+  7106   200026                     	org	2097190
+  7107   200026  FFFF               	dw	65535
+  7108                           
+  7109                           ;Config register IDLOC20 @ 0x200028
+  7110                           ;	unspecified, using default values
+  7111   200028                     	org	2097192
+  7112   200028  FFFF               	dw	65535
+  7113                           
+  7114                           ;Config register IDLOC21 @ 0x20002A
+  7115                           ;	unspecified, using default values
+  7116   20002A                     	org	2097194
+  7117   20002A  FFFF               	dw	65535
+  7118                           
+  7119                           ;Config register IDLOC22 @ 0x20002C
+  7120                           ;	unspecified, using default values
+  7121   20002C                     	org	2097196
+  7122   20002C  FFFF               	dw	65535
+  7123                           
+  7124                           ;Config register IDLOC23 @ 0x20002E
+  7125                           ;	unspecified, using default values
+  7126   20002E                     	org	2097198
+  7127   20002E  FFFF               	dw	65535
+  7128                           
+  7129                           ;Config register IDLOC24 @ 0x200030
+  7130                           ;	unspecified, using default values
+  7131   200030                     	org	2097200
+  7132   200030  FFFF               	dw	65535
+  7133                           
+  7134                           ;Config register IDLOC25 @ 0x200032
+  7135                           ;	unspecified, using default values
+  7136   200032                     	org	2097202
+  7137   200032  FFFF               	dw	65535
+  7138                           
+  7139                           ;Config register IDLOC26 @ 0x200034
+  7140                           ;	unspecified, using default values
+  7141   200034                     	org	2097204
+  7142   200034  FFFF               	dw	65535
+  7143                           
+  7144                           ;Config register IDLOC27 @ 0x200036
+  7145                           ;	unspecified, using default values
+  7146   200036                     	org	2097206
+  7147   200036  FFFF               	dw	65535
+  7148                           
+  7149                           ;Config register IDLOC28 @ 0x200038
+  7150                           ;	unspecified, using default values
+  7151   200038                     	org	2097208
+  7152   200038  FFFF               	dw	65535
+  7153                           
+  7154                           ;Config register IDLOC29 @ 0x20003A
+  7155                           ;	unspecified, using default values
+  7156   20003A                     	org	2097210
+  7157   20003A  FFFF               	dw	65535
+  7158                           
+  7159                           ;Config register IDLOC30 @ 0x20003C
+  7160                           ;	unspecified, using default values
+  7161   20003C                     	org	2097212
+  7162   20003C  FFFF               	dw	65535
+  7163                           
+  7164                           ;Config register IDLOC31 @ 0x20003E
+  7165                           ;	unspecified, using default values
+  7166   20003E                     	org	2097214
+  7167   20003E  FFFF               	dw	65535
   7168                           
-  7169                           ;Config register CONFIG1 @ 0x300000
-  7170                           ;	External Oscillator Selection
-  7171                           ;	FEXTOSC = OFF, Oscillator not enabled
-  7172                           ;	Reset Oscillator Selection
-  7173                           ;	RSTOSC = HFINTOSC_1MHZ, HFINTOSC with HFFRQ = 4 MHz and CDIV = 4:1
-  7174   300000                     	org	3145728
-  7175   300000  EC                 	db	236
-  7176                           
-  7177                           ;Config register CONFIG2 @ 0x300001
-  7178                           ;	Clock out Enable bit
-  7179                           ;	CLKOUTEN = OFF, CLKOUT function is disabled
-  7180                           ;	PRLOCKED One-Way Set Enable bit
-  7181                           ;	PR1WAY = ON, PRLOCKED bit can be cleared and set only once
-  7182                           ;	Clock Switch Enable bit
-  7183                           ;	CSWEN = ON, Writing to NOSC and NDIV is allowed
-  7184                           ;	JTAG Enable bit
-  7185                           ;	JTAGEN = OFF, Disable JTAG Boundary Scan mode, JTAG pins revert to user functions
-  7186                           ;	Fail-Safe Clock Monitor Enable bit
-  7187                           ;	FCMEN = ON, Fail-Safe Clock Monitor enabled
-  7188                           ;	Fail-Safe Clock Monitor -Primary XTAL Enable bit
-  7189                           ;	FCMENP = ON, FSCM timer will set FSCMP bit and OSFIF interrupt on Primary XTAL failure
-  7190                           ;	Fail-Safe Clock Monitor -Secondary XTAL Enable bit
-  7191                           ;	FCMENS = ON, FSCM timer will set FSCMS bit and OSFIF interrupt on Secondary XTAL failu
+  7169                           	psect	config
+  7170                           
+  7171                           ;Config register CONFIG1 @ 0x300000
+  7172                           ;	External Oscillator Selection
+  7173                           ;	FEXTOSC = OFF, Oscillator not enabled
+  7174                           ;	Reset Oscillator Selection
+  7175                           ;	RSTOSC = HFINTOSC_1MHZ, HFINTOSC with HFFRQ = 4 MHz and CDIV = 4:1
+  7176   300000                     	org	3145728
+  7177   300000  EC                 	db	236
+  7178                           
+  7179                           ;Config register CONFIG2 @ 0x300001
+  7180                           ;	Clock out Enable bit
+  7181                           ;	CLKOUTEN = OFF, CLKOUT function is disabled
+  7182                           ;	PRLOCKED One-Way Set Enable bit
+  7183                           ;	PR1WAY = ON, PRLOCKED bit can be cleared and set only once
+  7184                           ;	Clock Switch Enable bit
+  7185                           ;	CSWEN = ON, Writing to NOSC and NDIV is allowed
+  7186                           ;	JTAG Enable bit
+  7187                           ;	JTAGEN = OFF, Disable JTAG Boundary Scan mode, JTAG pins revert to user functions
+  7188                           ;	Fail-Safe Clock Monitor Enable bit
+  7189                           ;	FCMEN = ON, Fail-Safe Clock Monitor enabled
+  7190                           ;	Fail-Safe Clock Monitor -Primary XTAL Enable bit
+  7191                           ;	FCMENP = ON, FSCM timer will set FSCMP bit and OSFIF interrupt on Primary XTAL failure
+  7192                           ;	Fail-Safe Clock Monitor -Secondary XTAL Enable bit
+  7193                           ;	FCMENS = ON, FSCM timer will set FSCMS bit and OSFIF interrupt on Secondary XTAL failu
       +                          re
-  7192   300001                     	org	3145729
-  7193   300001  EF                 	db	239
-  7194                           
-  7195                           ;Config register CONFIG3 @ 0x300002
-  7196                           ;	MCLR Enable bit
-  7197                           ;	MCLRE = EXTMCLR, If LVP = 0, MCLR pin is MCLR; If LVP = 1, RE3 pin function is MCLR
-  7198                           ;	Power-up timer selection bits
-  7199                           ;	PWRTS = PWRT_16, PWRT set at 16ms
-  7200                           ;	Multi-vector enable bit
-  7201                           ;	MVECEN = OFF, Interrupt contoller does not use vector table to prioritze interrupts
-  7202                           ;	IVTLOCK bit One-way set enable bit
-  7203                           ;	IVT1WAY = ON, IVTLOCKED bit can be cleared and set only once
-  7204                           ;	Low Power BOR Enable bit
-  7205                           ;	LPBOREN = OFF, Low-Power BOR disabled
-  7206                           ;	Brown-out Reset Enable bits
-  7207                           ;	BOREN = SBORDIS, Brown-out Reset enabled , SBOREN bit is ignored
-  7208   300002                     	org	3145730
-  7209   300002  F3                 	db	243
-  7210                           
-  7211                           ;Config register CONFIG4 @ 0x300003
-  7212                           ;	Brown-out Reset Voltage Selection bits
-  7213                           ;	BORV = VBOR_1P9, Brown-out Reset Voltage (VBOR) set to 1.9V
-  7214                           ;	ZCD Disable bit
-  7215                           ;	ZCD = OFF, ZCD module is disabled. ZCD can be enabled by setting the ZCDSEN bit of ZCD
+  7194   300001                     	org	3145729
+  7195   300001  EF                 	db	239
+  7196                           
+  7197                           ;Config register CONFIG3 @ 0x300002
+  7198                           ;	MCLR Enable bit
+  7199                           ;	MCLRE = EXTMCLR, If LVP = 0, MCLR pin is MCLR; If LVP = 1, RE3 pin function is MCLR
+  7200                           ;	Power-up timer selection bits
+  7201                           ;	PWRTS = PWRT_16, PWRT set at 16ms
+  7202                           ;	Multi-vector enable bit
+  7203                           ;	MVECEN = OFF, Interrupt contoller does not use vector table to prioritze interrupts
+  7204                           ;	IVTLOCK bit One-way set enable bit
+  7205                           ;	IVT1WAY = ON, IVTLOCKED bit can be cleared and set only once
+  7206                           ;	Low Power BOR Enable bit
+  7207                           ;	LPBOREN = OFF, Low-Power BOR disabled
+  7208                           ;	Brown-out Reset Enable bits
+  7209                           ;	BOREN = SBORDIS, Brown-out Reset enabled , SBOREN bit is ignored
+  7210   300002                     	org	3145730
+  7211   300002  F3                 	db	243
+  7212                           
+  7213                           ;Config register CONFIG4 @ 0x300003
+  7214                           ;	Brown-out Reset Voltage Selection bits
+  7215                           ;	BORV = VBOR_1P9, Brown-out Reset Voltage (VBOR) set to 1.9V
+  7216                           ;	ZCD Disable bit
+  7217                           ;	ZCD = OFF, ZCD module is disabled. ZCD can be enabled by setting the ZCDSEN bit of ZCD
       +                          CON
-  7216                           ;	PPSLOCK bit One-Way Set Enable bit
-  7217                           ;	PPS1WAY = ON, PPSLOCKED bit can be cleared and set only once; PPS registers remain loc
+  7218                           ;	PPSLOCK bit One-Way Set Enable bit
+  7219                           ;	PPS1WAY = ON, PPSLOCKED bit can be cleared and set only once; PPS registers remain loc
       +                          ked after one clear/set cycle
-  7218                           ;	Stack Full/Underflow Reset Enable bit
-  7219                           ;	STVREN = ON, Stack full/underflow will cause Reset
-  7220                           ;	Low Voltage Programming Enable bit
-  7221                           ;	LVP = OFF, HV on MCLR/VPP must be used for programming
-  7222                           ;	Extended Instruction Set Enable bit
-  7223                           ;	XINST = OFF, Extended Instruction Set and Indexed Addressing Mode disabled
-  7224   300003                     	org	3145731
-  7225   300003  DF                 	db	223
-  7226                           
-  7227                           ;Config register CONFIG5 @ 0x300004
-  7228                           ;	WDT Period selection bits
-  7229                           ;	WDTCPS = WDTCPS_31, Divider ratio 1:65536; software control of WDTPS
-  7230                           ;	WDT operating mode
-  7231                           ;	WDTE = OFF, WDT Disabled; SWDTEN is ignored
-  7232   300004                     	org	3145732
-  7233   300004  9F                 	db	159
-  7234                           
-  7235                           ;Config register CONFIG6 @ 0x300005
-  7236                           ;	WDT Window Select bits
-  7237                           ;	WDTCWS = WDTCWS_7, window always open (100%); software control; keyed access not requi
+  7220                           ;	Stack Full/Underflow Reset Enable bit
+  7221                           ;	STVREN = ON, Stack full/underflow will cause Reset
+  7222                           ;	Low Voltage Programming Enable bit
+  7223                           ;	LVP = OFF, HV on MCLR/VPP must be used for programming
+  7224                           ;	Extended Instruction Set Enable bit
+  7225                           ;	XINST = OFF, Extended Instruction Set and Indexed Addressing Mode disabled
+  7226   300003                     	org	3145731
+  7227   300003  DF                 	db	223
+  7228                           
+  7229                           ;Config register CONFIG5 @ 0x300004
+  7230                           ;	WDT Period selection bits
+  7231                           ;	WDTCPS = WDTCPS_31, Divider ratio 1:65536; software control of WDTPS
+  7232                           ;	WDT operating mode
+  7233                           ;	WDTE = OFF, WDT Disabled; SWDTEN is ignored
+  7234   300004                     	org	3145732
+  7235   300004  9F                 	db	159
+  7236                           
+  7237                           ;Config register CONFIG6 @ 0x300005
+  7238                           ;	WDT Window Select bits
+  7239                           ;	WDTCWS = WDTCWS_7, window always open (100%); software control; keyed access not requi
       +                          red
-  7238                           ;	WDT input clock selector
-  7239                           ;	WDTCCS = SC, Software Control
-  7240   300005                     	org	3145733
-  7241   300005  FF                 	db	255
-  7242                           
-  7243                           ;Config register CONFIG7 @ 0x300006
-  7244                           ;	Boot Block Size selection bits
-  7245                           ;	BBSIZE = BBSIZE_512, Boot Block size is 512 words
-  7246                           ;	Boot Block enable bit
-  7247                           ;	BBEN = OFF, Boot block disabled
-  7248                           ;	Storage Area Flash enable bit
-  7249                           ;	SAFEN = OFF, SAF disabled
-  7250                           ;	Background Debugger
-  7251                           ;	DEBUG = 0x1, unprogrammed default
-  7252   300006                     	org	3145734
-  7253   300006  FF                 	db	255
-  7254                           
-  7255                           ;Config register CONFIG8 @ 0x300007
-  7256                           ;	Boot Block Write Protection bit
-  7257                           ;	WRTB = OFF, Boot Block not Write protected
-  7258                           ;	Configuration Register Write Protection bit
-  7259                           ;	WRTC = OFF, Configuration registers not Write protected
-  7260                           ;	Data EEPROM Write Protection bit
-  7261                           ;	WRTD = OFF, Data EEPROM not Write protected
-  7262                           ;	SAF Write protection bit
-  7263                           ;	WRTSAF = OFF, SAF not Write Protected
-  7264                           ;	Application Block write protection bit
-  7265                           ;	WRTAPP = OFF, Application Block not write protected
-  7266   300007                     	org	3145735
-  7267   300007  FF                 	db	255
-  7268                           
-  7269                           ;Config register CONFIG9 @ 0x300008
-  7270                           ;	CRC on boot output pin selection
-  7271                           ;	BOOTPINSEL = RC5, CRC on boot output pin is RC5
-  7272                           ;	CRC on boot output pin enable bit
-  7273                           ;	BPEN = OFF, CRC on boot output pin disabled
-  7274                           ;	CRC on boot output pin open drain bit
-  7275                           ;	ODCON = OFF, Pin drives both high-going and low-going signals
-  7276   300008                     	org	3145736
-  7277   300008  FF                 	db	255
-  7278                           
-  7279                           ;Config register CONFIG10 @ 0x300009
-  7280                           ;	PFM and Data EEPROM Code Protection bit
-  7281                           ;	CP = OFF, PFM and Data EEPROM code protection disabled
-  7282   300009                     	org	3145737
-  7283   300009  FF                 	db	255
-  7284                           
-  7285                           ;Config register CONFIG11 @ 0x30000A
-  7286                           ;	CRC on boot scan enable for boot area
-  7287                           ;	BOOTSCEN = OFF, CRC on boot will not include the boot area of program memory in its ca
+  7240                           ;	WDT input clock selector
+  7241                           ;	WDTCCS = SC, Software Control
+  7242   300005                     	org	3145733
+  7243   300005  FF                 	db	255
+  7244                           
+  7245                           ;Config register CONFIG7 @ 0x300006
+  7246                           ;	Boot Block Size selection bits
+  7247                           ;	BBSIZE = BBSIZE_512, Boot Block size is 512 words
+  7248                           ;	Boot Block enable bit
+  7249                           ;	BBEN = OFF, Boot block disabled
+  7250                           ;	Storage Area Flash enable bit
+  7251                           ;	SAFEN = OFF, SAF disabled
+  7252                           ;	Background Debugger
+  7253                           ;	DEBUG = 0x1, unprogrammed default
+  7254   300006                     	org	3145734
+  7255   300006  FF                 	db	255
+  7256                           
+  7257                           ;Config register CONFIG8 @ 0x300007
+  7258                           ;	Boot Block Write Protection bit
+  7259                           ;	WRTB = OFF, Boot Block not Write protected
+  7260                           ;	Configuration Register Write Protection bit
+  7261                           ;	WRTC = OFF, Configuration registers not Write protected
+  7262                           ;	Data EEPROM Write Protection bit
+  7263                           ;	WRTD = OFF, Data EEPROM not Write protected
+  7264                           ;	SAF Write protection bit
+  7265                           ;	WRTSAF = OFF, SAF not Write Protected
+  7266                           ;	Application Block write protection bit
+  7267                           ;	WRTAPP = OFF, Application Block not write protected
+  7268   300007                     	org	3145735
+  7269   300007  FF                 	db	255
+  7270                           
+  7271                           ;Config register CONFIG9 @ 0x300008
+  7272                           ;	CRC on boot output pin selection
+  7273                           ;	BOOTPINSEL = RC5, CRC on boot output pin is RC5
+  7274                           ;	CRC on boot output pin enable bit
+  7275                           ;	BPEN = OFF, CRC on boot output pin disabled
+  7276                           ;	CRC on boot output pin open drain bit
+  7277                           ;	ODCON = OFF, Pin drives both high-going and low-going signals
+  7278   300008                     	org	3145736
+  7279   300008  FF                 	db	255
+  7280                           
+  7281                           ;Config register CONFIG10 @ 0x300009
+  7282                           ;	PFM and Data EEPROM Code Protection bit
+  7283                           ;	CP = OFF, PFM and Data EEPROM code protection disabled
+  7284   300009                     	org	3145737
+  7285   300009  FF                 	db	255
+  7286                           
+  7287                           ;Config register CONFIG11 @ 0x30000A
+  7288                           ;	CRC on boot scan enable for boot area
+  7289                           ;	BOOTSCEN = OFF, CRC on boot will not include the boot area of program memory in its ca
       +                          lculation
-  7288                           ;	CRC on boot Continue on Error for boot areas bit
-  7289                           ;	BOOTCOE = HALT, CRC on boot will stop device if error is detected in boot areas
-  7290                           ;	CRC on boot application code scan enable
-  7291                           ;	APPSCEN = OFF, CRC on boot will not include the application area of program memory in 
+  7290                           ;	CRC on boot Continue on Error for boot areas bit
+  7291                           ;	BOOTCOE = HALT, CRC on boot will stop device if error is detected in boot areas
+  7292                           ;	CRC on boot application code scan enable
+  7293                           ;	APPSCEN = OFF, CRC on boot will not include the application area of program memory in 
       +                          its calculation
-  7292                           ;	CRC on boot SAF area scan enable
-  7293                           ;	SAFSCEN = OFF, CRC on boot will not include the SAF area of program memory in its calc
+  7294                           ;	CRC on boot SAF area scan enable
+  7295                           ;	SAFSCEN = OFF, CRC on boot will not include the SAF area of program memory in its calc
       +                          ulation
-  7294                           ;	CRC on boot Data EEPROM scan enable
-  7295                           ;	DATASCEN = OFF, CRC on boot will not include data EEPROM in its calculation
-  7296                           ;	CRC on boot Config fuses scan enable
-  7297                           ;	CFGSCEN = OFF, CRC on boot will not include the configuration fuses in its calculation
-  7298                           ;	CRC on boot Continue on Error for non-boot areas bit
-  7299                           ;	COE = HALT, CRC on boot will stop device if error is detected in non-boot areas
-  7300                           ;	Boot on CRC Enable bit
-  7301                           ;	BOOTPOR = OFF, CRC on boot will not run
-  7302   30000A                     	org	3145738
-  7303   30000A  FF                 	db	255
-  7304                           
-  7305                           ;Config register CONFIG12 @ 0x30000B
-  7306                           ;	Boot Sector Polynomial for CRC on boot bits 31-24
-  7307                           ;	BCRCPOLT = hFF, Bits 31:24 of BCRCPOL are 0xFF
-  7308   30000B                     	org	3145739
-  7309   30000B  FF                 	db	255
-  7310                           
-  7311                           ;Config register CONFIG13 @ 0x30000C
-  7312                           ;	Boot Sector Polynomial for CRC on boot bits 23-16
-  7313                           ;	BCRCPOLU = hFF, Bits 23:16 of BCRCPOL are 0xFF
-  7314   30000C                     	org	3145740
-  7315   30000C  FF                 	db	255
-  7316                           
-  7317                           ;Config register CONFIG14 @ 0x30000D
-  7318                           ;	Boot Sector Polynomial for CRC on boot bits 15-8
-  7319                           ;	BCRCPOLH = hFF, Bits 15:8 of BCRCPOL are 0xFF
-  7320   30000D                     	org	3145741
-  7321   30000D  FF                 	db	255
-  7322                           
-  7323                           ;Config register CONFIG15 @ 0x30000E
-  7324                           ;	Boot Sector Polynomial for CRC on boot bits 7-0
-  7325                           ;	BCRCPOLL = hFF, Bits 7:0 of BCRCPOL are 0xFF
-  7326   30000E                     	org	3145742
-  7327   30000E  FF                 	db	255
-  7328                           
-  7329                           ;Config register CONFIG16 @ 0x30000F
-  7330                           ;	Boot Sector Seed for CRC on boot bits 31-24
-  7331                           ;	BCRCSEEDT = hFF, Bits 31:24 of BCRCSEED are 0xFF
-  7332   30000F                     	org	3145743
-  7333   30000F  FF                 	db	255
-  7334                           
-  7335                           ;Config register CONFIG17 @ 0x300010
-  7336                           ;	Boot Sector Seed for CRC on boot bits 23-16
-  7337                           ;	BCRCSEEDU = hFF, Bits 23:16 of BCRCSEED are 0xFF
-  7338   300010                     	org	3145744
-  7339   300010  FF                 	db	255
-  7340                           
-  7341                           ;Config register CONFIG18 @ 0x300011
-  7342                           ;	Boot Sector Seed for CRC on boot bits 15-8
-  7343                           ;	BCRCSEEDH = hFF, Bits 15:8 of BCRCSEED are 0xFF
-  7344   300011                     	org	3145745
-  7345   300011  FF                 	db	255
-  7346                           
-  7347                           ;Config register CONFIG19 @ 0x300012
-  7348                           ;	Boot Sector Seed for CRC on boot bits 7-0
-  7349                           ;	BCRCSEEDL = hFF, Bits 7:0 of BCRCSEED are 0xFF
-  7350   300012                     	org	3145746
-  7351   300012  FF                 	db	255
-  7352                           
-  7353                           ;Config register CONFIG20 @ 0x300013
-  7354                           ;	unspecified, using default values
-  7355                           ;	Boot Sector Expected Result for CRC on boot bits 31-24
-  7356                           ;	BCRCEREST = 0xFF, unprogrammed default
-  7357   300013                     	org	3145747
-  7358   300013  FF                 	db	255
-  7359                           
-  7360                           ;Config register CONFIG21 @ 0x300014
-  7361                           ;	unspecified, using default values
-  7362                           ;	Boot Sector Expected Result for CRC on boot bits 23-16
-  7363                           ;	BCRCERESU = 0xFF, unprogrammed default
-  7364   300014                     	org	3145748
-  7365   300014  FF                 	db	255
-  7366                           
-  7367                           ;Config register CONFIG22 @ 0x300015
-  7368                           ;	unspecified, using default values
-  7369                           ;	Boot Sector Expected Result for CRC on boot bits 15-8
-  7370                           ;	BCRCERESH = 0xFF, unprogrammed default
-  7371   300015                     	org	3145749
-  7372   300015  FF                 	db	255
-  7373                           
-  7374                           ;Config register CONFIG23 @ 0x300016
-  7375                           ;	unspecified, using default values
-  7376                           ;	Boot Sector Expected Result for CRC on boot bits 7-0
-  7377                           ;	BCRCERESL = 0xFF, unprogrammed default
-  7378   300016                     	org	3145750
-  7379   300016  FF                 	db	255
-  7380                           
-  7381                           ;Config register CONFIG24 @ 0x300017
-  7382                           ;	Non-Boot Sector Polynomial for CRC on boot bits 31-24
-  7383                           ;	CRCPOLT = hFF, Bits 31:24 of CRCPOL are 0xFF
-  7384   300017                     	org	3145751
-  7385   300017  FF                 	db	255
-  7386                           
-  7387                           ;Config register CONFIG25 @ 0x300018
-  7388                           ;	Non-Boot Sector Polynomial for CRC on boot bits 23-16
-  7389                           ;	CRCPOLU = hFF, Bits 23:16 of CRCPOL are 0xFF
-  7390   300018                     	org	3145752
-  7391   300018  FF                 	db	255
-  7392                           
-  7393                           ;Config register CONFIG26 @ 0x300019
-  7394                           ;	Non-Boot Sector Polynomial for CRC on boot bits 15-8
-  7395                           ;	CRCPOLH = hFF, Bits 15:8 of CRCPOL are 0xFF
-  7396   300019                     	org	3145753
-  7397   300019  FF                 	db	255
-  7398                           
-  7399                           ;Config register CONFIG27 @ 0x30001A
-  7400                           ;	Non-Boot Sector Polynomial for CRC on boot bits 7-0
-  7401                           ;	CRCPOLL = hFF, Bits 7:0 of CRCPOL are 0xFF
-  7402   30001A                     	org	3145754
-  7403   30001A  FF                 	db	255
-  7404                           
-  7405                           ;Config register CONFIG28 @ 0x30001B
-  7406                           ;	Non-Boot Sector Seed for CRC on boot bits 31-24
-  7407                           ;	CRCSEEDT = hFF, Bits 31:24 of CRCSEED are 0xFF
-  7408   30001B                     	org	3145755
-  7409   30001B  FF                 	db	255
-  7410                           
-  7411                           ;Config register CONFIG29 @ 0x30001C
-  7412                           ;	Non-Boot Sector Seed for CRC on boot bits 23-16
-  7413                           ;	CRCSEEDU = hFF, Bits 23:16 of CRCSEED are 0xFF
-  7414   30001C                     	org	3145756
-  7415   30001C  FF                 	db	255
-  7416                           
-  7417                           ;Config register CONFIG30 @ 0x30001D
-  7418                           ;	Non-Boot Sector Seed for CRC on boot bits 15-8
-  7419                           ;	CRCSEEDH = hFF, Bits 15:8 of CRCSEED are 0xFF
-  7420   30001D                     	org	3145757
-  7421   30001D  FF                 	db	255
-  7422                           
-  7423                           ;Config register CONFIG31 @ 0x30001E
-  7424                           ;	Non-Boot Sector Seed for CRC on boot bits 7-0
-  7425                           ;	CRCSEEDL = hFF, Bits 7:0 of CRCSEED are 0xFF
-  7426   30001E                     	org	3145758
-  7427   30001E  FF                 	db	255
-  7428                           
-  7429                           ;Config register CONFIG32 @ 0x30001F
-  7430                           ;	unspecified, using default values
-  7431                           ;	Non-Boot Sector Expected Result for CRC on boot bits 31-24
-  7432                           ;	CRCEREST = 0xFF, unprogrammed default
-  7433   30001F                     	org	3145759
-  7434   30001F  FF                 	db	255
-  7435                           
-  7436                           ;Config register CONFIG33 @ 0x300020
-  7437                           ;	unspecified, using default values
-  7438                           ;	Non-Boot Sector Expected Result for CRC on boot bits 23-16
-  7439                           ;	CRCERESU = 0xFF, unprogrammed default
-  7440   300020                     	org	3145760
-  7441   300020  FF                 	db	255
-  7442                           
-  7443                           ;Config register CONFIG34 @ 0x300021
-  7444                           ;	unspecified, using default values
-  7445                           ;	Non-Boot Sector Expected Result for CRC on boot bits 15-8
-  7446                           ;	CRCERESH = 0xFF, unprogrammed default
-  7447   300021                     	org	3145761
-  7448   300021  FF                 	db	255
-  7449                           
-  7450                           ;Config register CONFIG35 @ 0x300022
-  7451                           ;	unspecified, using default values
-  7452                           ;	Non-Boot Sector Expected Result for CRC on boot bits 7-0
-  7453                           ;	CRCERESL = 0xFF, unprogrammed default
-  7454   300022                     	org	3145762
-  7455   300022  FF                 	db	255
-  7456                           tosu	equ	0x4FF
-  7457                           tosh	equ	0x4FE
-  7458                           tosl	equ	0x4FD
-  7459                           stkptr	equ	0x4FC
-  7460                           pclatu	equ	0x4FB
-  7461                           pclath	equ	0x4FA
-  7462                           pcl	equ	0x4F9
-  7463                           tblptru	equ	0x4F8
-  7464                           tblptrh	equ	0x4F7
-  7465                           tblptrl	equ	0x4F6
-  7466                           tablat	equ	0x4F5
-  7467                           prodh	equ	0x4F4
-  7468                           prodl	equ	0x4F3
-  7469                           indf0	equ	0x4EF
-  7470                           postinc0	equ	0x4EE
-  7471                           postdec0	equ	0x4ED
-  7472                           preinc0	equ	0x4EC
-  7473                           plusw0	equ	0x4EB
-  7474                           fsr0h	equ	0x4EA
-  7475                           fsr0l	equ	0x4E9
-  7476                           wreg	equ	0x4E8
-  7477                           indf1	equ	0x4E7
-  7478                           postinc1	equ	0x4E6
-  7479                           postdec1	equ	0x4E5
-  7480                           preinc1	equ	0x4E4
-  7481                           plusw1	equ	0x4E3
-  7482                           fsr1h	equ	0x4E2
-  7483                           fsr1l	equ	0x4E1
-  7484                           bsr	equ	0x4E0
-  7485                           indf2	equ	0x4DF
-  7486                           postinc2	equ	0x4DE
-  7487                           postdec2	equ	0x4DD
-  7488                           preinc2	equ	0x4DC
-  7489                           plusw2	equ	0x4DB
-  7490                           fsr2h	equ	0x4DA
-  7491                           fsr2l	equ	0x4D9
-  7492                           status	equ	0x4D8
+  7296                           ;	CRC on boot Data EEPROM scan enable
+  7297                           ;	DATASCEN = OFF, CRC on boot will not include data EEPROM in its calculation
+  7298                           ;	CRC on boot Config fuses scan enable
+  7299                           ;	CFGSCEN = OFF, CRC on boot will not include the configuration fuses in its calculation
+  7300                           ;	CRC on boot Continue on Error for non-boot areas bit
+  7301                           ;	COE = HALT, CRC on boot will stop device if error is detected in non-boot areas
+  7302                           ;	Boot on CRC Enable bit
+  7303                           ;	BOOTPOR = OFF, CRC on boot will not run
+  7304   30000A                     	org	3145738
+  7305   30000A  FF                 	db	255
+  7306                           
+  7307                           ;Config register CONFIG12 @ 0x30000B
+  7308                           ;	Boot Sector Polynomial for CRC on boot bits 31-24
+  7309                           ;	BCRCPOLT = hFF, Bits 31:24 of BCRCPOL are 0xFF
+  7310   30000B                     	org	3145739
+  7311   30000B  FF                 	db	255
+  7312                           
+  7313                           ;Config register CONFIG13 @ 0x30000C
+  7314                           ;	Boot Sector Polynomial for CRC on boot bits 23-16
+  7315                           ;	BCRCPOLU = hFF, Bits 23:16 of BCRCPOL are 0xFF
+  7316   30000C                     	org	3145740
+  7317   30000C  FF                 	db	255
+  7318                           
+  7319                           ;Config register CONFIG14 @ 0x30000D
+  7320                           ;	Boot Sector Polynomial for CRC on boot bits 15-8
+  7321                           ;	BCRCPOLH = hFF, Bits 15:8 of BCRCPOL are 0xFF
+  7322   30000D                     	org	3145741
+  7323   30000D  FF                 	db	255
+  7324                           
+  7325                           ;Config register CONFIG15 @ 0x30000E
+  7326                           ;	Boot Sector Polynomial for CRC on boot bits 7-0
+  7327                           ;	BCRCPOLL = hFF, Bits 7:0 of BCRCPOL are 0xFF
+  7328   30000E                     	org	3145742
+  7329   30000E  FF                 	db	255
+  7330                           
+  7331                           ;Config register CONFIG16 @ 0x30000F
+  7332                           ;	Boot Sector Seed for CRC on boot bits 31-24
+  7333                           ;	BCRCSEEDT = hFF, Bits 31:24 of BCRCSEED are 0xFF
+  7334   30000F                     	org	3145743
+  7335   30000F  FF                 	db	255
+  7336                           
+  7337                           ;Config register CONFIG17 @ 0x300010
+  7338                           ;	Boot Sector Seed for CRC on boot bits 23-16
+  7339                           ;	BCRCSEEDU = hFF, Bits 23:16 of BCRCSEED are 0xFF
+  7340   300010                     	org	3145744
+  7341   300010  FF                 	db	255
+  7342                           
+  7343                           ;Config register CONFIG18 @ 0x300011
+  7344                           ;	Boot Sector Seed for CRC on boot bits 15-8
+  7345                           ;	BCRCSEEDH = hFF, Bits 15:8 of BCRCSEED are 0xFF
+  7346   300011                     	org	3145745
+  7347   300011  FF                 	db	255
+  7348                           
+  7349                           ;Config register CONFIG19 @ 0x300012
+  7350                           ;	Boot Sector Seed for CRC on boot bits 7-0
+  7351                           ;	BCRCSEEDL = hFF, Bits 7:0 of BCRCSEED are 0xFF
+  7352   300012                     	org	3145746
+  7353   300012  FF                 	db	255
+  7354                           
+  7355                           ;Config register CONFIG20 @ 0x300013
+  7356                           ;	unspecified, using default values
+  7357                           ;	Boot Sector Expected Result for CRC on boot bits 31-24
+  7358                           ;	BCRCEREST = 0xFF, unprogrammed default
+  7359   300013                     	org	3145747
+  7360   300013  FF                 	db	255
+  7361                           
+  7362                           ;Config register CONFIG21 @ 0x300014
+  7363                           ;	unspecified, using default values
+  7364                           ;	Boot Sector Expected Result for CRC on boot bits 23-16
+  7365                           ;	BCRCERESU = 0xFF, unprogrammed default
+  7366   300014                     	org	3145748
+  7367   300014  FF                 	db	255
+  7368                           
+  7369                           ;Config register CONFIG22 @ 0x300015
+  7370                           ;	unspecified, using default values
+  7371                           ;	Boot Sector Expected Result for CRC on boot bits 15-8
+  7372                           ;	BCRCERESH = 0xFF, unprogrammed default
+  7373   300015                     	org	3145749
+  7374   300015  FF                 	db	255
+  7375                           
+  7376                           ;Config register CONFIG23 @ 0x300016
+  7377                           ;	unspecified, using default values
+  7378                           ;	Boot Sector Expected Result for CRC on boot bits 7-0
+  7379                           ;	BCRCERESL = 0xFF, unprogrammed default
+  7380   300016                     	org	3145750
+  7381   300016  FF                 	db	255
+  7382                           
+  7383                           ;Config register CONFIG24 @ 0x300017
+  7384                           ;	Non-Boot Sector Polynomial for CRC on boot bits 31-24
+  7385                           ;	CRCPOLT = hFF, Bits 31:24 of CRCPOL are 0xFF
+  7386   300017                     	org	3145751
+  7387   300017  FF                 	db	255
+  7388                           
+  7389                           ;Config register CONFIG25 @ 0x300018
+  7390                           ;	Non-Boot Sector Polynomial for CRC on boot bits 23-16
+  7391                           ;	CRCPOLU = hFF, Bits 23:16 of CRCPOL are 0xFF
+  7392   300018                     	org	3145752
+  7393   300018  FF                 	db	255
+  7394                           
+  7395                           ;Config register CONFIG26 @ 0x300019
+  7396                           ;	Non-Boot Sector Polynomial for CRC on boot bits 15-8
+  7397                           ;	CRCPOLH = hFF, Bits 15:8 of CRCPOL are 0xFF
+  7398   300019                     	org	3145753
+  7399   300019  FF                 	db	255
+  7400                           
+  7401                           ;Config register CONFIG27 @ 0x30001A
+  7402                           ;	Non-Boot Sector Polynomial for CRC on boot bits 7-0
+  7403                           ;	CRCPOLL = hFF, Bits 7:0 of CRCPOL are 0xFF
+  7404   30001A                     	org	3145754
+  7405   30001A  FF                 	db	255
+  7406                           
+  7407                           ;Config register CONFIG28 @ 0x30001B
+  7408                           ;	Non-Boot Sector Seed for CRC on boot bits 31-24
+  7409                           ;	CRCSEEDT = hFF, Bits 31:24 of CRCSEED are 0xFF
+  7410   30001B                     	org	3145755
+  7411   30001B  FF                 	db	255
+  7412                           
+  7413                           ;Config register CONFIG29 @ 0x30001C
+  7414                           ;	Non-Boot Sector Seed for CRC on boot bits 23-16
+  7415                           ;	CRCSEEDU = hFF, Bits 23:16 of CRCSEED are 0xFF
+  7416   30001C                     	org	3145756
+  7417   30001C  FF                 	db	255
+  7418                           
+  7419                           ;Config register CONFIG30 @ 0x30001D
+  7420                           ;	Non-Boot Sector Seed for CRC on boot bits 15-8
+  7421                           ;	CRCSEEDH = hFF, Bits 15:8 of CRCSEED are 0xFF
+  7422   30001D                     	org	3145757
+  7423   30001D  FF                 	db	255
+  7424                           
+  7425                           ;Config register CONFIG31 @ 0x30001E
+  7426                           ;	Non-Boot Sector Seed for CRC on boot bits 7-0
+  7427                           ;	CRCSEEDL = hFF, Bits 7:0 of CRCSEED are 0xFF
+  7428   30001E                     	org	3145758
+  7429   30001E  FF                 	db	255
+  7430                           
+  7431                           ;Config register CONFIG32 @ 0x30001F
+  7432                           ;	unspecified, using default values
+  7433                           ;	Non-Boot Sector Expected Result for CRC on boot bits 31-24
+  7434                           ;	CRCEREST = 0xFF, unprogrammed default
+  7435   30001F                     	org	3145759
+  7436   30001F  FF                 	db	255
+  7437                           
+  7438                           ;Config register CONFIG33 @ 0x300020
+  7439                           ;	unspecified, using default values
+  7440                           ;	Non-Boot Sector Expected Result for CRC on boot bits 23-16
+  7441                           ;	CRCERESU = 0xFF, unprogrammed default
+  7442   300020                     	org	3145760
+  7443   300020  FF                 	db	255
+  7444                           
+  7445                           ;Config register CONFIG34 @ 0x300021
+  7446                           ;	unspecified, using default values
+  7447                           ;	Non-Boot Sector Expected Result for CRC on boot bits 15-8
+  7448                           ;	CRCERESH = 0xFF, unprogrammed default
+  7449   300021                     	org	3145761
+  7450   300021  FF                 	db	255
+  7451                           
+  7452                           ;Config register CONFIG35 @ 0x300022
+  7453                           ;	unspecified, using default values
+  7454                           ;	Non-Boot Sector Expected Result for CRC on boot bits 7-0
+  7455                           ;	CRCERESL = 0xFF, unprogrammed default
+  7456   300022                     	org	3145762
+  7457   300022  FF                 	db	255
+  7458                           tosu	equ	0x4FF
+  7459                           tosh	equ	0x4FE
+  7460                           tosl	equ	0x4FD
+  7461                           stkptr	equ	0x4FC
+  7462                           pclatu	equ	0x4FB
+  7463                           pclath	equ	0x4FA
+  7464                           pcl	equ	0x4F9
+  7465                           tblptru	equ	0x4F8
+  7466                           tblptrh	equ	0x4F7
+  7467                           tblptrl	equ	0x4F6
+  7468                           tablat	equ	0x4F5
+  7469                           prodh	equ	0x4F4
+  7470                           prodl	equ	0x4F3
+  7471                           indf0	equ	0x4EF
+  7472                           postinc0	equ	0x4EE
+  7473                           postdec0	equ	0x4ED
+  7474                           preinc0	equ	0x4EC
+  7475                           plusw0	equ	0x4EB
+  7476                           fsr0h	equ	0x4EA
+  7477                           fsr0l	equ	0x4E9
+  7478                           wreg	equ	0x4E8
+  7479                           indf1	equ	0x4E7
+  7480                           postinc1	equ	0x4E6
+  7481                           postdec1	equ	0x4E5
+  7482                           preinc1	equ	0x4E4
+  7483                           plusw1	equ	0x4E3
+  7484                           fsr1h	equ	0x4E2
+  7485                           fsr1l	equ	0x4E1
+  7486                           bsr	equ	0x4E0
+  7487                           indf2	equ	0x4DF
+  7488                           postinc2	equ	0x4DE
+  7489                           postdec2	equ	0x4DD
+  7490                           preinc2	equ	0x4DC
+  7491                           plusw2	equ	0x4DB
+  7492                           fsr2h	equ	0x4DA
+  7493                           fsr2l	equ	0x4D9
+  7494                           status	equ	0x4D8
 
 Data Sizes:
     Strings     0
@@ -8099,7 +8118,7 @@ DATA                 0      0      53      0.0%
 
 
 Microchip Technology PIC18 Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Fri Apr 10 15:21:02 2026
+Symbol Table                                                                                   Mon Apr 13 09:12:35 2026
 
                                    l42 35B2                                     l45 3566  
                                    l39 35A0                                     u10 3376  

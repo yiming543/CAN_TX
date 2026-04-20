@@ -38800,6 +38800,7 @@ int main(void) {
     }
 
 
+
     if (CAN_NORMAL_2_0_MODE != CAN1_OperationModeGet()) {
       CAN1_OperationModeSet(CAN_CONFIGURATION_MODE);
       CAN1_OperationModeSet(CAN_NORMAL_2_0_MODE);
